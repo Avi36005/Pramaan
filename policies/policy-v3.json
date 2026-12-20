@@ -1,0 +1,61 @@
+{
+  "accepted_at_threshold": 324,
+  "calibration_manifest_sha256": "7a10de75b138d03352644f505cd753fb319b15d363e95d094ac851e1c06a3c83",
+  "feasible": true,
+  "feature_names": [
+    "math_unchecked",
+    "no_total_check",
+    "total_as_payable",
+    "b0_disagrees",
+    "b0_not_accept",
+    "unit_ambiguous",
+    "reread_used",
+    "many_rows",
+    "low_quality"
+  ],
+  "grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    1.0
+  ],
+  "known_gaps": [
+    "calibration data is synthetic",
+    "pooled over intl_calib, hb_calib, stress_calibration"
+  ],
+  "min_accepted": 30,
+  "n_calibration": 400,
+  "seed": 20261219,
+  "target_risk": 0.02,
+  "threshold": 0.55,
+  "version": "policy-v3",
+  "weights": {
+    "b0_disagrees": 0.3,
+    "b0_not_accept": 0.15,
+    "low_quality": 0.15,
+    "many_rows": 0.05,
+    "math_unchecked": 0.35,
+    "no_total_check": 0.1,
+    "reread_used": 0.1,
+    "total_as_payable": 0.2,
+    "unit_ambiguous": 0.1
+  },
+  "wrong_at_threshold": 2
+}
