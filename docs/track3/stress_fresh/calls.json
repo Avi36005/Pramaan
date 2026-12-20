@@ -1,0 +1,69 @@
+{
+  "B0": {
+    "calls": 300,
+    "calls_per_page": 1.0,
+    "prompts": {
+      "B0_payable_now.v1": 300
+    },
+    "seconds_per_page": 3.319344231806668,
+    "p50_page_s": 2.629148983499931,
+    "total_model_s": 995.8032695420004,
+    "accepted_unknown_unit": 0,
+    "accepted_conflicting_unit": 0
+  },
+  "B1": {
+    "calls": 300,
+    "calls_per_page": 1.0,
+    "prompts": {
+      "B1_structured.v1": 300
+    },
+    "seconds_per_page": 6.208162992693347,
+    "p50_page_s": 5.088901624000073,
+    "total_model_s": 1862.448897808004,
+    "accepted_unknown_unit": 1,
+    "accepted_conflicting_unit": 0
+  },
+  "V1": {
+    "calls": 300,
+    "calls_per_page": 1.0,
+    "prompts": {
+      "B1_structured.v1": 300
+    },
+    "seconds_per_page": 6.208162992693347,
+    "p50_page_s": 5.088901624000073,
+    "total_model_s": 1862.448897808004,
+    "accepted_unknown_unit": 1,
+    "accepted_conflicting_unit": 0
+  },
+  "v3": {
+    "calls": 850,
+    "calls_per_page": 2.8333333333333335,
+    "prompts": {
+      "B0_payable_now.v1": 300,
+      "B1_structured.v1": 300,
+      "A1_audit_payable_now.v1": 239,
+      "R1_reread.v1": 11
+    },
+    "seconds_per_page": 12.902453721746658,
+    "p50_page_s": 11.661098835500383,
+    "total_model_s": 3870.7361165239977,
+    "accepted_unknown_unit": 0,
+    "accepted_conflicting_unit": 0
+  },
+  "v4": {
+    "calls": 1076,
+    "calls_per_page": 3.5866666666666664,
+    "prompts": {
+      "B0_payable_now.v1": 300,
+      "B1_structured.v1": 300,
+      "A1_audit_payable_now.v1": 239,
+      "A2_summary_payable_now.v1": 226,
+      "R1_reread.v1": 11
+    },
+    "seconds_per_page": 24.99745419134666,
+    "p50_page_s": 26.787300028000345,
+    "total_model_s": 7499.236257403997,
+    "accepted_unknown_unit": 0,
+    "accepted_conflicting_unit": 0
+  }
+}
