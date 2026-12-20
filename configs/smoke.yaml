@@ -1,0 +1,7 @@
+name: smoke
+model: {id: bharatgenai/Patram1.5-7B, revision: 02bef1fe7f87ee19288aacca852a7314567e3d96}
+policy: policies/policy-v1.json
+seed: 20261219
+bootstrap_resamples: 200
+datasets:
+  - {name: starter_dev, dir: data/built/starter_dev, split: dev, task: payable_now}

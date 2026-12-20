@@ -1,0 +1,13 @@
+# Frozen release configuration. Edit only before test labels are viewed; hash recorded in each run.
+name: release-v1
+model: {id: bharatgenai/Patram1.5-7B, revision: 02bef1fe7f87ee19288aacca852a7314567e3d96}
+policy: policies/policy-v1.json
+seed: 20261219
+bootstrap_resamples: 2000
+datasets:
+  # payable question: primary public + original stress; secondary total separately
+  - {name: invoice_totals, dir: data/built/invoice_totals, split: test, task: payable_now}
+  - {name: stress_test, dir: data/built/stress_test, split: test, task: payable_now}
+  - {name: invoice_extraction, dir: data/built/invoice_extraction, split: test, task: invoice_total}
+dev: {name: starter_dev, dir: data/built/starter_dev}
+calibration: {name: stress_calibration, dir: data/built/stress_calibration}

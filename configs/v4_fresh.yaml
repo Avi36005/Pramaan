@@ -1,0 +1,9 @@
+# Frozen v4 headline configuration (never-seen test sets). Policy fitted on calibration splits only.
+name: v4-fresh
+model: {id: bharatgenai/Patram1.5-7B, revision: 02bef1fe7f87ee19288aacca852a7314567e3d96}
+policy: policies/policy-v4.json
+seed: 20261219
+bootstrap_resamples: 2000
+datasets:
+  - {name: stress_fresh, dir: data/built/stress_fresh, split: test, task: payable_now}
+  - {name: intl_fresh, dir: data/built/intl_fresh, split: test, task: payable_now}
