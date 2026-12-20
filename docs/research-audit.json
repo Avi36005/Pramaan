@@ -1,0 +1,802 @@
+{
+  "clustered": {
+    "intl_fresh": {
+      "affected_groups": {
+        "B0": [
+          "I3-88009900000",
+          "I3-88009900003",
+          "I3-88009900006",
+          "I3-88009900009",
+          "I3-88009900012",
+          "I3-88009900015",
+          "I3-88009900018",
+          "I3-88009900021",
+          "I3-88009900024",
+          "I3-88009900027",
+          "I3-88009900030",
+          "I3-88009900033",
+          "I3-88009900036",
+          "I3-88009900039",
+          "I3-88009900042",
+          "I3-88009900045",
+          "I3-88009900048",
+          "I3-88009900051",
+          "I3-88009900054",
+          "I4-88009900004",
+          "I4-88009900010",
+          "I4-88009900016",
+          "I4-88009900031",
+          "I4-88009900034",
+          "I4-88009900037",
+          "I4-88009900040",
+          "I4-88009900043"
+        ],
+        "v3": [
+          "I4-88009900049"
+        ],
+        "v4": [
+          "I4-88009900049"
+        ]
+      },
+      "bases": 60,
+      "pages": 180,
+      "systems": {
+        "B0": {
+          "affected_bases": 27,
+          "any_error_wilson": [
+            0.3309,
+            0.5751
+          ],
+          "only_this": 27,
+          "only_v4": 1,
+          "page_rate_cluster_percentiles": [
+            0.11667,
+            0.21111
+          ],
+          "paired_any_error_p": 2.1606683731079102e-07,
+          "wrong_pages": 29
+        },
+        "v3": {
+          "affected_bases": 1,
+          "any_error_wilson": [
+            0.0029,
+            0.0886
+          ],
+          "only_this": 0,
+          "only_v4": 0,
+          "page_rate_cluster_percentiles": [
+            0.0,
+            0.01667
+          ],
+          "paired_any_error_p": 1.0,
+          "wrong_pages": 1
+        },
+        "v4": {
+          "affected_bases": 1,
+          "any_error_wilson": [
+            0.0029,
+            0.0886
+          ],
+          "only_this": 0,
+          "only_v4": 0,
+          "page_rate_cluster_percentiles": [
+            0.0,
+            0.01667
+          ],
+          "paired_any_error_p": 1.0,
+          "wrong_pages": 1
+        }
+      }
+    },
+    "stress_fresh": {
+      "affected_groups": {
+        "B0": [
+          "0246384e21",
+          "06582cc58a",
+          "136ee7d922",
+          "19c7eb8a9a",
+          "1c5417a5b6",
+          "23d68f5f23",
+          "2702a14685",
+          "30bac09c21",
+          "50affd0018",
+          "5a24696729",
+          "61278c2b65",
+          "641af0d3c0",
+          "709437dca5",
+          "7b047c8632",
+          "8367a23d0c",
+          "8446c05bfc",
+          "87b178d126",
+          "8dca5cafd7",
+          "9b06c79c2d",
+          "a62b0e4393",
+          "aa60fb389c",
+          "acc1a241c4",
+          "b22f1deada",
+          "bb133aaf6a",
+          "bd53ad067a",
+          "c35ad5b9d1",
+          "c3deae7576",
+          "d147b109f2",
+          "d2709622fe",
+          "dc366b8f61",
+          "e85936d5ac",
+          "eb73eabdec",
+          "efe3fa066a",
+          "f10abe5bb5",
+          "fe10292c14"
+        ],
+        "v3": [
+          "7b047c8632",
+          "8dca5cafd7",
+          "acc1a241c4",
+          "bb133aaf6a",
+          "c35ad5b9d1",
+          "d147b109f2"
+        ],
+        "v4": []
+      },
+      "bases": 100,
+      "pages": 300,
+      "systems": {
+        "B0": {
+          "affected_bases": 35,
+          "any_error_wilson": [
+            0.2636,
+            0.4475
+          ],
+          "only_this": 35,
+          "only_v4": 0,
+          "page_rate_cluster_percentiles": [
+            0.09,
+            0.16
+          ],
+          "paired_any_error_p": 5.820766091346741e-11,
+          "wrong_pages": 37
+        },
+        "v3": {
+          "affected_bases": 6,
+          "any_error_wilson": [
+            0.0278,
+            0.1248
+          ],
+          "only_this": 6,
+          "only_v4": 0,
+          "page_rate_cluster_percentiles": [
+            0.00667,
+            0.03667
+          ],
+          "paired_any_error_p": 0.03125,
+          "wrong_pages": 6
+        },
+        "v4": {
+          "affected_bases": 0,
+          "any_error_wilson": [
+            0.0,
+            0.037
+          ],
+          "only_this": 0,
+          "only_v4": 0,
+          "page_rate_cluster_percentiles": [
+            0.0,
+            0.0
+          ],
+          "paired_any_error_p": 1.0,
+          "wrong_pages": 0
+        }
+      }
+    }
+  },
+  "lineage": {
+    "counts": {
+      "hb_calib": {
+        "digests": 50,
+        "families": 5,
+        "groups": 50,
+        "ids": 100
+      },
+      "hb_dev": {
+        "digests": 60,
+        "families": 5,
+        "groups": 60,
+        "ids": 120
+      },
+      "intl_calib": {
+        "digests": 120,
+        "families": 2,
+        "groups": 40,
+        "ids": 120
+      },
+      "intl_dev": {
+        "digests": 90,
+        "families": 2,
+        "groups": 30,
+        "ids": 90
+      },
+      "intl_fresh": {
+        "digests": 180,
+        "families": 3,
+        "groups": 60,
+        "ids": 180
+      },
+      "intl_heldout": {
+        "digests": 180,
+        "families": 3,
+        "groups": 60,
+        "ids": 180
+      },
+      "invoice_extraction": {
+        "digests": 200,
+        "families": 5,
+        "groups": 200,
+        "ids": 200
+      },
+      "invoice_totals": {
+        "digests": 100,
+        "families": 0,
+        "groups": 100,
+        "ids": 100
+      },
+      "starter_dev": {
+        "digests": 20,
+        "families": 0,
+        "groups": 16,
+        "ids": 20
+      },
+      "stress_calibration": {
+        "digests": 180,
+        "families": 2,
+        "groups": 60,
+        "ids": 180
+      },
+      "stress_dev": {
+        "digests": 90,
+        "families": 2,
+        "groups": 30,
+        "ids": 90
+      },
+      "stress_fresh": {
+        "digests": 300,
+        "families": 2,
+        "groups": 100,
+        "ids": 300
+      },
+      "stress_test": {
+        "digests": 300,
+        "families": 2,
+        "groups": 100,
+        "ids": 300
+      }
+    },
+    "near_ids_distance_same_total_same_seed": [
+      [
+        "074150db24f4",
+        "4a8ba3e5a510",
+        12,
+        false,
+        false
+      ],
+      [
+        "074150db24f4",
+        "ebb3ba4a87b5",
+        12,
+        false,
+        false
+      ],
+      [
+        "1e5ba0ec8cb0",
+        "75afada265e7",
+        9,
+        false,
+        false
+      ],
+      [
+        "231a897a1d57",
+        "43c8adaf2458",
+        12,
+        false,
+        false
+      ],
+      [
+        "231a897a1d57",
+        "8bc366d1fd86",
+        11,
+        false,
+        false
+      ],
+      [
+        "231a897a1d57",
+        "dd6c49ffb9a2",
+        12,
+        false,
+        false
+      ],
+      [
+        "2ad5a051bcef",
+        "2b7c3e8436b4",
+        11,
+        false,
+        false
+      ],
+      [
+        "31980ea818ef",
+        "0aac9354604b",
+        12,
+        false,
+        false
+      ],
+      [
+        "31980ea818ef",
+        "43c8adaf2458",
+        11,
+        false,
+        false
+      ],
+      [
+        "31980ea818ef",
+        "dd6c49ffb9a2",
+        11,
+        false,
+        false
+      ],
+      [
+        "31980ea818ef",
+        "e5f1bfa02886",
+        12,
+        false,
+        false
+      ],
+      [
+        "31980ea818ef",
+        "f3a424be1a99",
+        12,
+        false,
+        false
+      ],
+      [
+        "33f915146b49",
+        "75afada265e7",
+        8,
+        false,
+        false
+      ],
+      [
+        "33f915146b49",
+        "ba3123cbc55e",
+        12,
+        false,
+        false
+      ],
+      [
+        "463551a22429",
+        "9bc8facee6a4",
+        11,
+        false,
+        false
+      ],
+      [
+        "4d5539f8c9d5",
+        "2b7c3e8436b4",
+        12,
+        false,
+        false
+      ],
+      [
+        "51c06efbe479",
+        "4a8ba3e5a510",
+        8,
+        false,
+        false
+      ],
+      [
+        "51c06efbe479",
+        "ebb3ba4a87b5",
+        10,
+        false,
+        false
+      ],
+      [
+        "581439d9cb97",
+        "43c8adaf2458",
+        12,
+        false,
+        false
+      ],
+      [
+        "581439d9cb97",
+        "dd6c49ffb9a2",
+        12,
+        false,
+        false
+      ],
+      [
+        "581439d9cb97",
+        "e5f1bfa02886",
+        11,
+        false,
+        false
+      ],
+      [
+        "581439d9cb97",
+        "f3a424be1a99",
+        11,
+        false,
+        false
+      ],
+      [
+        "5de9b8c22cf6",
+        "051a3051f72a",
+        11,
+        false,
+        false
+      ],
+      [
+        "5de9b8c22cf6",
+        "32649f67665a",
+        10,
+        false,
+        false
+      ],
+      [
+        "5de9b8c22cf6",
+        "955d18b0e451",
+        11,
+        false,
+        false
+      ],
+      [
+        "5de9b8c22cf6",
+        "9c29ff1350f8",
+        11,
+        false,
+        false
+      ],
+      [
+        "6358d7dd0295",
+        "2b7c3e8436b4",
+        12,
+        false,
+        false
+      ],
+      [
+        "67510ca22b0f",
+        "f424b6cfa168",
+        12,
+        false,
+        false
+      ],
+      [
+        "6d7e6c35fd3c",
+        "1beaa388f13d",
+        11,
+        false,
+        false
+      ],
+      [
+        "732ec58505ff",
+        "c81d34471712",
+        11,
+        false,
+        false
+      ],
+      [
+        "8583449c669b",
+        "1beaa388f13d",
+        11,
+        false,
+        false
+      ],
+      [
+        "86c3498f1b6d",
+        "1bdec4605a26",
+        12,
+        false,
+        false
+      ],
+      [
+        "8b1f139e93b9",
+        "7ff98d41fb82",
+        12,
+        false,
+        false
+      ],
+      [
+        "9b0fa93c3e51",
+        "ebb3ba4a87b5",
+        11,
+        false,
+        false
+      ],
+      [
+        "a678ca4a44bd",
+        "a62b69cbf94a",
+        11,
+        false,
+        false
+      ],
+      [
+        "a8f2d818c74a",
+        "1d17caed0307",
+        12,
+        false,
+        false
+      ],
+      [
+        "a8f2d818c74a",
+        "456237ab4304",
+        11,
+        false,
+        false
+      ],
+      [
+        "ae64f27fe804",
+        "ebb3ba4a87b5",
+        11,
+        false,
+        false
+      ],
+      [
+        "b9a36ca7c7b9",
+        "4a8ba3e5a510",
+        12,
+        false,
+        false
+      ],
+      [
+        "b9a36ca7c7b9",
+        "75afada265e7",
+        12,
+        false,
+        false
+      ],
+      [
+        "b9a36ca7c7b9",
+        "ebb3ba4a87b5",
+        12,
+        false,
+        false
+      ],
+      [
+        "ba721b97dd41",
+        "051a3051f72a",
+        8,
+        false,
+        false
+      ],
+      [
+        "ba721b97dd41",
+        "28dace214abb",
+        12,
+        false,
+        false
+      ],
+      [
+        "ba721b97dd41",
+        "32649f67665a",
+        9,
+        false,
+        false
+      ],
+      [
+        "ba721b97dd41",
+        "55e2c9df3467",
+        11,
+        false,
+        false
+      ],
+      [
+        "ba721b97dd41",
+        "955d18b0e451",
+        10,
+        false,
+        false
+      ],
+      [
+        "ba721b97dd41",
+        "9c29ff1350f8",
+        8,
+        false,
+        false
+      ],
+      [
+        "ba721b97dd41",
+        "a806bd3218a9",
+        11,
+        false,
+        false
+      ],
+      [
+        "bc1384b1bfa9",
+        "1bdec4605a26",
+        12,
+        false,
+        false
+      ],
+      [
+        "bc1384b1bfa9",
+        "f2410aee9ae2",
+        11,
+        false,
+        false
+      ],
+      [
+        "c535ce3cffc5",
+        "051a3051f72a",
+        9,
+        false,
+        false
+      ],
+      [
+        "c535ce3cffc5",
+        "28dace214abb",
+        11,
+        false,
+        false
+      ],
+      [
+        "c535ce3cffc5",
+        "32649f67665a",
+        10,
+        false,
+        false
+      ],
+      [
+        "c535ce3cffc5",
+        "38345e4e8020",
+        12,
+        false,
+        false
+      ],
+      [
+        "c535ce3cffc5",
+        "55e2c9df3467",
+        10,
+        false,
+        false
+      ],
+      [
+        "c535ce3cffc5",
+        "8ca8c57c0c2d",
+        12,
+        false,
+        false
+      ],
+      [
+        "c535ce3cffc5",
+        "955d18b0e451",
+        9,
+        false,
+        false
+      ],
+      [
+        "c535ce3cffc5",
+        "9c29ff1350f8",
+        9,
+        false,
+        false
+      ],
+      [
+        "c535ce3cffc5",
+        "a806bd3218a9",
+        10,
+        false,
+        false
+      ],
+      [
+        "ca172aec2b5b",
+        "28dace214abb",
+        12,
+        false,
+        false
+      ],
+      [
+        "ca172aec2b5b",
+        "75afada265e7",
+        7,
+        false,
+        false
+      ],
+      [
+        "d5d8dc5678a4",
+        "69f0e49b2f0e",
+        12,
+        false,
+        false
+      ],
+      [
+        "d5d8dc5678a4",
+        "7ff98d41fb82",
+        12,
+        false,
+        false
+      ],
+      [
+        "d5d8dc5678a4",
+        "e9ff04c9f0d9",
+        11,
+        false,
+        false
+      ],
+      [
+        "ed4caa25939b",
+        "c9e3f1198c57",
+        12,
+        false,
+        false
+      ],
+      [
+        "ff483d35bc13",
+        "f2410aee9ae2",
+        9,
+        false,
+        false
+      ]
+    ],
+    "near_pairs": {
+      "stress_fresh/stress_test": 66
+    },
+    "pngs": 1550,
+    "retry_subsets": {
+      "intl_calib_rest": 8,
+      "intl_fresh_rest": 16,
+      "intl_fresh_rest2": 2,
+      "intl_fresh_rest3": 1,
+      "stress_calibration_rest": 24,
+      "stress_calibration_rest2": 4,
+      "stress_fresh_rest": 48,
+      "stress_fresh_rest2": 10,
+      "stress_fresh_rest3": 2
+    },
+    "shared": {
+      "hb_calib/hb_dev": {
+        "families": [
+          "classic",
+          "compact",
+          "ledger",
+          "modern",
+          "two-column"
+        ]
+      },
+      "hb_calib/invoice_extraction": {
+        "families": [
+          "classic",
+          "compact",
+          "ledger",
+          "modern",
+          "two-column"
+        ]
+      },
+      "hb_dev/invoice_extraction": {
+        "families": [
+          "classic",
+          "compact",
+          "ledger",
+          "modern",
+          "two-column"
+        ]
+      },
+      "intl_calib/intl_dev": {
+        "families": [
+          "I1",
+          "I2"
+        ]
+      },
+      "intl_fresh/intl_heldout": {
+        "families": [
+          "I3",
+          "I4",
+          "I5"
+        ]
+      },
+      "stress_fresh/stress_test": {
+        "families": [
+          "famE",
+          "famF"
+        ]
+      }
+    }
+  },
+  "verified_intervals": 120,
+  "verified_tests": 84
+}

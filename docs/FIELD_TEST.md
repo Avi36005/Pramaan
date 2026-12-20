@@ -1,0 +1,11 @@
+# Optional field test · protocol only
+
+**Status: blank, unrun.** No document capture, external contact, model execution or spending is authorised by this plan.
+
+1. A teammate or accounts clerk creates 12 separate fictional invoices using an unrelated design tool. Use several layouts, a fictional issuer and invented line items. Omit bank details, tax IDs, real parties, personal addresses and other sensitive data. Include two ordinary balances, two advances, two previous balances, one fully paid balance, one credit, one combined adjustment, one contradiction and two missing payable fields.
+2. For each source, keep one digital single-page export and one photo of the printed copy. Use a plain background with no bystanders or other documents. Retain no location metadata. Do not use private financial records. Assign opaque page IDs, randomise order and keep the author and layout identifiers in the private study register only.
+3. Complete [the paired register](field-test.csv) before inference. A zero due is a visible zero. For conflicting amounts use review and for a missing target use abstain. Leave the amount empty in both cases. If the photo is damaged, record readability and the visible disposition separately. Do not infer a number from its twin. Have an independent reader transcribe shuffled images without model results, creator labels or pair IDs. Record disputes and adjudication before any scoring.
+4. Freeze all 24 files, their SHA-256 values, both labels per pair, task, input manifest, image-to-base mapping, policy-v4 digest, prompt hashes and code revision together. Save the signed-off register separately from the blind inputs. Preserve all pages, even unreadable ones. Keep the original v4 evaluation intact.
+5. Only after separate authorisation, predict from pixels alone. Join labels by exact ID after prediction. Score each medium separately, then cross-tabulate digital rows against phone columns (correct, wrong, review, abstain). For 12 pairs report phone-only and digital-only errors, gained and lost correct answers, retained correct answers, extra reviews and abstentions, with readability disputes alongside. Use paired comparisons with one base per pair. Avoid population claims from 12 invoices.
+
+This study would test capture damage on fictional documents. Production performance remains unknown.
