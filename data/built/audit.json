@@ -1,0 +1,130 @@
+{
+  "starter_dev": {
+    "name": "starter_dev",
+    "pages": 20
+  },
+  "stress_dev": {
+    "split": "stress_dev",
+    "pages": 90,
+    "bases": 30,
+    "families": [
+      "famA",
+      "famB"
+    ],
+    "seed0": 11
+  },
+  "stress_calibration": {
+    "split": "stress_calibration",
+    "pages": 180,
+    "bases": 60,
+    "families": [
+      "famC",
+      "famD"
+    ],
+    "seed0": 22
+  },
+  "stress_test": {
+    "split": "stress_test",
+    "pages": 300,
+    "bases": 100,
+    "families": [
+      "famE",
+      "famF"
+    ],
+    "seed0": 33
+  },
+  "invoice_totals": {
+    "name": "invoice_totals",
+    "pages": 100
+  },
+  "invoice_extraction": {
+    "name": "invoice_extraction",
+    "pages": 200
+  },
+  "audit": {
+    "ok": true,
+    "problems": [],
+    "n_problems": 0,
+    "counts": {
+      "stress_dev": {
+        "pages": 90,
+        "by_kind": {
+          "answerable": 78,
+          "conflict": 6,
+          "missing": 6
+        },
+        "by_family": {
+          "famA": 45,
+          "famB": 45
+        },
+        "by_scenario": {
+          "payment_credit": 12,
+          "clean": 18,
+          "paid_full": 12,
+          "advance": 18,
+          "multi": 12,
+          "prior": 18
+        },
+        "groups": 30
+      },
+      "stress_calibration": {
+        "pages": 180,
+        "by_kind": {
+          "answerable": 156,
+          "conflict": 12,
+          "missing": 12
+        },
+        "by_family": {
+          "famD": 90,
+          "famC": 90
+        },
+        "by_scenario": {
+          "clean": 30,
+          "advance": 30,
+          "payment_credit": 30,
+          "prior": 30,
+          "multi": 30,
+          "paid_full": 30
+        },
+        "groups": 60
+      },
+      "stress_test": {
+        "pages": 300,
+        "by_kind": {
+          "missing": 22,
+          "answerable": 258,
+          "conflict": 20
+        },
+        "by_family": {
+          "famE": 150,
+          "famF": 150
+        },
+        "by_scenario": {
+          "clean": 54,
+          "advance": 54,
+          "multi": 48,
+          "paid_full": 48,
+          "payment_credit": 48,
+          "prior": 48
+        },
+        "groups": 100
+      },
+      "invoice_totals": {
+        "pages": 100,
+        "by_kind": {
+          "answerable": 100
+        },
+        "by_family": {
+          "-": 100
+        },
+        "by_scenario": {
+          "deposit": 28,
+          "discount_shipping": 23,
+          "simple": 22,
+          "previous_balance": 27
+        },
+        "groups": 100
+      }
+    }
+  }
+}
