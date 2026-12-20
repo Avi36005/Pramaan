@@ -1,0 +1,36 @@
+{
+  "accepted_at_threshold": 0,
+  "calibration_manifest_sha256": "",
+  "feasible": false,
+  "feature_names": [
+    "math_unchecked",
+    "no_total_check",
+    "total_as_payable",
+    "b0_disagrees",
+    "b0_not_accept",
+    "unit_ambiguous",
+    "reread_used",
+    "many_rows"
+  ],
+  "grid": [],
+  "known_gaps": [
+    "UI test only; not fitted on any data"
+  ],
+  "min_accepted": 30,
+  "n_calibration": 0,
+  "seed": 0,
+  "target_risk": 0.02,
+  "threshold": 0.35,
+  "version": "TEST-POLICY-not-calibrated",
+  "weights": {
+    "b0_disagrees": 0.3,
+    "b0_not_accept": 0.15,
+    "many_rows": 0.05,
+    "math_unchecked": 0.35,
+    "no_total_check": 0.1,
+    "reread_used": 0.1,
+    "total_as_payable": 0.2,
+    "unit_ambiguous": 0.1
+  },
+  "wrong_at_threshold": 0
+}

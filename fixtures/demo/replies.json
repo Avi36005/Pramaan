@@ -1,0 +1,26 @@
+{
+ "36ec4229e4959d16dcc477b60d6fd7d07560b33e2abd1554be229ff0ad4c1b2b": {
+  "B0": "Rs. 10,88,486.38",
+  "B1": "{\"rows\": [{\"label\": \"Taxable Value\", \"amount\": \"9,24,141.00\", \"role\": \"subtotal\"}, {\"label\": \"CGST 9%\", \"amount\": \"83,172.69\", \"role\": \"tax\"}, {\"label\": \"SGST 9%\", \"amount\": \"83,172.69\", \"role\": \"tax\"}, {\"label\": \"Total Amount\", \"amount\": \"10,90,486.38\", \"role\": \"invoice_total\"}, {\"label\": \"Less: Advance\", \"amount\": \"(2,000.00)\", \"role\": \"advance\"}, {\"label\": \"Net Amount Payable\", \"amount\": \"10,88,486.38\", \"role\": \"payable_now\"}], \"state\": \"present\"}",
+  "R1": "[]",
+  "_label": "TEST FIXTURE (hand-built, not Patram)"
+ },
+ "93f44b323a0a59df14e9041a8e935b95aa804604660ed86d32dda789e8193177": {
+  "B0": "Rs. 0.00",
+  "B1": "{\"rows\": [{\"label\": \"Sub Total\", \"amount\": \"11,10,813.00\", \"role\": \"subtotal\"}, {\"label\": \"CGST 9%\", \"amount\": \"99,973.17\", \"role\": \"tax\"}, {\"label\": \"SGST 9%\", \"amount\": \"99,973.17\", \"role\": \"tax\"}, {\"label\": \"Total Amount\", \"amount\": \"13,10,759.34\", \"role\": \"invoice_total\"}, {\"label\": \"Paid on account\", \"amount\": \"(13,10,759.34)\", \"role\": \"payment\"}, {\"label\": \"Total Due Now\", \"amount\": \"0.00\", \"role\": \"payable_now\"}], \"state\": \"present\"}",
+  "R1": "[]",
+  "_label": "TEST FIXTURE (hand-built, not Patram)"
+ },
+ "48f7bbdb20c19fdface49a1efccf80d2dff7a8c70532d1eb25b466e85190ed27": {
+  "B0": "CONFLICT",
+  "B1": "{\"rows\": [{\"label\": \"Taxable Value\", \"amount\": \"12,75,828.75\", \"role\": \"subtotal\"}, {\"label\": \"CGST 9%\", \"amount\": \"1,14,824.58\", \"role\": \"tax\"}, {\"label\": \"SGST 9%\", \"amount\": \"1,14,824.58\", \"role\": \"tax\"}, {\"label\": \"Invoice Total\", \"amount\": \"15,05,477.91\", \"role\": \"invoice_total\"}, {\"label\": \"Add: Previous Balance\", \"amount\": \"1,100.00\", \"role\": \"previous_balance\"}, {\"label\": \"Amount Payable Now\", \"amount\": \"15,06,577.91\", \"role\": \"payable_now\"}, {\"label\": \"Balance Due (as per statement)\", \"amount\": \"15,06,633.91\", \"role\": \"payable_now\"}], \"state\": \"conflict\"}",
+  "R1": "[]",
+  "_label": "TEST FIXTURE (hand-built, not Patram)"
+ },
+ "f0287b4dc65761c39f0b72340afe3ba14e4581dec9cf091c24d8c6c1df241e9d": {
+  "B0": "UNKNOWN",
+  "B1": "{\"rows\": [{\"label\": \"Subtotal\", \"amount\": \"7,52,059.00\", \"role\": \"subtotal\"}, {\"label\": \"CGST 9%\", \"amount\": \"67,685.31\", \"role\": \"tax\"}, {\"label\": \"SGST 9%\", \"amount\": \"67,685.31\", \"role\": \"tax\"}, {\"label\": \"Grand Total\", \"amount\": \"8,87,429.62\", \"role\": \"invoice_total\"}, {\"label\": \"Opening Balance B/F\", \"amount\": \"7,500.00\", \"role\": \"previous_balance\"}, {\"label\": \"Less: Advance Received\", \"amount\": \"(4,000.00)\", \"role\": \"advance\"}, {\"label\": \"Amount Payable Now\", \"amount\": null, \"role\": \"payable_now\"}], \"state\": \"missing\"}",
+  "R1": "[]",
+  "_label": "TEST FIXTURE (hand-built, not Patram)"
+ }
+}
