@@ -1,0 +1,17 @@
+# Standalone Python 3.12 CUDA environment, separate from the CPU replay lock.
+# The stored L4 reads used torch 2.10.0+cu128 and transformers 4.57.6.
+torch==2.10.0
+torchvision==0.25.0
+transformers==4.57.6
+huggingface-hub==0.36.0
+accelerate
+einops
+numpy
+pillow
+pymupdf
+pydantic>=2,<3
+pyyaml
+matplotlib
+fastapi
+python-multipart
+uvicorn

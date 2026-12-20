@@ -1,0 +1,32 @@
+.env
+.env.*
+!.env.example
+*.pem
+modal.toml
+.venv/
+.cache/
+var/
+runs/
+uploads/
+weights/
+*.safetensors
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+web/node_modules/
+web/dist/
+# public Hyperbots pages are re-downloaded at pinned revisions (scripts/build_data.py --download);
+# original synthetic pages are committed so replay works from a clean clone
+data/built/invoice_totals/pages/
+data/built/invoice_extraction/pages/
+dashboard/node_modules/
+dashboard/dist/
+dashboard/public/data/
+.DS_Store
+*.tsbuildinfo
+
+*.egg-info/
+.venv-gpu/
+Pramaan.html

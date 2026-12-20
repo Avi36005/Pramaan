@@ -1,0 +1,2 @@
+# Optional: only the guarded launcher's child process needs this. Pin the version you verified.
+modal
