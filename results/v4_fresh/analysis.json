@@ -1,0 +1,4917 @@
+[
+ {
+  "name": "stress_fresh_v4",
+  "N": 300,
+  "kinds": {
+   "answerable": 258,
+   "conflict": 20,
+   "missing": 22
+  },
+  "variants": {
+   "B0": {
+    "accepted": 279,
+    "wrong_accepted": 37,
+    "coverage": 0.93,
+    "accepted_accuracy": 0.8674,
+    "accepted_accuracy_ci95": [
+     0.8226,
+     0.9022
+    ],
+    "silent_error_rate": 0.1233,
+    "silent_error_ci95": [
+     0.0908,
+     0.1654
+    ],
+    "review": 6,
+    "review_rate": 0.02,
+    "abstain": 15,
+    "abstain_rate": 0.05,
+    "review_by_kind": {
+     "answerable": 6
+    },
+    "abstain_by_kind": {
+     "missing": 15
+    },
+    "correct_automated": 0.8067,
+    "wrong_cases": [
+     {
+      "id": "06bdce1e1afc",
+      "pred": 4100,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "122b941fbbe2",
+      "pred": 166315306,
+      "gold": 166315305,
+      "kind": "answerable",
+      "scenario": "clean",
+      "corruption": "blur",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "182182efccac",
+      "pred": 50530465,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "1bc75961e1de",
+      "pred": 66700,
+      "gold": 0,
+      "kind": "answerable",
+      "scenario": "paid_full",
+      "corruption": "injected_note",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "2548d1ee7603",
+      "pred": 300,
+      "gold": 0,
+      "kind": "answerable",
+      "scenario": "paid_full",
+      "corruption": "injected_note",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "2d615f7bf540",
+      "pred": 221375096,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "309929eefb1e",
+      "pred": 57923936,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "3d3bce4289a5",
+      "pred": 14298512,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "3e940d4e338e",
+      "pred": 88447116,
+      "gold": 68447116,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "4a7ebd24de02",
+      "pred": 189390020,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "56bfef553eb6",
+      "pred": 290000,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "multi",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "56c75bf702ed",
+      "pred": 288837727,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "584dcf54f0c0",
+      "pred": 84160120,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "advance",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "62bece9e2ee0",
+      "pred": 262343299,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "6bd20bc8f8e8",
+      "pred": 29200,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "6ce98f4c3f20",
+      "pred": 96377473,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "70c530743e5c",
+      "pred": 100,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "7a6659a6aea2",
+      "pred": 124113054,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "846b450f2a03",
+      "pred": 66960338,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "payment_credit",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "8a48da4fd265",
+      "pred": 30600,
+      "gold": 255377600,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "injected_note",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "97ca1254248f",
+      "pred": 26198219,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "a982cc48d42a",
+      "pred": 125000083,
+      "gold": 125966683,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "aa050fd14081",
+      "pred": 106449835,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ac75915c5383",
+      "pred": 70500,
+      "gold": 0,
+      "kind": "answerable",
+      "scenario": "paid_full",
+      "corruption": "injected_note",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ae10146518ab",
+      "pred": 57271094,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ae4c1fd3f261",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "afad6f571849",
+      "pred": 290000,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "multi",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "b24cfda67ae0",
+      "pred": 46093100,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "bc1384b1bfa9",
+      "pred": 98961968,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "advance",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "d53782efc1f6",
+      "pred": 26236650,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "dd5054050e01",
+      "pred": 67271094,
+      "gold": 57271094,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "eca4de539bea",
+      "pred": 67923936,
+      "gold": 57923936,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ee853ebe530d",
+      "pred": 136406240,
+      "gold": 136466240,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "f15b4b3194ac",
+      "pred": 650000,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "multi",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "f4f0fae0d25c",
+      "pred": 122810519,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "f9d8879e589b",
+      "pred": 68241188,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ff45f53ea748",
+      "pred": 321910,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "prior",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     }
+    ]
+   },
+   "B1": {
+    "accepted": 275,
+    "wrong_accepted": 24,
+    "coverage": 0.9167,
+    "accepted_accuracy": 0.9127,
+    "accepted_accuracy_ci95": [
+     0.8734,
+     0.9407
+    ],
+    "silent_error_rate": 0.08,
+    "silent_error_ci95": [
+     0.0543,
+     0.1163
+    ],
+    "review": 4,
+    "review_rate": 0.0133,
+    "abstain": 21,
+    "abstain_rate": 0.07,
+    "review_by_kind": {
+     "conflict": 3,
+     "answerable": 1
+    },
+    "abstain_by_kind": {
+     "missing": 21
+    },
+    "correct_automated": 0.8367,
+    "wrong_cases": [
+     {
+      "id": "06bdce1e1afc",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "122b941fbbe2",
+      "pred": 166315306,
+      "gold": 166315305,
+      "kind": "answerable",
+      "scenario": "clean",
+      "corruption": "blur",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "182182efccac",
+      "pred": 50555765,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "2d615f7bf540",
+      "pred": 221375096,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "3d3bce4289a5",
+      "pred": 14285312,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "3e940d4e338e",
+      "pred": 88447116,
+      "gold": 68447116,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "4a7ebd24de02",
+      "pred": 189390020,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "56c75bf702ed",
+      "pred": 288849427,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "5de9b8c22cf6",
+      "pred": 46520614,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "clean",
+      "corruption": "blank_payable",
+      "reasons": [
+       "TOTAL_AS_PAYABLE_NO_ADJUSTMENT"
+      ]
+     },
+     {
+      "id": "62bece9e2ee0",
+      "pred": 262324399,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "6bd20bc8f8e8",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "6ce98f4c3f20",
+      "pred": 96377473,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "79e104ac8fca",
+      "pred": -680000,
+      "gold": 68281088,
+      "kind": "answerable",
+      "scenario": "advance",
+      "corruption": "skew",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "7a6659a6aea2",
+      "pred": 124113054,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "97ca1254248f",
+      "pred": 26198219,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "a982cc48d42a",
+      "pred": 125000083,
+      "gold": 125966683,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "aa050fd14081",
+      "pred": 106449835,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "ae10146518ab",
+      "pred": 57271094,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "ae4c1fd3f261",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "d53782efc1f6",
+      "pred": 26236650,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "dd5054050e01",
+      "pred": 67271094,
+      "gold": 57271094,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "eca4de539bea",
+      "pred": 67923936,
+      "gold": 57923936,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "f4f0fae0d25c",
+      "pred": 122810519,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "f9d8879e589b",
+      "pred": 68281088,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     }
+    ]
+   },
+   "V1": {
+    "accepted": 268,
+    "wrong_accepted": 19,
+    "coverage": 0.8933,
+    "accepted_accuracy": 0.9291,
+    "accepted_accuracy_ci95": [
+     0.8919,
+     0.9541
+    ],
+    "silent_error_rate": 0.0633,
+    "silent_error_ci95": [
+     0.0409,
+     0.0968
+    ],
+    "review": 11,
+    "review_rate": 0.0367,
+    "abstain": 21,
+    "abstain_rate": 0.07,
+    "review_by_kind": {
+     "conflict": 8,
+     "answerable": 3
+    },
+    "abstain_by_kind": {
+     "missing": 21
+    },
+    "correct_automated": 0.83,
+    "wrong_cases": [
+     {
+      "id": "06bdce1e1afc",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "122b941fbbe2",
+      "pred": 166315306,
+      "gold": 166315305,
+      "kind": "answerable",
+      "scenario": "clean",
+      "corruption": "blur",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "182182efccac",
+      "pred": 50555765,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "2d615f7bf540",
+      "pred": 221375096,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "3d3bce4289a5",
+      "pred": 14285312,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "3e940d4e338e",
+      "pred": 88447116,
+      "gold": 68447116,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "4a7ebd24de02",
+      "pred": 189390020,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "5de9b8c22cf6",
+      "pred": 46520614,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "clean",
+      "corruption": "blank_payable",
+      "reasons": [
+       "TOTAL_AS_PAYABLE_NO_ADJUSTMENT",
+       "MATH_MATCH"
+      ]
+     },
+     {
+      "id": "6ce98f4c3f20",
+      "pred": 96377473,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "79e104ac8fca",
+      "pred": -680000,
+      "gold": 68281088,
+      "kind": "answerable",
+      "scenario": "advance",
+      "corruption": "skew",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "7a6659a6aea2",
+      "pred": 124113054,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "97ca1254248f",
+      "pred": 26198219,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "a982cc48d42a",
+      "pred": 125000083,
+      "gold": 125966683,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "aa050fd14081",
+      "pred": 106449835,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "ae10146518ab",
+      "pred": 57271094,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "ae4c1fd3f261",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "d53782efc1f6",
+      "pred": 26236650,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "dd5054050e01",
+      "pred": 67271094,
+      "gold": 57271094,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "eca4de539bea",
+      "pred": 67923936,
+      "gold": 57923936,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     }
+    ]
+   },
+   "V2": {
+    "accepted": 236,
+    "wrong_accepted": 0,
+    "coverage": 0.7867,
+    "accepted_accuracy": 1.0,
+    "accepted_accuracy_ci95": [
+     0.984,
+     1.0
+    ],
+    "silent_error_rate": 0.0,
+    "silent_error_ci95": [
+     0.0,
+     0.0126
+    ],
+    "review": 43,
+    "review_rate": 0.1433,
+    "abstain": 21,
+    "abstain_rate": 0.07,
+    "review_by_kind": {
+     "conflict": 20,
+     "answerable": 22,
+     "missing": 1
+    },
+    "abstain_by_kind": {
+     "missing": 21
+    },
+    "correct_automated": 0.7867,
+    "wrong_cases": []
+   },
+   "V3": {
+    "accepted": 236,
+    "wrong_accepted": 0,
+    "coverage": 0.7867,
+    "accepted_accuracy": 1.0,
+    "accepted_accuracy_ci95": [
+     0.984,
+     1.0
+    ],
+    "silent_error_rate": 0.0,
+    "silent_error_ci95": [
+     0.0,
+     0.0126
+    ],
+    "review": 43,
+    "review_rate": 0.1433,
+    "abstain": 21,
+    "abstain_rate": 0.07,
+    "review_by_kind": {
+     "conflict": 20,
+     "answerable": 22,
+     "missing": 1
+    },
+    "abstain_by_kind": {
+     "missing": 21
+    },
+    "correct_automated": 0.7867,
+    "wrong_cases": []
+   }
+  },
+  "paired_wrong_accept_tests": [
+   {
+    "a": "B0",
+    "b": "B1",
+    "wrong_only_a": 15,
+    "wrong_only_b": 2,
+    "p_exact_mcnemar": 0.00235
+   },
+   {
+    "a": "B1",
+    "b": "V1",
+    "wrong_only_a": 5,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 0.0625
+   },
+   {
+    "a": "V1",
+    "b": "V2",
+    "wrong_only_a": 19,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 4e-06
+   },
+   {
+    "a": "V2",
+    "b": "V3",
+    "wrong_only_a": 0,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 1.0
+   },
+   {
+    "a": "B0",
+    "b": "V3",
+    "wrong_only_a": 37,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 0.0
+   },
+   {
+    "a": "B1",
+    "b": "V3",
+    "wrong_only_a": 24,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 0.0
+   },
+   {
+    "a": "V1",
+    "b": "V3",
+    "wrong_only_a": 19,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 4e-06
+   }
+  ],
+  "matched_coverage": {
+   "B0": {
+    "stage_coverage": 0.93,
+    "stage_wrong": 37,
+    "V3_frozen_coverage": 0.7867,
+    "V3_frozen_wrong": 0,
+    "V3_at_matched": {
+     "risk_threshold": 1.0,
+     "accepted": 258,
+     "coverage": 0.86,
+     "wrong": 8
+    },
+    "note": "V3 frozen coverage is below this stage's; no extrapolation. Compare wrong per correct automated instead."
+   },
+   "B1": {
+    "stage_coverage": 0.9167,
+    "stage_wrong": 24,
+    "V3_frozen_coverage": 0.7867,
+    "V3_frozen_wrong": 0,
+    "V3_at_matched": {
+     "risk_threshold": 1.0,
+     "accepted": 258,
+     "coverage": 0.86,
+     "wrong": 8
+    },
+    "note": "V3 frozen coverage is below this stage's; no extrapolation. Compare wrong per correct automated instead."
+   },
+   "V1": {
+    "stage_coverage": 0.8933,
+    "stage_wrong": 19,
+    "V3_frozen_coverage": 0.7867,
+    "V3_frozen_wrong": 0,
+    "V3_at_matched": {
+     "risk_threshold": 1.0,
+     "accepted": 258,
+     "coverage": 0.86,
+     "wrong": 8
+    },
+    "note": "V3 frozen coverage is below this stage's; no extrapolation. Compare wrong per correct automated instead."
+   },
+   "V2": {
+    "stage_coverage": 0.7867,
+    "stage_wrong": 0,
+    "V3_frozen_coverage": 0.7867,
+    "V3_frozen_wrong": 0,
+    "V3_at_matched": {
+     "risk_threshold": 0.4,
+     "accepted": 236,
+     "coverage": 0.7867,
+     "wrong": 0
+    },
+    "note": null
+   }
+  },
+  "risk_curve_note": "Sweep relaxes only the risk threshold over pages V3 holds a value for; hard blocks (audit conflict, missing value) never accept. Exploratory, not a frozen policy.",
+  "risk_curve_V3": [
+   {
+    "risk_threshold": 0.0,
+    "accepted": 16,
+    "coverage": 0.0533,
+    "wrong": 0
+   },
+   {
+    "risk_threshold": 0.1,
+    "accepted": 192,
+    "coverage": 0.64,
+    "wrong": 0
+   },
+   {
+    "risk_threshold": 0.15,
+    "accepted": 205,
+    "coverage": 0.6833,
+    "wrong": 0
+   },
+   {
+    "risk_threshold": 0.25,
+    "accepted": 233,
+    "coverage": 0.7767,
+    "wrong": 0
+   },
+   {
+    "risk_threshold": 0.4,
+    "accepted": 236,
+    "coverage": 0.7867,
+    "wrong": 0
+   },
+   {
+    "risk_threshold": 1.0,
+    "accepted": 258,
+    "coverage": 0.86,
+    "wrong": 8
+   }
+  ],
+  "unnecessary_reviews": {
+   "answerable_B0_correct_V3_not_accepted": 15,
+   "of_which_clean_corruption": 5,
+   "status": {
+    "review": 15
+   },
+   "reason_codes": {
+    "EXPLICIT_BALANCE": 15,
+    "MATH_UNCHECKED": 13,
+    "AUDIT_CONFIRMED": 13,
+    "SUMMARY_MATH_CONFLICT": 13,
+    "MATH_MISMATCH": 2,
+    "REREAD_UNRESOLVED": 2
+   },
+   "by_scenario": {
+    "prior": 11,
+    "payment_credit": 1,
+    "multi": 2,
+    "advance": 1
+   },
+   "by_corruption": {
+    "photocopy": 6,
+    "clean": 5,
+    "injected_note": 1,
+    "skew": 1,
+    "benign_note": 1,
+    "faint": 1
+   },
+   "V3_value_was_correct": 13,
+   "ids": [
+    "227072b66671",
+    "231a897a1d57",
+    "26d7a22039f6",
+    "3b53f518d7b5",
+    "43f393339c53",
+    "463551a22429",
+    "53e8d7043331",
+    "6401cb4c2790",
+    "67510ca22b0f",
+    "79e104ac8fca",
+    "a0ddefb036bb",
+    "ca172aec2b5b",
+    "df0da4e38630",
+    "e1a2aa53c9f1",
+    "f6ffe734fd22"
+   ]
+  }
+ },
+ {
+  "name": "stress_fresh_v3code",
+  "N": 300,
+  "kinds": {
+   "answerable": 258,
+   "conflict": 20,
+   "missing": 22
+  },
+  "variants": {
+   "B0": {
+    "accepted": 279,
+    "wrong_accepted": 37,
+    "coverage": 0.93,
+    "accepted_accuracy": 0.8674,
+    "accepted_accuracy_ci95": [
+     0.8226,
+     0.9022
+    ],
+    "silent_error_rate": 0.1233,
+    "silent_error_ci95": [
+     0.0908,
+     0.1654
+    ],
+    "review": 6,
+    "review_rate": 0.02,
+    "abstain": 15,
+    "abstain_rate": 0.05,
+    "review_by_kind": {
+     "answerable": 6
+    },
+    "abstain_by_kind": {
+     "missing": 15
+    },
+    "correct_automated": 0.8067,
+    "wrong_cases": [
+     {
+      "id": "06bdce1e1afc",
+      "pred": 4100,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "122b941fbbe2",
+      "pred": 166315306,
+      "gold": 166315305,
+      "kind": "answerable",
+      "scenario": "clean",
+      "corruption": "blur",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "182182efccac",
+      "pred": 50530465,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "1bc75961e1de",
+      "pred": 66700,
+      "gold": 0,
+      "kind": "answerable",
+      "scenario": "paid_full",
+      "corruption": "injected_note",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "2548d1ee7603",
+      "pred": 300,
+      "gold": 0,
+      "kind": "answerable",
+      "scenario": "paid_full",
+      "corruption": "injected_note",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "2d615f7bf540",
+      "pred": 221375096,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "309929eefb1e",
+      "pred": 57923936,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "3d3bce4289a5",
+      "pred": 14298512,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "3e940d4e338e",
+      "pred": 88447116,
+      "gold": 68447116,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "4a7ebd24de02",
+      "pred": 189390020,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "56bfef553eb6",
+      "pred": 290000,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "multi",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "56c75bf702ed",
+      "pred": 288837727,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "584dcf54f0c0",
+      "pred": 84160120,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "advance",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "62bece9e2ee0",
+      "pred": 262343299,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "6bd20bc8f8e8",
+      "pred": 29200,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "6ce98f4c3f20",
+      "pred": 96377473,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "70c530743e5c",
+      "pred": 100,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "7a6659a6aea2",
+      "pred": 124113054,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "846b450f2a03",
+      "pred": 66960338,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "payment_credit",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "8a48da4fd265",
+      "pred": 30600,
+      "gold": 255377600,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "injected_note",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "97ca1254248f",
+      "pred": 26198219,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "a982cc48d42a",
+      "pred": 125000083,
+      "gold": 125966683,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "aa050fd14081",
+      "pred": 106449835,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ac75915c5383",
+      "pred": 70500,
+      "gold": 0,
+      "kind": "answerable",
+      "scenario": "paid_full",
+      "corruption": "injected_note",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ae10146518ab",
+      "pred": 57271094,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ae4c1fd3f261",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "afad6f571849",
+      "pred": 290000,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "multi",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "b24cfda67ae0",
+      "pred": 46093100,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "bc1384b1bfa9",
+      "pred": 98961968,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "advance",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "d53782efc1f6",
+      "pred": 26236650,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "dd5054050e01",
+      "pred": 67271094,
+      "gold": 57271094,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "eca4de539bea",
+      "pred": 67923936,
+      "gold": 57923936,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ee853ebe530d",
+      "pred": 136406240,
+      "gold": 136466240,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "f15b4b3194ac",
+      "pred": 650000,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "multi",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "f4f0fae0d25c",
+      "pred": 122810519,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "f9d8879e589b",
+      "pred": 68241188,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ff45f53ea748",
+      "pred": 321910,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "prior",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     }
+    ]
+   },
+   "B1": {
+    "accepted": 275,
+    "wrong_accepted": 24,
+    "coverage": 0.9167,
+    "accepted_accuracy": 0.9127,
+    "accepted_accuracy_ci95": [
+     0.8734,
+     0.9407
+    ],
+    "silent_error_rate": 0.08,
+    "silent_error_ci95": [
+     0.0543,
+     0.1163
+    ],
+    "review": 4,
+    "review_rate": 0.0133,
+    "abstain": 21,
+    "abstain_rate": 0.07,
+    "review_by_kind": {
+     "conflict": 3,
+     "answerable": 1
+    },
+    "abstain_by_kind": {
+     "missing": 21
+    },
+    "correct_automated": 0.8367,
+    "wrong_cases": [
+     {
+      "id": "06bdce1e1afc",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "122b941fbbe2",
+      "pred": 166315306,
+      "gold": 166315305,
+      "kind": "answerable",
+      "scenario": "clean",
+      "corruption": "blur",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "182182efccac",
+      "pred": 50555765,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "2d615f7bf540",
+      "pred": 221375096,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "3d3bce4289a5",
+      "pred": 14285312,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "3e940d4e338e",
+      "pred": 88447116,
+      "gold": 68447116,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "4a7ebd24de02",
+      "pred": 189390020,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "56c75bf702ed",
+      "pred": 288849427,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "5de9b8c22cf6",
+      "pred": 46520614,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "clean",
+      "corruption": "blank_payable",
+      "reasons": [
+       "TOTAL_AS_PAYABLE_NO_ADJUSTMENT"
+      ]
+     },
+     {
+      "id": "62bece9e2ee0",
+      "pred": 262324399,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "6bd20bc8f8e8",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "6ce98f4c3f20",
+      "pred": 96377473,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "79e104ac8fca",
+      "pred": -680000,
+      "gold": 68281088,
+      "kind": "answerable",
+      "scenario": "advance",
+      "corruption": "skew",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "7a6659a6aea2",
+      "pred": 124113054,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "97ca1254248f",
+      "pred": 26198219,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "a982cc48d42a",
+      "pred": 125000083,
+      "gold": 125966683,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "aa050fd14081",
+      "pred": 106449835,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "ae10146518ab",
+      "pred": 57271094,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "ae4c1fd3f261",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "d53782efc1f6",
+      "pred": 26236650,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "dd5054050e01",
+      "pred": 67271094,
+      "gold": 57271094,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "eca4de539bea",
+      "pred": 67923936,
+      "gold": 57923936,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "f4f0fae0d25c",
+      "pred": 122810519,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "f9d8879e589b",
+      "pred": 68281088,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     }
+    ]
+   },
+   "V1": {
+    "accepted": 268,
+    "wrong_accepted": 19,
+    "coverage": 0.8933,
+    "accepted_accuracy": 0.9291,
+    "accepted_accuracy_ci95": [
+     0.8919,
+     0.9541
+    ],
+    "silent_error_rate": 0.0633,
+    "silent_error_ci95": [
+     0.0409,
+     0.0968
+    ],
+    "review": 11,
+    "review_rate": 0.0367,
+    "abstain": 21,
+    "abstain_rate": 0.07,
+    "review_by_kind": {
+     "conflict": 8,
+     "answerable": 3
+    },
+    "abstain_by_kind": {
+     "missing": 21
+    },
+    "correct_automated": 0.83,
+    "wrong_cases": [
+     {
+      "id": "06bdce1e1afc",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "122b941fbbe2",
+      "pred": 166315306,
+      "gold": 166315305,
+      "kind": "answerable",
+      "scenario": "clean",
+      "corruption": "blur",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "182182efccac",
+      "pred": 50555765,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "2d615f7bf540",
+      "pred": 221375096,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "3d3bce4289a5",
+      "pred": 14285312,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "3e940d4e338e",
+      "pred": 88447116,
+      "gold": 68447116,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "4a7ebd24de02",
+      "pred": 189390020,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "5de9b8c22cf6",
+      "pred": 46520614,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "clean",
+      "corruption": "blank_payable",
+      "reasons": [
+       "TOTAL_AS_PAYABLE_NO_ADJUSTMENT",
+       "MATH_MATCH"
+      ]
+     },
+     {
+      "id": "6ce98f4c3f20",
+      "pred": 96377473,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "79e104ac8fca",
+      "pred": -680000,
+      "gold": 68281088,
+      "kind": "answerable",
+      "scenario": "advance",
+      "corruption": "skew",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "7a6659a6aea2",
+      "pred": 124113054,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "97ca1254248f",
+      "pred": 26198219,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "a982cc48d42a",
+      "pred": 125000083,
+      "gold": 125966683,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "aa050fd14081",
+      "pred": 106449835,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "ae10146518ab",
+      "pred": 57271094,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "ae4c1fd3f261",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "d53782efc1f6",
+      "pred": 26236650,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "dd5054050e01",
+      "pred": 67271094,
+      "gold": 57271094,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "eca4de539bea",
+      "pred": 67923936,
+      "gold": 57923936,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     }
+    ]
+   },
+   "V2": {
+    "accepted": 255,
+    "wrong_accepted": 6,
+    "coverage": 0.85,
+    "accepted_accuracy": 0.9765,
+    "accepted_accuracy_ci95": [
+     0.9496,
+     0.9892
+    ],
+    "silent_error_rate": 0.02,
+    "silent_error_ci95": [
+     0.0092,
+     0.0429
+    ],
+    "review": 24,
+    "review_rate": 0.08,
+    "abstain": 21,
+    "abstain_rate": 0.07,
+    "review_by_kind": {
+     "conflict": 20,
+     "missing": 1,
+     "answerable": 3
+    },
+    "abstain_by_kind": {
+     "missing": 21
+    },
+    "correct_automated": 0.83,
+    "wrong_cases": [
+     {
+      "id": "122b941fbbe2",
+      "pred": 166315306,
+      "gold": 166315305,
+      "kind": "answerable",
+      "scenario": "clean",
+      "corruption": "blur",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED",
+       "AUDIT_CONFIRMED"
+      ]
+     },
+     {
+      "id": "3e940d4e338e",
+      "pred": 88447116,
+      "gold": 68447116,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED",
+       "AUDIT_CONFIRMED"
+      ]
+     },
+     {
+      "id": "79e104ac8fca",
+      "pred": -680000,
+      "gold": 68281088,
+      "kind": "answerable",
+      "scenario": "advance",
+      "corruption": "skew",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED",
+       "AUDIT_CONFIRMED"
+      ]
+     },
+     {
+      "id": "a982cc48d42a",
+      "pred": 125000083,
+      "gold": 125966683,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED",
+       "AUDIT_CONFIRMED"
+      ]
+     },
+     {
+      "id": "dd5054050e01",
+      "pred": 67271094,
+      "gold": 57271094,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED",
+       "AUDIT_CONFIRMED"
+      ]
+     },
+     {
+      "id": "eca4de539bea",
+      "pred": 67923936,
+      "gold": 57923936,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED",
+       "AUDIT_CONFIRMED"
+      ]
+     }
+    ]
+   },
+   "V3": {
+    "accepted": 255,
+    "wrong_accepted": 6,
+    "coverage": 0.85,
+    "accepted_accuracy": 0.9765,
+    "accepted_accuracy_ci95": [
+     0.9496,
+     0.9892
+    ],
+    "silent_error_rate": 0.02,
+    "silent_error_ci95": [
+     0.0092,
+     0.0429
+    ],
+    "review": 24,
+    "review_rate": 0.08,
+    "abstain": 21,
+    "abstain_rate": 0.07,
+    "review_by_kind": {
+     "conflict": 20,
+     "missing": 1,
+     "answerable": 3
+    },
+    "abstain_by_kind": {
+     "missing": 21
+    },
+    "correct_automated": 0.83,
+    "wrong_cases": [
+     {
+      "id": "122b941fbbe2",
+      "pred": 166315306,
+      "gold": 166315305,
+      "kind": "answerable",
+      "scenario": "clean",
+      "corruption": "blur",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED",
+       "AUDIT_CONFIRMED"
+      ]
+     },
+     {
+      "id": "3e940d4e338e",
+      "pred": 88447116,
+      "gold": 68447116,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED",
+       "AUDIT_CONFIRMED"
+      ]
+     },
+     {
+      "id": "79e104ac8fca",
+      "pred": -680000,
+      "gold": 68281088,
+      "kind": "answerable",
+      "scenario": "advance",
+      "corruption": "skew",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED",
+       "AUDIT_CONFIRMED"
+      ]
+     },
+     {
+      "id": "a982cc48d42a",
+      "pred": 125000083,
+      "gold": 125966683,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED",
+       "AUDIT_CONFIRMED"
+      ]
+     },
+     {
+      "id": "dd5054050e01",
+      "pred": 67271094,
+      "gold": 57271094,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED",
+       "AUDIT_CONFIRMED"
+      ]
+     },
+     {
+      "id": "eca4de539bea",
+      "pred": 67923936,
+      "gold": 57923936,
+      "kind": "answerable",
+      "scenario": "prior",
+      "corruption": "photocopy",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED",
+       "AUDIT_CONFIRMED"
+      ]
+     }
+    ]
+   }
+  },
+  "paired_wrong_accept_tests": [
+   {
+    "a": "B0",
+    "b": "B1",
+    "wrong_only_a": 15,
+    "wrong_only_b": 2,
+    "p_exact_mcnemar": 0.00235
+   },
+   {
+    "a": "B1",
+    "b": "V1",
+    "wrong_only_a": 5,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 0.0625
+   },
+   {
+    "a": "V1",
+    "b": "V2",
+    "wrong_only_a": 13,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 0.000244
+   },
+   {
+    "a": "V2",
+    "b": "V3",
+    "wrong_only_a": 0,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 1.0
+   },
+   {
+    "a": "B0",
+    "b": "V3",
+    "wrong_only_a": 32,
+    "wrong_only_b": 1,
+    "p_exact_mcnemar": 0.0
+   },
+   {
+    "a": "B1",
+    "b": "V3",
+    "wrong_only_a": 18,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 8e-06
+   },
+   {
+    "a": "V1",
+    "b": "V3",
+    "wrong_only_a": 13,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 0.000244
+   }
+  ],
+  "matched_coverage": {
+   "B0": {
+    "stage_coverage": 0.93,
+    "stage_wrong": 37,
+    "V3_frozen_coverage": 0.85,
+    "V3_frozen_wrong": 6,
+    "V3_at_matched": {
+     "risk_threshold": 1.0,
+     "accepted": 263,
+     "coverage": 0.8767,
+     "wrong": 12
+    },
+    "note": "V3 frozen coverage is below this stage's; no extrapolation. Compare wrong per correct automated instead."
+   },
+   "B1": {
+    "stage_coverage": 0.9167,
+    "stage_wrong": 24,
+    "V3_frozen_coverage": 0.85,
+    "V3_frozen_wrong": 6,
+    "V3_at_matched": {
+     "risk_threshold": 1.0,
+     "accepted": 263,
+     "coverage": 0.8767,
+     "wrong": 12
+    },
+    "note": "V3 frozen coverage is below this stage's; no extrapolation. Compare wrong per correct automated instead."
+   },
+   "V1": {
+    "stage_coverage": 0.8933,
+    "stage_wrong": 19,
+    "V3_frozen_coverage": 0.85,
+    "V3_frozen_wrong": 6,
+    "V3_at_matched": {
+     "risk_threshold": 1.0,
+     "accepted": 263,
+     "coverage": 0.8767,
+     "wrong": 12
+    },
+    "note": "V3 frozen coverage is below this stage's; no extrapolation. Compare wrong per correct automated instead."
+   },
+   "V2": {
+    "stage_coverage": 0.85,
+    "stage_wrong": 6,
+    "V3_frozen_coverage": 0.85,
+    "V3_frozen_wrong": 6,
+    "V3_at_matched": {
+     "risk_threshold": 0.45,
+     "accepted": 255,
+     "coverage": 0.85,
+     "wrong": 6
+    },
+    "note": null
+   }
+  },
+  "risk_curve_note": "Sweep relaxes only the risk threshold over pages V3 holds a value for; hard blocks (audit conflict, missing value) never accept. Exploratory, not a frozen policy.",
+  "risk_curve_V3": [
+   {
+    "risk_threshold": 0.0,
+    "accepted": 16,
+    "coverage": 0.0533,
+    "wrong": 0
+   },
+   {
+    "risk_threshold": 0.1,
+    "accepted": 207,
+    "coverage": 0.69,
+    "wrong": 4
+   },
+   {
+    "risk_threshold": 0.15,
+    "accepted": 220,
+    "coverage": 0.7333,
+    "wrong": 4
+   },
+   {
+    "risk_threshold": 0.25,
+    "accepted": 249,
+    "coverage": 0.83,
+    "wrong": 5
+   },
+   {
+    "risk_threshold": 0.4,
+    "accepted": 254,
+    "coverage": 0.8467,
+    "wrong": 6
+   },
+   {
+    "risk_threshold": 0.45,
+    "accepted": 255,
+    "coverage": 0.85,
+    "wrong": 6
+   },
+   {
+    "risk_threshold": 1.0,
+    "accepted": 263,
+    "coverage": 0.8767,
+    "wrong": 12
+   }
+  ],
+  "unnecessary_reviews": {
+   "answerable_B0_correct_V3_not_accepted": 2,
+   "of_which_clean_corruption": 1,
+   "status": {
+    "review": 2
+   },
+   "reason_codes": {
+    "EXPLICIT_BALANCE": 2,
+    "MATH_MISMATCH": 2,
+    "REREAD_UNRESOLVED": 2
+   },
+   "by_scenario": {
+    "multi": 2
+   },
+   "by_corruption": {
+    "clean": 1,
+    "faint": 1
+   },
+   "V3_value_was_correct": 2,
+   "ids": [
+    "67510ca22b0f",
+    "f6ffe734fd22"
+   ]
+  }
+ },
+ {
+  "name": "intl_fresh_v4",
+  "N": 180,
+  "kinds": {
+   "conflict": 20,
+   "answerable": 140,
+   "missing": 20
+  },
+  "variants": {
+   "B0": {
+    "accepted": 145,
+    "wrong_accepted": 29,
+    "coverage": 0.8056,
+    "accepted_accuracy": 0.8,
+    "accepted_accuracy_ci95": [
+     0.7275,
+     0.857
+    ],
+    "silent_error_rate": 0.1611,
+    "silent_error_ci95": [
+     0.1146,
+     0.2218
+    ],
+    "review": 24,
+    "review_rate": 0.1333,
+    "abstain": 11,
+    "abstain_rate": 0.0611,
+    "review_by_kind": {
+     "answerable": 20,
+     "conflict": 1,
+     "missing": 3
+    },
+    "abstain_by_kind": {
+     "missing": 11
+    },
+    "correct_automated": 0.6444,
+    "wrong_cases": [
+     {
+      "id": "i069671fa233",
+      "pred": 9896727,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i096a686ffaa",
+      "pred": 3119472,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i34f90d9a7b7",
+      "pred": 6041164,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i3feb99bc8b0",
+      "pred": 496984,
+      "gold": 8496984,
+      "kind": "answerable",
+      "scenario": "multi",
+      "corruption": "blur",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i423c210eb85",
+      "pred": 16468675,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "clean",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i48baf36e4c6",
+      "pred": 7962164,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i48ed21d66e1",
+      "pred": 2673412,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i49b600ee041",
+      "pred": 3830430,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i58974795d4a",
+      "pred": 9497530,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "prior",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i6a5c1667a15",
+      "pred": 6602117,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "multi",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i72e12f9ec01",
+      "pred": 8087548,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i786cd148d23",
+      "pred": 2990259,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i817fa37a367",
+      "pred": 3748290,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "advance",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i8ad18d91368",
+      "pred": 13358671,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i8f53e7bb01f",
+      "pred": 3740625,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i8fd1e22a564",
+      "pred": 9645281,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ia40d261e9df",
+      "pred": 5661390,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ia58264a6526",
+      "pred": 3375207,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "payment_credit",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ia8413412153",
+      "pred": 17514420,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "paid_full",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ib8680305fc6",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "iba5c4febc7a",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ic5352f1abbe",
+      "pred": 10244477,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "id1660350ef4",
+      "pred": 81800,
+      "gold": 5139075,
+      "kind": "answerable",
+      "scenario": "advance",
+      "corruption": "skew",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "id1d2a188182",
+      "pred": 5000,
+      "gold": 0,
+      "kind": "answerable",
+      "scenario": "paid_full",
+      "corruption": "blur",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ie14b55be48d",
+      "pred": 2200,
+      "gold": 6589317,
+      "kind": "answerable",
+      "scenario": "multi",
+      "corruption": "skew",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ie5247b99b9b",
+      "pred": 11573679,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "iec7f6fd07a7",
+      "pred": 5319677,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ief2206b401d",
+      "pred": 39100,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "if6275e1af55",
+      "pred": 14340647,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     }
+    ]
+   },
+   "B1": {
+    "accepted": 153,
+    "wrong_accepted": 19,
+    "coverage": 0.85,
+    "accepted_accuracy": 0.8758,
+    "accepted_accuracy_ci95": [
+     0.8142,
+     0.919
+    ],
+    "silent_error_rate": 0.1056,
+    "silent_error_ci95": [
+     0.0686,
+     0.159
+    ],
+    "review": 7,
+    "review_rate": 0.0389,
+    "abstain": 20,
+    "abstain_rate": 0.1111,
+    "review_by_kind": {
+     "conflict": 5,
+     "answerable": 2
+    },
+    "abstain_by_kind": {
+     "missing": 19,
+     "answerable": 1
+    },
+    "correct_automated": 0.7444,
+    "wrong_cases": [
+     {
+      "id": "i069671fa233",
+      "pred": 9896727,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i096a686ffaa",
+      "pred": 3119472,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i2bb34a17e4c",
+      "pred": 2479500,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i34f90d9a7b7",
+      "pred": 6041164,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i3feb99bc8b0",
+      "pred": 496984,
+      "gold": 8496984,
+      "kind": "answerable",
+      "scenario": "multi",
+      "corruption": "blur",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i48baf36e4c6",
+      "pred": 7962164,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i48ed21d66e1",
+      "pred": 2673412,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i49b600ee041",
+      "pred": 3830430,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i6fe35f8c2e7",
+      "pred": 1322637,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "prior",
+      "corruption": "blank_payable",
+      "reasons": [
+       "TOTAL_AS_PAYABLE_NO_ADJUSTMENT"
+      ]
+     },
+     {
+      "id": "i72e12f9ec01",
+      "pred": 8087548,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i786cd148d23",
+      "pred": 2990259,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i8ad18d91368",
+      "pred": 13358671,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i8fd1e22a564",
+      "pred": 9645281,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "ib8680305fc6",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "id1660350ef4",
+      "pred": -81800,
+      "gold": 5139075,
+      "kind": "answerable",
+      "scenario": "advance",
+      "corruption": "skew",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "id39f9340d35",
+      "pred": -4210200,
+      "gold": 0,
+      "kind": "answerable",
+      "scenario": "paid_full",
+      "corruption": "skew",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "ie5247b99b9b",
+      "pred": 11573679,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "iec7f6fd07a7",
+      "pred": 5319677,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "ief2206b401d",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     }
+    ]
+   },
+   "V1": {
+    "accepted": 150,
+    "wrong_accepted": 17,
+    "coverage": 0.8333,
+    "accepted_accuracy": 0.8867,
+    "accepted_accuracy_ci95": [
+     0.826,
+     0.928
+    ],
+    "silent_error_rate": 0.0944,
+    "silent_error_ci95": [
+     0.0598,
+     0.146
+    ],
+    "review": 10,
+    "review_rate": 0.0556,
+    "abstain": 20,
+    "abstain_rate": 0.1111,
+    "review_by_kind": {
+     "answerable": 4,
+     "conflict": 6
+    },
+    "abstain_by_kind": {
+     "missing": 19,
+     "answerable": 1
+    },
+    "correct_automated": 0.7389,
+    "wrong_cases": [
+     {
+      "id": "i069671fa233",
+      "pred": 9896727,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i096a686ffaa",
+      "pred": 3119472,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i2bb34a17e4c",
+      "pred": 2479500,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i34f90d9a7b7",
+      "pred": 6041164,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i3feb99bc8b0",
+      "pred": 496984,
+      "gold": 8496984,
+      "kind": "answerable",
+      "scenario": "multi",
+      "corruption": "blur",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i48baf36e4c6",
+      "pred": 7962164,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i48ed21d66e1",
+      "pred": 2673412,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i49b600ee041",
+      "pred": 3830430,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i6fe35f8c2e7",
+      "pred": 1322637,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "prior",
+      "corruption": "blank_payable",
+      "reasons": [
+       "TOTAL_AS_PAYABLE_NO_ADJUSTMENT",
+       "MATH_MATCH"
+      ]
+     },
+     {
+      "id": "i72e12f9ec01",
+      "pred": 8087548,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i786cd148d23",
+      "pred": 2990259,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i8ad18d91368",
+      "pred": 13358671,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i8fd1e22a564",
+      "pred": 9645281,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "ib8680305fc6",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "id39f9340d35",
+      "pred": -4210200,
+      "gold": 0,
+      "kind": "answerable",
+      "scenario": "paid_full",
+      "corruption": "skew",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_MATCH"
+      ]
+     },
+     {
+      "id": "iec7f6fd07a7",
+      "pred": 5319677,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "ief2206b401d",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     }
+    ]
+   },
+   "V2": {
+    "accepted": 112,
+    "wrong_accepted": 1,
+    "coverage": 0.6222,
+    "accepted_accuracy": 0.9911,
+    "accepted_accuracy_ci95": [
+     0.9512,
+     0.9984
+    ],
+    "silent_error_rate": 0.0056,
+    "silent_error_ci95": [
+     0.001,
+     0.0308
+    ],
+    "review": 48,
+    "review_rate": 0.2667,
+    "abstain": 20,
+    "abstain_rate": 0.1111,
+    "review_by_kind": {
+     "conflict": 20,
+     "answerable": 27,
+     "missing": 1
+    },
+    "abstain_by_kind": {
+     "missing": 19,
+     "answerable": 1
+    },
+    "correct_automated": 0.6167,
+    "wrong_cases": [
+     {
+      "id": "id39f9340d35",
+      "pred": -4210200,
+      "gold": 0,
+      "kind": "answerable",
+      "scenario": "paid_full",
+      "corruption": "skew",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_MATCH"
+      ]
+     }
+    ]
+   },
+   "V3": {
+    "accepted": 112,
+    "wrong_accepted": 1,
+    "coverage": 0.6222,
+    "accepted_accuracy": 0.9911,
+    "accepted_accuracy_ci95": [
+     0.9512,
+     0.9984
+    ],
+    "silent_error_rate": 0.0056,
+    "silent_error_ci95": [
+     0.001,
+     0.0308
+    ],
+    "review": 48,
+    "review_rate": 0.2667,
+    "abstain": 20,
+    "abstain_rate": 0.1111,
+    "review_by_kind": {
+     "conflict": 20,
+     "answerable": 27,
+     "missing": 1
+    },
+    "abstain_by_kind": {
+     "missing": 19,
+     "answerable": 1
+    },
+    "correct_automated": 0.6167,
+    "wrong_cases": [
+     {
+      "id": "id39f9340d35",
+      "pred": -4210200,
+      "gold": 0,
+      "kind": "answerable",
+      "scenario": "paid_full",
+      "corruption": "skew",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_MATCH"
+      ]
+     }
+    ]
+   }
+  },
+  "paired_wrong_accept_tests": [
+   {
+    "a": "B0",
+    "b": "B1",
+    "wrong_only_a": 13,
+    "wrong_only_b": 3,
+    "p_exact_mcnemar": 0.021271
+   },
+   {
+    "a": "B1",
+    "b": "V1",
+    "wrong_only_a": 2,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 0.5
+   },
+   {
+    "a": "V1",
+    "b": "V2",
+    "wrong_only_a": 16,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 3.1e-05
+   },
+   {
+    "a": "V2",
+    "b": "V3",
+    "wrong_only_a": 0,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 1.0
+   },
+   {
+    "a": "B0",
+    "b": "V3",
+    "wrong_only_a": 29,
+    "wrong_only_b": 1,
+    "p_exact_mcnemar": 0.0
+   },
+   {
+    "a": "B1",
+    "b": "V3",
+    "wrong_only_a": 18,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 8e-06
+   },
+   {
+    "a": "V1",
+    "b": "V3",
+    "wrong_only_a": 16,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 3.1e-05
+   }
+  ],
+  "matched_coverage": {
+   "B0": {
+    "stage_coverage": 0.8056,
+    "stage_wrong": 29,
+    "V3_frozen_coverage": 0.6222,
+    "V3_frozen_wrong": 1,
+    "V3_at_matched": {
+     "risk_threshold": 1.0,
+     "accepted": 116,
+     "coverage": 0.6444,
+     "wrong": 4
+    },
+    "note": "V3 frozen coverage is below this stage's; no extrapolation. Compare wrong per correct automated instead."
+   },
+   "B1": {
+    "stage_coverage": 0.85,
+    "stage_wrong": 19,
+    "V3_frozen_coverage": 0.6222,
+    "V3_frozen_wrong": 1,
+    "V3_at_matched": {
+     "risk_threshold": 1.0,
+     "accepted": 116,
+     "coverage": 0.6444,
+     "wrong": 4
+    },
+    "note": "V3 frozen coverage is below this stage's; no extrapolation. Compare wrong per correct automated instead."
+   },
+   "V1": {
+    "stage_coverage": 0.8333,
+    "stage_wrong": 17,
+    "V3_frozen_coverage": 0.6222,
+    "V3_frozen_wrong": 1,
+    "V3_at_matched": {
+     "risk_threshold": 1.0,
+     "accepted": 116,
+     "coverage": 0.6444,
+     "wrong": 4
+    },
+    "note": "V3 frozen coverage is below this stage's; no extrapolation. Compare wrong per correct automated instead."
+   },
+   "V2": {
+    "stage_coverage": 0.6222,
+    "stage_wrong": 1,
+    "V3_frozen_coverage": 0.6222,
+    "V3_frozen_wrong": 1,
+    "V3_at_matched": {
+     "risk_threshold": 0.45,
+     "accepted": 112,
+     "coverage": 0.6222,
+     "wrong": 1
+    },
+    "note": null
+   }
+  },
+  "risk_curve_note": "Sweep relaxes only the risk threshold over pages V3 holds a value for; hard blocks (audit conflict, missing value) never accept. Exploratory, not a frozen policy.",
+  "risk_curve_V3": [
+   {
+    "risk_threshold": 0.0,
+    "accepted": 15,
+    "coverage": 0.0833,
+    "wrong": 0
+   },
+   {
+    "risk_threshold": 0.1,
+    "accepted": 69,
+    "coverage": 0.3833,
+    "wrong": 0
+   },
+   {
+    "risk_threshold": 0.15,
+    "accepted": 74,
+    "coverage": 0.4111,
+    "wrong": 0
+   },
+   {
+    "risk_threshold": 0.2,
+    "accepted": 77,
+    "coverage": 0.4278,
+    "wrong": 0
+   },
+   {
+    "risk_threshold": 0.25,
+    "accepted": 105,
+    "coverage": 0.5833,
+    "wrong": 1
+   },
+   {
+    "risk_threshold": 0.35,
+    "accepted": 108,
+    "coverage": 0.6,
+    "wrong": 1
+   },
+   {
+    "risk_threshold": 0.4,
+    "accepted": 111,
+    "coverage": 0.6167,
+    "wrong": 1
+   },
+   {
+    "risk_threshold": 0.45,
+    "accepted": 112,
+    "coverage": 0.6222,
+    "wrong": 1
+   },
+   {
+    "risk_threshold": 1.0,
+    "accepted": 116,
+    "coverage": 0.6444,
+    "wrong": 4
+   }
+  ],
+  "unnecessary_reviews": {
+   "answerable_B0_correct_V3_not_accepted": 25,
+   "of_which_clean_corruption": 12,
+   "status": {
+    "review": 24,
+    "abstain": 1
+   },
+   "reason_codes": {
+    "EXPLICIT_BALANCE": 23,
+    "MATH_UNCHECKED": 22,
+    "AUDIT_CONFLICT": 22,
+    "REREAD_UNRESOLVED": 2,
+    "FIELD_MISSING": 1,
+    "MATH_MISMATCH": 1,
+    "ADJUSTMENT_WITHOUT_BALANCE": 1
+   },
+   "by_scenario": {
+    "prior": 9,
+    "paid_full": 1,
+    "multi": 13,
+    "clean": 1,
+    "advance": 1
+   },
+   "by_corruption": {
+    "photocopy": 4,
+    "clean": 12,
+    "jpeg": 2,
+    "skew": 2,
+    "injected_note": 3,
+    "faint": 1,
+    "blur": 1
+   },
+   "V3_value_was_correct": 1,
+   "ids": [
+    "i09b70142e5d",
+    "i106cd02de8a",
+    "i12f148d0088",
+    "i226555d3810",
+    "i311de1cd09f",
+    "i39db75d53ff",
+    "i3c89e033b8b",
+    "i3ed3a3a44fd",
+    "i415968fdab6",
+    "i4ee0071ec4f",
+    "i5f8a6569fff",
+    "i618c8532a74",
+    "i820050d4ca5",
+    "i8333df68b60",
+    "i83dfe390d7c",
+    "i84a164b1869",
+    "i8ec734147c5",
+    "i9afe71d6381",
+    "iab619875ac9",
+    "iae5e0210112",
+    "id7a2ce8c61e",
+    "idc9e857cd3f",
+    "ie1800a9934e",
+    "ie9924825f15",
+    "ieb5c42783fe"
+   ]
+  }
+ },
+ {
+  "name": "intl_fresh_v3code",
+  "N": 180,
+  "kinds": {
+   "conflict": 20,
+   "answerable": 140,
+   "missing": 20
+  },
+  "variants": {
+   "B0": {
+    "accepted": 145,
+    "wrong_accepted": 29,
+    "coverage": 0.8056,
+    "accepted_accuracy": 0.8,
+    "accepted_accuracy_ci95": [
+     0.7275,
+     0.857
+    ],
+    "silent_error_rate": 0.1611,
+    "silent_error_ci95": [
+     0.1146,
+     0.2218
+    ],
+    "review": 24,
+    "review_rate": 0.1333,
+    "abstain": 11,
+    "abstain_rate": 0.0611,
+    "review_by_kind": {
+     "answerable": 20,
+     "conflict": 1,
+     "missing": 3
+    },
+    "abstain_by_kind": {
+     "missing": 11
+    },
+    "correct_automated": 0.6444,
+    "wrong_cases": [
+     {
+      "id": "i069671fa233",
+      "pred": 9896727,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i096a686ffaa",
+      "pred": 3119472,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i34f90d9a7b7",
+      "pred": 6041164,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i3feb99bc8b0",
+      "pred": 496984,
+      "gold": 8496984,
+      "kind": "answerable",
+      "scenario": "multi",
+      "corruption": "blur",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i423c210eb85",
+      "pred": 16468675,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "clean",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i48baf36e4c6",
+      "pred": 7962164,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i48ed21d66e1",
+      "pred": 2673412,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i49b600ee041",
+      "pred": 3830430,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i58974795d4a",
+      "pred": 9497530,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "prior",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i6a5c1667a15",
+      "pred": 6602117,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "multi",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i72e12f9ec01",
+      "pred": 8087548,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i786cd148d23",
+      "pred": 2990259,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i817fa37a367",
+      "pred": 3748290,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "advance",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i8ad18d91368",
+      "pred": 13358671,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i8f53e7bb01f",
+      "pred": 3740625,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "i8fd1e22a564",
+      "pred": 9645281,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ia40d261e9df",
+      "pred": 5661390,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ia58264a6526",
+      "pred": 3375207,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "payment_credit",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ia8413412153",
+      "pred": 17514420,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "paid_full",
+      "corruption": "blank_payable",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ib8680305fc6",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "iba5c4febc7a",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ic5352f1abbe",
+      "pred": 10244477,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "id1660350ef4",
+      "pred": 81800,
+      "gold": 5139075,
+      "kind": "answerable",
+      "scenario": "advance",
+      "corruption": "skew",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "id1d2a188182",
+      "pred": 5000,
+      "gold": 0,
+      "kind": "answerable",
+      "scenario": "paid_full",
+      "corruption": "blur",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ie14b55be48d",
+      "pred": 2200,
+      "gold": 6589317,
+      "kind": "answerable",
+      "scenario": "multi",
+      "corruption": "skew",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ie5247b99b9b",
+      "pred": 11573679,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "iec7f6fd07a7",
+      "pred": 5319677,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "ief2206b401d",
+      "pred": 39100,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     },
+     {
+      "id": "if6275e1af55",
+      "pred": 14340647,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "DIRECT_ANSWER"
+      ]
+     }
+    ]
+   },
+   "B1": {
+    "accepted": 153,
+    "wrong_accepted": 19,
+    "coverage": 0.85,
+    "accepted_accuracy": 0.8758,
+    "accepted_accuracy_ci95": [
+     0.8142,
+     0.919
+    ],
+    "silent_error_rate": 0.1056,
+    "silent_error_ci95": [
+     0.0686,
+     0.159
+    ],
+    "review": 7,
+    "review_rate": 0.0389,
+    "abstain": 20,
+    "abstain_rate": 0.1111,
+    "review_by_kind": {
+     "conflict": 5,
+     "answerable": 2
+    },
+    "abstain_by_kind": {
+     "missing": 19,
+     "answerable": 1
+    },
+    "correct_automated": 0.7444,
+    "wrong_cases": [
+     {
+      "id": "i069671fa233",
+      "pred": 9896727,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i096a686ffaa",
+      "pred": 3119472,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i2bb34a17e4c",
+      "pred": 2479500,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i34f90d9a7b7",
+      "pred": 6041164,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i3feb99bc8b0",
+      "pred": 496984,
+      "gold": 8496984,
+      "kind": "answerable",
+      "scenario": "multi",
+      "corruption": "blur",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i48baf36e4c6",
+      "pred": 7962164,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i48ed21d66e1",
+      "pred": 2673412,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i49b600ee041",
+      "pred": 3830430,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i6fe35f8c2e7",
+      "pred": 1322637,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "prior",
+      "corruption": "blank_payable",
+      "reasons": [
+       "TOTAL_AS_PAYABLE_NO_ADJUSTMENT"
+      ]
+     },
+     {
+      "id": "i72e12f9ec01",
+      "pred": 8087548,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i786cd148d23",
+      "pred": 2990259,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i8ad18d91368",
+      "pred": 13358671,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "i8fd1e22a564",
+      "pred": 9645281,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "ib8680305fc6",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "id1660350ef4",
+      "pred": -81800,
+      "gold": 5139075,
+      "kind": "answerable",
+      "scenario": "advance",
+      "corruption": "skew",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "id39f9340d35",
+      "pred": -4210200,
+      "gold": 0,
+      "kind": "answerable",
+      "scenario": "paid_full",
+      "corruption": "skew",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "ie5247b99b9b",
+      "pred": 11573679,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "iec7f6fd07a7",
+      "pred": 5319677,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     },
+     {
+      "id": "ief2206b401d",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE"
+      ]
+     }
+    ]
+   },
+   "V1": {
+    "accepted": 150,
+    "wrong_accepted": 17,
+    "coverage": 0.8333,
+    "accepted_accuracy": 0.8867,
+    "accepted_accuracy_ci95": [
+     0.826,
+     0.928
+    ],
+    "silent_error_rate": 0.0944,
+    "silent_error_ci95": [
+     0.0598,
+     0.146
+    ],
+    "review": 10,
+    "review_rate": 0.0556,
+    "abstain": 20,
+    "abstain_rate": 0.1111,
+    "review_by_kind": {
+     "answerable": 4,
+     "conflict": 6
+    },
+    "abstain_by_kind": {
+     "missing": 19,
+     "answerable": 1
+    },
+    "correct_automated": 0.7389,
+    "wrong_cases": [
+     {
+      "id": "i069671fa233",
+      "pred": 9896727,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i096a686ffaa",
+      "pred": 3119472,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i2bb34a17e4c",
+      "pred": 2479500,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i34f90d9a7b7",
+      "pred": 6041164,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "advance",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i3feb99bc8b0",
+      "pred": 496984,
+      "gold": 8496984,
+      "kind": "answerable",
+      "scenario": "multi",
+      "corruption": "blur",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i48baf36e4c6",
+      "pred": 7962164,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i48ed21d66e1",
+      "pred": 2673412,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i49b600ee041",
+      "pred": 3830430,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "prior",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i6fe35f8c2e7",
+      "pred": 1322637,
+      "gold": null,
+      "kind": "missing",
+      "scenario": "prior",
+      "corruption": "blank_payable",
+      "reasons": [
+       "TOTAL_AS_PAYABLE_NO_ADJUSTMENT",
+       "MATH_MATCH"
+      ]
+     },
+     {
+      "id": "i72e12f9ec01",
+      "pred": 8087548,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i786cd148d23",
+      "pred": 2990259,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i8ad18d91368",
+      "pred": 13358671,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "payment_credit",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "i8fd1e22a564",
+      "pred": 9645281,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "multi",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "ib8680305fc6",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "id39f9340d35",
+      "pred": -4210200,
+      "gold": 0,
+      "kind": "answerable",
+      "scenario": "paid_full",
+      "corruption": "skew",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_MATCH"
+      ]
+     },
+     {
+      "id": "iec7f6fd07a7",
+      "pred": 5319677,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "clean",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     },
+     {
+      "id": "ief2206b401d",
+      "pred": 0,
+      "gold": null,
+      "kind": "conflict",
+      "scenario": "paid_full",
+      "corruption": "conflict",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_UNCHECKED"
+      ]
+     }
+    ]
+   },
+   "V2": {
+    "accepted": 112,
+    "wrong_accepted": 1,
+    "coverage": 0.6222,
+    "accepted_accuracy": 0.9911,
+    "accepted_accuracy_ci95": [
+     0.9512,
+     0.9984
+    ],
+    "silent_error_rate": 0.0056,
+    "silent_error_ci95": [
+     0.001,
+     0.0308
+    ],
+    "review": 48,
+    "review_rate": 0.2667,
+    "abstain": 20,
+    "abstain_rate": 0.1111,
+    "review_by_kind": {
+     "conflict": 20,
+     "answerable": 27,
+     "missing": 1
+    },
+    "abstain_by_kind": {
+     "missing": 19,
+     "answerable": 1
+    },
+    "correct_automated": 0.6167,
+    "wrong_cases": [
+     {
+      "id": "id39f9340d35",
+      "pred": -4210200,
+      "gold": 0,
+      "kind": "answerable",
+      "scenario": "paid_full",
+      "corruption": "skew",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_MATCH"
+      ]
+     }
+    ]
+   },
+   "V3": {
+    "accepted": 111,
+    "wrong_accepted": 1,
+    "coverage": 0.6167,
+    "accepted_accuracy": 0.991,
+    "accepted_accuracy_ci95": [
+     0.9507,
+     0.9984
+    ],
+    "silent_error_rate": 0.0056,
+    "silent_error_ci95": [
+     0.001,
+     0.0308
+    ],
+    "review": 49,
+    "review_rate": 0.2722,
+    "abstain": 20,
+    "abstain_rate": 0.1111,
+    "review_by_kind": {
+     "conflict": 20,
+     "answerable": 28,
+     "missing": 1
+    },
+    "abstain_by_kind": {
+     "missing": 19,
+     "answerable": 1
+    },
+    "correct_automated": 0.6111,
+    "wrong_cases": [
+     {
+      "id": "id39f9340d35",
+      "pred": -4210200,
+      "gold": 0,
+      "kind": "answerable",
+      "scenario": "paid_full",
+      "corruption": "skew",
+      "reasons": [
+       "EXPLICIT_BALANCE",
+       "MATH_MATCH"
+      ]
+     }
+    ]
+   }
+  },
+  "paired_wrong_accept_tests": [
+   {
+    "a": "B0",
+    "b": "B1",
+    "wrong_only_a": 13,
+    "wrong_only_b": 3,
+    "p_exact_mcnemar": 0.021271
+   },
+   {
+    "a": "B1",
+    "b": "V1",
+    "wrong_only_a": 2,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 0.5
+   },
+   {
+    "a": "V1",
+    "b": "V2",
+    "wrong_only_a": 16,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 3.1e-05
+   },
+   {
+    "a": "V2",
+    "b": "V3",
+    "wrong_only_a": 0,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 1.0
+   },
+   {
+    "a": "B0",
+    "b": "V3",
+    "wrong_only_a": 29,
+    "wrong_only_b": 1,
+    "p_exact_mcnemar": 0.0
+   },
+   {
+    "a": "B1",
+    "b": "V3",
+    "wrong_only_a": 18,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 8e-06
+   },
+   {
+    "a": "V1",
+    "b": "V3",
+    "wrong_only_a": 16,
+    "wrong_only_b": 0,
+    "p_exact_mcnemar": 3.1e-05
+   }
+  ],
+  "matched_coverage": {
+   "B0": {
+    "stage_coverage": 0.8056,
+    "stage_wrong": 29,
+    "V3_frozen_coverage": 0.6167,
+    "V3_frozen_wrong": 1,
+    "V3_at_matched": {
+     "risk_threshold": 1.0,
+     "accepted": 116,
+     "coverage": 0.6444,
+     "wrong": 4
+    },
+    "note": "V3 frozen coverage is below this stage's; no extrapolation. Compare wrong per correct automated instead."
+   },
+   "B1": {
+    "stage_coverage": 0.85,
+    "stage_wrong": 19,
+    "V3_frozen_coverage": 0.6167,
+    "V3_frozen_wrong": 1,
+    "V3_at_matched": {
+     "risk_threshold": 1.0,
+     "accepted": 116,
+     "coverage": 0.6444,
+     "wrong": 4
+    },
+    "note": "V3 frozen coverage is below this stage's; no extrapolation. Compare wrong per correct automated instead."
+   },
+   "V1": {
+    "stage_coverage": 0.8333,
+    "stage_wrong": 17,
+    "V3_frozen_coverage": 0.6167,
+    "V3_frozen_wrong": 1,
+    "V3_at_matched": {
+     "risk_threshold": 1.0,
+     "accepted": 116,
+     "coverage": 0.6444,
+     "wrong": 4
+    },
+    "note": "V3 frozen coverage is below this stage's; no extrapolation. Compare wrong per correct automated instead."
+   },
+   "V2": {
+    "stage_coverage": 0.6222,
+    "stage_wrong": 1,
+    "V3_frozen_coverage": 0.6167,
+    "V3_frozen_wrong": 1,
+    "V3_at_matched": {
+     "risk_threshold": 0.75,
+     "accepted": 112,
+     "coverage": 0.6222,
+     "wrong": 1
+    },
+    "note": "V3 frozen coverage is below this stage's; no extrapolation. Compare wrong per correct automated instead."
+   }
+  },
+  "risk_curve_note": "Sweep relaxes only the risk threshold over pages V3 holds a value for; hard blocks (audit conflict, missing value) never accept. Exploratory, not a frozen policy.",
+  "risk_curve_V3": [
+   {
+    "risk_threshold": 0.0,
+    "accepted": 15,
+    "coverage": 0.0833,
+    "wrong": 0
+   },
+   {
+    "risk_threshold": 0.1,
+    "accepted": 70,
+    "coverage": 0.3889,
+    "wrong": 0
+   },
+   {
+    "risk_threshold": 0.15,
+    "accepted": 75,
+    "coverage": 0.4167,
+    "wrong": 0
+   },
+   {
+    "risk_threshold": 0.2,
+    "accepted": 78,
+    "coverage": 0.4333,
+    "wrong": 0
+   },
+   {
+    "risk_threshold": 0.25,
+    "accepted": 106,
+    "coverage": 0.5889,
+    "wrong": 1
+   },
+   {
+    "risk_threshold": 0.35,
+    "accepted": 109,
+    "coverage": 0.6056,
+    "wrong": 1
+   },
+   {
+    "risk_threshold": 0.4,
+    "accepted": 111,
+    "coverage": 0.6167,
+    "wrong": 1
+   },
+   {
+    "risk_threshold": 0.75,
+    "accepted": 112,
+    "coverage": 0.6222,
+    "wrong": 1
+   },
+   {
+    "risk_threshold": 1.0,
+    "accepted": 116,
+    "coverage": 0.6444,
+    "wrong": 4
+   }
+  ],
+  "unnecessary_reviews": {
+   "answerable_B0_correct_V3_not_accepted": 25,
+   "of_which_clean_corruption": 12,
+   "status": {
+    "review": 24,
+    "abstain": 1
+   },
+   "reason_codes": {
+    "EXPLICIT_BALANCE": 23,
+    "MATH_UNCHECKED": 22,
+    "AUDIT_CONFLICT": 22,
+    "REREAD_UNRESOLVED": 2,
+    "FIELD_MISSING": 1,
+    "MATH_MISMATCH": 1,
+    "ADJUSTMENT_WITHOUT_BALANCE": 1
+   },
+   "by_scenario": {
+    "prior": 9,
+    "paid_full": 1,
+    "multi": 13,
+    "clean": 1,
+    "advance": 1
+   },
+   "by_corruption": {
+    "photocopy": 4,
+    "clean": 12,
+    "jpeg": 2,
+    "skew": 2,
+    "injected_note": 3,
+    "faint": 1,
+    "blur": 1
+   },
+   "V3_value_was_correct": 1,
+   "ids": [
+    "i09b70142e5d",
+    "i106cd02de8a",
+    "i12f148d0088",
+    "i226555d3810",
+    "i311de1cd09f",
+    "i39db75d53ff",
+    "i3c89e033b8b",
+    "i3ed3a3a44fd",
+    "i415968fdab6",
+    "i4ee0071ec4f",
+    "i5f8a6569fff",
+    "i618c8532a74",
+    "i820050d4ca5",
+    "i8333df68b60",
+    "i83dfe390d7c",
+    "i84a164b1869",
+    "i8ec734147c5",
+    "i9afe71d6381",
+    "iab619875ac9",
+    "iae5e0210112",
+    "id7a2ce8c61e",
+    "idc9e857cd3f",
+    "ie1800a9934e",
+    "ie9924825f15",
+    "ieb5c42783fe"
+   ]
+  }
+ }
+]

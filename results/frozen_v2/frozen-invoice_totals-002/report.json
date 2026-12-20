@@ -1,0 +1,174 @@
+{
+ "label": "invoice_totals v1 FROZEN (pre-registered)",
+ "variants": {
+  "B0": {
+   "N": 100,
+   "accepted": 91,
+   "wrong_accepted": 0,
+   "accepted_accuracy": 1.0,
+   "accepted_accuracy_ci95": [
+    0.9595,
+    1.0
+   ],
+   "coverage": 0.91,
+   "review_rate": 0.01,
+   "abstain_rate": 0.08,
+   "silent_error_rate": 0.0,
+   "silent_error_ci95": [
+    0.0,
+    0.037
+   ],
+   "correct_automated": 0.91,
+   "model_calls_per_page": 1.0
+  },
+  "B1": {
+   "N": 100,
+   "accepted": 49,
+   "wrong_accepted": 0,
+   "accepted_accuracy": 1.0,
+   "accepted_accuracy_ci95": [
+    0.9273,
+    1.0
+   ],
+   "coverage": 0.49,
+   "review_rate": 0.22,
+   "abstain_rate": 0.29,
+   "silent_error_rate": 0.0,
+   "silent_error_ci95": [
+    0.0,
+    0.037
+   ],
+   "correct_automated": 0.49,
+   "model_calls_per_page": 1.0
+  },
+  "V1": {
+   "N": 100,
+   "accepted": 48,
+   "wrong_accepted": 0,
+   "accepted_accuracy": 1.0,
+   "accepted_accuracy_ci95": [
+    0.9259,
+    1.0
+   ],
+   "coverage": 0.48,
+   "review_rate": 0.23,
+   "abstain_rate": 0.29,
+   "silent_error_rate": 0.0,
+   "silent_error_ci95": [
+    0.0,
+    0.037
+   ],
+   "correct_automated": 0.48,
+   "model_calls_per_page": 1.0
+  },
+  "V2": {
+   "N": 100,
+   "accepted": 40,
+   "wrong_accepted": 0,
+   "accepted_accuracy": 1.0,
+   "accepted_accuracy_ci95": [
+    0.9124,
+    1.0
+   ],
+   "coverage": 0.4,
+   "review_rate": 0.31,
+   "abstain_rate": 0.29,
+   "silent_error_rate": 0.0,
+   "silent_error_ci95": [
+    0.0,
+    0.037
+   ],
+   "correct_automated": 0.4,
+   "model_calls_per_page": 1.71
+  },
+  "V3": {
+   "N": 100,
+   "accepted": 15,
+   "wrong_accepted": 0,
+   "accepted_accuracy": 1.0,
+   "accepted_accuracy_ci95": [
+    0.7961,
+    1.0
+   ],
+   "coverage": 0.15,
+   "review_rate": 0.56,
+   "abstain_rate": 0.29,
+   "silent_error_rate": 0.0,
+   "silent_error_ci95": [
+    0.0,
+    0.037
+   ],
+   "correct_automated": 0.15,
+   "model_calls_per_page": 2.71
+  }
+ },
+ "latency_s_per_call": {
+  "p50": 4.55,
+  "p95": 8.57,
+  "calls": 271
+ },
+ "risk_coverage_curve_V3": [
+  {
+   "threshold": 0.1,
+   "coverage": 0.07,
+   "accepted": 7,
+   "wrong": 0,
+   "accepted_accuracy": 1.0
+  },
+  {
+   "threshold": 0.2,
+   "coverage": 0.09,
+   "accepted": 9,
+   "wrong": 0,
+   "accepted_accuracy": 1.0
+  },
+  {
+   "threshold": 0.3,
+   "coverage": 0.14,
+   "accepted": 14,
+   "wrong": 0,
+   "accepted_accuracy": 1.0
+  },
+  {
+   "threshold": 0.35,
+   "coverage": 0.15,
+   "accepted": 15,
+   "wrong": 0,
+   "accepted_accuracy": 1.0
+  },
+  {
+   "threshold": 0.45,
+   "coverage": 0.29,
+   "accepted": 29,
+   "wrong": 0,
+   "accepted_accuracy": 1.0
+  },
+  {
+   "threshold": 0.55,
+   "coverage": 0.4,
+   "accepted": 40,
+   "wrong": 0,
+   "accepted_accuracy": 1.0
+  }
+ ],
+ "matched_coverage": {
+  "B0": {
+   "baseline_coverage": 0.91,
+   "baseline_wrong": 0,
+   "V3_coverage": 0.4,
+   "V3_wrong": 0
+  },
+  "B1": {
+   "baseline_coverage": 0.49,
+   "baseline_wrong": 0,
+   "V3_coverage": 0.4,
+   "V3_wrong": 0
+  },
+  "V1": {
+   "baseline_coverage": 0.48,
+   "baseline_wrong": 0,
+   "V3_coverage": 0.4,
+   "V3_wrong": 0
+  }
+ }
+}

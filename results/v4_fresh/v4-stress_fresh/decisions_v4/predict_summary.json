@@ -1,0 +1,9 @@
+{
+  "pages": 300,
+  "model_calls": 1076,
+  "wall_s": 10.09,
+  "reader": "replay",
+  "fresh": false,
+  "test_fixture": false,
+  "python": "3.12.12"
+}

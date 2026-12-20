@@ -1,0 +1,19 @@
+{
+  "dataset": "invoice_totals",
+  "limit": null,
+  "manifest_sha256": "07640bc6b5e061e672b43e19c8e8a21dc4f8857d52c49df717d6e20eeca57663",
+  "pages_in_split": 100,
+  "pages_returned": 100,
+  "policy_sha256": "09bab205ab917849c45255ea297df0dcbc52086c68d405fe54539dc6494294c1",
+  "prompts": {
+    "A1_audit_invoice_total.v1:invoice_total": "f3ca10bb6e3a08ee2ba4ebf89f2728b79f10241ab797126e3edfd2f6b3289c51",
+    "A1_audit_payable_now.v1:payable_now": "ef39331ac3d9ec9b80f8fff99fd6ba4b41ae7df23b59d463a138a6d53f7e7a87",
+    "B0_invoice_total.v1:invoice_total": "4ef6b668beaa8dde65b04184e843992fddd93811584bc46a3777b2ee18182514",
+    "B0_payable_now.v1:payable_now": "76efec896ccddcfecad50bf1acf0e698e82adff3e09605595a4ec8ddb91be495",
+    "B1_structured.v1:invoice_total": "5c991e8b4a4d4e294e40472513dc9a12475d4b8c4da59f00436db719f7b7cc7e",
+    "B1_structured.v1:payable_now": "e4f0efa487122f2c0b83aee39beb7c4e603db952a4bbec59c850fd3cb1fb6026",
+    "R1_reread.v1": "5d9da077a2a22feec9255f7998ec2b2653735dc2f46bae7a1278a91e6fc71616"
+  },
+  "reader": "replay",
+  "revision": null
+}
