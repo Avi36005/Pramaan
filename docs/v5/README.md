@@ -42,3 +42,7 @@ python scripts/v5/evaluate_candidate.py cuda runs/v5-prospective
 Use the separate [GPU setup](../INSTALL.md#fresh-inference) for the second command. The command has no hosted backend or live fallback. Require a complete run before reporting results. A local attempt returned exit 3 before inference because PyTorch was unavailable.
 
 The blank [physical capture register](captures.csv) expands the [field protocol](../FIELD_TEST.md) to 54 independently authored fictional invoices, each with a digital original and a phone photo. No captures have been collected. Synthetic corruption does not count as physical capture.
+
+## Quick check for reviewers
+
+After the CPU installation, run `python scripts/v5/check_snapshot.py` from the repository root. It applies the dashboard's changed pages to the recorded v4 rows and scores both sets against the answer keys. Expect eight changes on Indian stress and 21 on international. One of the international changes sends a wrong amount to review. This checks the displayed metrics. Use the full replay above to verify how the policy produced the changes.
