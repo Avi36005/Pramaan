@@ -97,3 +97,7 @@ Code is [Apache-2.0](LICENSE). Original synthetic data and results are CC BY 4.0
 ### Explore the recorded decisions
 
 Play the four-stage walkthrough on the landing page, then compare the ten measured operating points and switch between the two transition matrices. [Risk estimates](docs/RISK.md) include source-level uncertainty, review rates and model time. [Build the offline demo](docs/INSTALL.md) to use these charts without a server.
+
+### V5 candidate
+
+[Review the exploratory replay and its limitations](docs/v5/README.md). The dashboard's candidate section links all changed decisions to the original evidence. Frozen v4 remains the reference. No new GPU results are claimed.
