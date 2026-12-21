@@ -1,3 +1,4 @@
+import { Candidate } from "./Candidate";
 import { useEffect, useState } from "react";
 import type { Bundle } from "./types";
 import { money } from "./format";
@@ -96,6 +97,7 @@ export function Landing({ b }: { b: Bundle }) {
           <hr/>v4 · {r.variants.V3.accepted} accepted · {r.variants.V3.review} for review · {r.variants.V3.abstain} abstained
         </a>)}</div>
       </section>
+      <Candidate/>
       <section className="evidenceLab">
         <article>
           <h2>What does automation cost?</h2>

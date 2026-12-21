@@ -1,0 +1,390 @@
+{
+  "stress_fresh": {
+    "v4": {
+      "N": 300,
+      "A": 236,
+      "W": 0,
+      "R": 43,
+      "U": 21,
+      "processing_errors": 0,
+      "accepted_accuracy": 1.0,
+      "selective_risk": 0.0,
+      "coverage": 0.7866666666666666,
+      "review_share": 0.14333333333333334,
+      "abstain_share": 0.07,
+      "silent_error_share": 0.0,
+      "correct_automated_share": 0.7866666666666666,
+      "withheld_share": 0.21333333333333335,
+      "unit_valid_rate": 1.0,
+      "by_kind": {
+        "answerable": {
+          "n": 258,
+          "accept": 236,
+          "review": 22,
+          "wrong_accept": 0,
+          "right_route": 236
+        },
+        "missing": {
+          "n": 22,
+          "abstain": 21,
+          "review": 1,
+          "wrong_accept": 0,
+          "right_route": 21
+        },
+        "conflict": {
+          "n": 20,
+          "review": 20,
+          "wrong_accept": 0,
+          "right_route": 20
+        }
+      },
+      "answerable_correct": 0.9147286821705426
+    },
+    "v5": {
+      "N": 300,
+      "A": 244,
+      "W": 0,
+      "R": 35,
+      "U": 21,
+      "processing_errors": 0,
+      "accepted_accuracy": 1.0,
+      "selective_risk": 0.0,
+      "coverage": 0.8133333333333334,
+      "review_share": 0.11666666666666667,
+      "abstain_share": 0.07,
+      "silent_error_share": 0.0,
+      "correct_automated_share": 0.8133333333333334,
+      "withheld_share": 0.18666666666666668,
+      "unit_valid_rate": 1.0,
+      "by_kind": {
+        "answerable": {
+          "n": 258,
+          "accept": 244,
+          "review": 14,
+          "wrong_accept": 0,
+          "right_route": 244
+        },
+        "missing": {
+          "n": 22,
+          "abstain": 21,
+          "review": 1,
+          "wrong_accept": 0,
+          "right_route": 21
+        },
+        "conflict": {
+          "n": 20,
+          "review": 20,
+          "wrong_accept": 0,
+          "right_route": 20
+        }
+      },
+      "answerable_correct": 0.9457364341085271
+    },
+    "transitions": {
+      "accept->accept": 236,
+      "review->review": 35,
+      "abstain->abstain": 21,
+      "review->accept": 8
+    },
+    "changes": [
+      {
+        "id": "231a897a1d57",
+        "status": "accept",
+        "minor": 125966683,
+        "unit": "INR",
+        "reason": "PRIOR_BALANCE_RECONCILED"
+      },
+      {
+        "id": "26d7a22039f6",
+        "status": "accept",
+        "minor": 26198219,
+        "unit": "INR",
+        "reason": "PRIOR_BALANCE_RECONCILED"
+      },
+      {
+        "id": "43f393339c53",
+        "status": "accept",
+        "minor": 72717959,
+        "unit": "INR",
+        "reason": "PRIOR_BALANCE_RECONCILED"
+      },
+      {
+        "id": "463551a22429",
+        "status": "accept",
+        "minor": 194000290,
+        "unit": "INR",
+        "reason": "PRIOR_BALANCE_RECONCILED"
+      },
+      {
+        "id": "53e8d7043331",
+        "status": "accept",
+        "minor": 26198219,
+        "unit": "INR",
+        "reason": "PRIOR_BALANCE_RECONCILED"
+      },
+      {
+        "id": "ca172aec2b5b",
+        "status": "accept",
+        "minor": 72717959,
+        "unit": "INR",
+        "reason": "PRIOR_BALANCE_RECONCILED"
+      },
+      {
+        "id": "df0da4e38630",
+        "status": "accept",
+        "minor": 194000290,
+        "unit": "INR",
+        "reason": "PRIOR_BALANCE_RECONCILED"
+      },
+      {
+        "id": "e1a2aa53c9f1",
+        "status": "accept",
+        "minor": 125966683,
+        "unit": "INR",
+        "reason": "PRIOR_BALANCE_RECONCILED"
+      }
+    ],
+    "recoveredSources": 4
+  },
+  "intl_fresh": {
+    "v4": {
+      "N": 180,
+      "A": 112,
+      "W": 1,
+      "R": 48,
+      "U": 20,
+      "processing_errors": 0,
+      "accepted_accuracy": 0.9910714285714286,
+      "selective_risk": 0.008928571428571428,
+      "coverage": 0.6222222222222222,
+      "review_share": 0.26666666666666666,
+      "abstain_share": 0.1111111111111111,
+      "silent_error_share": 0.005555555555555556,
+      "correct_automated_share": 0.6166666666666667,
+      "withheld_share": 0.37777777777777777,
+      "unit_valid_rate": 0.9464285714285714,
+      "by_kind": {
+        "answerable": {
+          "n": 140,
+          "review": 27,
+          "accept": 112,
+          "abstain": 1,
+          "wrong_accept": 1,
+          "right_route": 111
+        },
+        "missing": {
+          "n": 20,
+          "abstain": 19,
+          "review": 1,
+          "wrong_accept": 0,
+          "right_route": 19
+        },
+        "conflict": {
+          "n": 20,
+          "review": 20,
+          "wrong_accept": 0,
+          "right_route": 20
+        }
+      },
+      "answerable_correct": 0.7928571428571428
+    },
+    "v5": {
+      "N": 180,
+      "A": 131,
+      "W": 0,
+      "R": 29,
+      "U": 20,
+      "processing_errors": 0,
+      "accepted_accuracy": 1.0,
+      "selective_risk": 0.0,
+      "coverage": 0.7277777777777777,
+      "review_share": 0.16111111111111112,
+      "abstain_share": 0.1111111111111111,
+      "silent_error_share": 0.0,
+      "correct_automated_share": 0.7277777777777777,
+      "withheld_share": 0.2722222222222222,
+      "unit_valid_rate": 0.9541984732824428,
+      "by_kind": {
+        "answerable": {
+          "n": 140,
+          "accept": 131,
+          "abstain": 1,
+          "review": 8,
+          "wrong_accept": 0,
+          "right_route": 131
+        },
+        "missing": {
+          "n": 20,
+          "abstain": 19,
+          "review": 1,
+          "wrong_accept": 0,
+          "right_route": 19
+        },
+        "conflict": {
+          "n": 20,
+          "review": 20,
+          "wrong_accept": 0,
+          "right_route": 20
+        }
+      },
+      "answerable_correct": 0.9357142857142857
+    },
+    "transitions": {
+      "review->review": 28,
+      "review->accept": 20,
+      "accept->accept": 111,
+      "abstain->abstain": 20,
+      "wrong->review": 1
+    },
+    "changes": [
+      {
+        "id": "i09b70142e5d",
+        "status": "accept",
+        "minor": 7962164,
+        "unit": "USD",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "i106cd02de8a",
+        "status": "accept",
+        "minor": 3830430,
+        "unit": "CAD",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "i226555d3810",
+        "status": "accept",
+        "minor": 1713550,
+        "unit": "USD",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "i39db75d53ff",
+        "status": "accept",
+        "minor": 2990259,
+        "unit": "GBP",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "i3c89e033b8b",
+        "status": "accept",
+        "minor": 11330437,
+        "unit": "GBP",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "i3ed3a3a44fd",
+        "status": "accept",
+        "minor": 5661390,
+        "unit": "CAD",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "i415968fdab6",
+        "status": "accept",
+        "minor": 7962164,
+        "unit": "USD",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "i5f8a6569fff",
+        "status": "accept",
+        "minor": 6808300,
+        "unit": "USD",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "i618c8532a74",
+        "status": "accept",
+        "minor": 9645281,
+        "unit": "GBP",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "i820050d4ca5",
+        "status": "accept",
+        "minor": 8740332,
+        "unit": "EUR",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "i8333df68b60",
+        "status": "accept",
+        "minor": 1713550,
+        "unit": "USD",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "i83dfe390d7c",
+        "status": "accept",
+        "minor": 5661390,
+        "unit": "CAD",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "i84a164b1869",
+        "status": "accept",
+        "minor": 1713550,
+        "unit": "USD",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "i8ec734147c5",
+        "status": "accept",
+        "minor": 8740332,
+        "unit": "EUR",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "i9afe71d6381",
+        "status": "accept",
+        "minor": 3830430,
+        "unit": "CAD",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "iab619875ac9",
+        "status": "accept",
+        "minor": 2990259,
+        "unit": "GBP",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "iae5e0210112",
+        "status": "accept",
+        "minor": 6884700,
+        "unit": "AED",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "id39f9340d35",
+        "status": "review",
+        "minor": null,
+        "unit": null,
+        "reason": "NEGATIVE_PAYABLE_CHECK"
+      },
+      {
+        "id": "id7a2ce8c61e",
+        "status": "accept",
+        "minor": 6808300,
+        "unit": "USD",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "ie9924825f15",
+        "status": "accept",
+        "minor": 11330437,
+        "unit": "GBP",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      },
+      {
+        "id": "ieb5c42783fe",
+        "status": "accept",
+        "minor": 8740332,
+        "unit": "EUR",
+        "reason": "PRIOR_LABEL_AGREEMENT"
+      }
+    ],
+    "recoveredSources": 10
+  }
+}
