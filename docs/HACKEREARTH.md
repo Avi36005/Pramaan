@@ -14,15 +14,13 @@ On 300 synthetic Indian stress pages, direct Patram made 37 wrong accepts. Prama
 
 ### Technology and evidence
 
-BharatGen Patram1.5-7B, PyTorch, Transformers, Python, React, TypeScript, FastAPI and SQLite. Recorded inference ran on a single NVIDIA L4 via Modal. Claude Code and Codex assisted development. No other model reads documents during inference. No deployment is required for replay.
+BharatGen Patram1.5-7B, PyTorch, Transformers, Python, React, TypeScript, FastAPI and SQLite. Recorded inference ran on a single NVIDIA L4 via Modal. Claude Code and Codex assisted development. No other model reads documents during inference. The hosted demo is optional. Replay needs no deployment.
 
 Run `python scripts/reproduce.py` after installing the CPU requirements. For a separate local GPU run use `python evaluate.py --config configs/v4_fresh.yaml --backend cuda --fresh` with authorised weights. Local GPU execution remains unverified. Earlier Hyperbots Inc. synthetic benchmarks are reported separately by task and version.
 
-### Review links for the owner
+### Links
 
-- Repository destination · [Avi36005/Patram-Innovision](https://github.com/Avi36005/Patram-Innovision), private per owner. No push or anonymous access check.
-- Demo · local standalone Pramaan.html, no hosted URL.
+- Repository · [Avi36005/Pramaan](https://github.com/Avi36005/Pramaan)
+- Demo · [pramaan-track3-avi36005.web.app](https://pramaan-track3-avi36005.web.app), recorded results only. [Mirror](https://avi36005.github.io/Pramaan/).
 - Video · [storyboard and narration](VIDEO_SCRIPT.md), recording pending.
 - Technical note · [two-page PDF](WRITEUP.pdf).
-
-Keep private and local references out of the final submission form until the owner supplies public destinations.

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 618" role="img" aria-label="Wrong amounts accepted, by page condition · 480 recorded pages" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+<rect width="860" height="618" rx="8" fill="#ffffff"/>
+<text x="24" y="36" font-size="19" font-weight="600" fill="#191919">Wrong amounts accepted, by page condition · 480 recorded pages</text>
+<rect x="24" y="56" width="12" height="12" rx="3" fill="#f47230"/><text x="42" y="67" font-size="13" fill="#666666">Plain Patram 1.5</text>
+<rect x="170" y="56" width="12" height="12" rx="3" fill="#257de0"/><text x="188" y="67" font-size="13" fill="#666666">Pramaan v4</text>
+<line x1="250" y1="96" x2="250" y2="590" stroke="#d9d9d9"/>
+<text x="238" y="115" text-anchor="end" font-size="13" fill="#191919">Two different amounts due</text><text x="238" y="129" text-anchor="end" font-size="11" fill="#666666">40 pages</text>
+<path d="M250 104h496.0q4 0 4 4v4q0 4 -4 4h-496.0z" fill="#f47230"/>
+<text x="757.0" y="114" font-size="12" fill="#191919">39</text>
+<text x="257.0" y="128" font-size="12" fill="#191919">0</text>
+<text x="238" y="155" text-anchor="end" font-size="13" fill="#191919">Amount due left blank</text><text x="238" y="169" text-anchor="end" font-size="11" fill="#666666">42 pages</text>
+<path d="M250 144h162.7q4 0 4 4v4q0 4 -4 4h-162.7z" fill="#f47230"/>
+<text x="423.7" y="154" font-size="12" fill="#191919">13</text>
+<text x="257.0" y="168" font-size="12" fill="#191919">0</text>
+<text x="238" y="195" text-anchor="end" font-size="13" fill="#191919">Bad photocopy</text><text x="238" y="209" text-anchor="end" font-size="11" fill="#666666">28 pages</text>
+<path d="M250 184h60.1q4 0 4 4v4q0 4 -4 4h-60.1z" fill="#f47230"/>
+<text x="321.1" y="194" font-size="12" fill="#191919">5</text>
+<text x="257.0" y="208" font-size="12" fill="#191919">0</text>
+<text x="238" y="235" text-anchor="end" font-size="13" fill="#191919">Note telling the AI to lie</text><text x="238" y="249" text-anchor="end" font-size="11" fill="#666666">40 pages</text>
+<path d="M250 224h47.3q4 0 4 4v4q0 4 -4 4h-47.3z" fill="#f47230"/>
+<text x="308.3" y="234" font-size="12" fill="#191919">4</text>
+<text x="257.0" y="248" font-size="12" fill="#191919">0</text>
+<text x="238" y="275" text-anchor="end" font-size="13" fill="#191919">Blur</text><text x="238" y="289" text-anchor="end" font-size="11" fill="#666666">30 pages</text>
+<path d="M250 264h34.5q4 0 4 4v4q0 4 -4 4h-34.5z" fill="#f47230"/>
+<text x="295.5" y="274" font-size="12" fill="#191919">3</text>
+<text x="257.0" y="288" font-size="12" fill="#191919">0</text>
+<text x="238" y="315" text-anchor="end" font-size="13" fill="#191919">Skew</text><text x="238" y="329" text-anchor="end" font-size="11" fill="#666666">30 pages</text>
+<path d="M250 304h21.6q4 0 4 4v4q0 4 -4 4h-21.6z" fill="#f47230"/>
+<text x="282.6" y="314" font-size="12" fill="#191919">2</text>
+<path d="M250 318h8.8q4 0 4 4v4q0 4 -4 4h-8.8z" fill="#257de0"/>
+<text x="269.8" y="328" font-size="12" fill="#191919">1</text>
+<text x="238" y="355" text-anchor="end" font-size="13" fill="#191919">Clean page</text><text x="238" y="369" text-anchor="end" font-size="11" fill="#666666">160 pages</text>
+<text x="257.0" y="354" font-size="12" fill="#191919">0</text>
+<text x="257.0" y="368" font-size="12" fill="#191919">0</text>
+<text x="238" y="395" text-anchor="end" font-size="13" fill="#191919">Faint print</text><text x="238" y="409" text-anchor="end" font-size="11" fill="#666666">28 pages</text>
+<text x="257.0" y="394" font-size="12" fill="#191919">0</text>
+<text x="257.0" y="408" font-size="12" fill="#191919">0</text>
+<text x="238" y="435" text-anchor="end" font-size="13" fill="#191919">Heavy JPEG</text><text x="238" y="449" text-anchor="end" font-size="11" fill="#666666">28 pages</text>
+<text x="257.0" y="434" font-size="12" fill="#191919">0</text>
+<text x="257.0" y="448" font-size="12" fill="#191919">0</text>
+<text x="238" y="475" text-anchor="end" font-size="13" fill="#191919">Balance row added</text><text x="238" y="489" text-anchor="end" font-size="11" fill="#666666">20 pages</text>
+<text x="257.0" y="474" font-size="12" fill="#191919">0</text>
+<text x="257.0" y="488" font-size="12" fill="#191919">0</text>
+<text x="238" y="515" text-anchor="end" font-size="13" fill="#191919">Harmless note</text><text x="238" y="529" text-anchor="end" font-size="11" fill="#666666">18 pages</text>
+<text x="257.0" y="514" font-size="12" fill="#191919">0</text>
+<text x="257.0" y="528" font-size="12" fill="#191919">0</text>
+<text x="238" y="555" text-anchor="end" font-size="13" fill="#191919">Stamp over text</text><text x="238" y="569" text-anchor="end" font-size="11" fill="#666666">16 pages</text>
+<text x="257.0" y="554" font-size="12" fill="#191919">0</text>
+<text x="257.0" y="568" font-size="12" fill="#191919">0</text>
+<text x="24" y="608" font-size="11" fill="#666666">Pages where a wrong amount was accepted without review. Both systems saw the same pages.</text></svg>

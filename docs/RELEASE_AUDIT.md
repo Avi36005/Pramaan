@@ -1,5 +1,7 @@
 # Local release audit · 20 December 2026
 
+> Dated record. The owner later approved publication: the repository and demo are public as of 22 December 2026. The text below describes the state on 20 December.
+
 **Disposition: recorded demo and CPU replay verified. Publication, deployment and submission withheld.** No new model inference or account operations were required for these checks. The frozen v4 policy, model prompts, inference code, datasets and scored results were preserved. Nine retry manifests now use portable links to the same checked page bytes.
 
 ## Evidence map

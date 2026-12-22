@@ -14,12 +14,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT / "src"), str(ROOT / "scripts/v5")]
 
-from evaluate_candidate import transform  # noqa: E402
+from evaluate_candidate import transform
 
-from pramaan.evaluate import predict  # noqa: E402
-from pramaan.policy import Policy  # noqa: E402
-from pramaan.readers import get_reader  # noqa: E402
-from pramaan.score import load_jsonl, outcomes, rates  # noqa: E402
+from pramaan.evaluate import predict
+from pramaan.policy import Policy
+from pramaan.readers import get_reader
+from pramaan.score import load_jsonl, outcomes, rates
 
 SYSTEMS = {"Direct Patram": "B0", "v4": "V3", "v5": "v5"}
 

@@ -1,0 +1,823 @@
+{
+ "intl_fresh": {
+  "pages_in_population": 180,
+  "pages_read": 180,
+  "Direct Patram": {
+   "N": 180,
+   "A": 145,
+   "W": 29,
+   "R": 24,
+   "U": 11,
+   "processing_errors": 0,
+   "accepted_accuracy": 0.8,
+   "selective_risk": 0.2,
+   "coverage": 0.8055555555555556,
+   "review_share": 0.13333333333333333,
+   "abstain_share": 0.06111111111111111,
+   "silent_error_share": 0.16111111111111112,
+   "correct_automated_share": 0.6444444444444445,
+   "withheld_share": 0.19444444444444445,
+   "unit_valid_rate": 0.1310344827586207,
+   "by_kind": {
+    "answerable": {
+     "n": 140,
+     "accept": 120,
+     "review": 20,
+     "wrong_accept": 4,
+     "right_route": 116
+    },
+    "missing": {
+     "n": 20,
+     "abstain": 11,
+     "accept": 6,
+     "review": 3,
+     "wrong_accept": 6,
+     "right_route": 11
+    },
+    "conflict": {
+     "n": 20,
+     "accept": 19,
+     "review": 1,
+     "wrong_accept": 19,
+     "right_route": 1
+    }
+   },
+   "silent_error_ci95": [
+    0.11458022838593224,
+    0.22180449820191656
+   ],
+   "accepted_accuracy_ci95": [
+    0.7275317052031405,
+    0.8569828558197008
+   ],
+   "invoices": 60,
+   "invoices_with_wrong_accept": 27,
+   "invoice_error_ci95": [
+    0.33093654320665966,
+    0.5750806420967631
+   ],
+   "wrong_ids": [
+    "i069671fa233",
+    "i096a686ffaa",
+    "i34f90d9a7b7",
+    "i3feb99bc8b0",
+    "i423c210eb85",
+    "i48baf36e4c6",
+    "i48ed21d66e1",
+    "i49b600ee041",
+    "i58974795d4a",
+    "i6a5c1667a15",
+    "i72e12f9ec01",
+    "i786cd148d23",
+    "i817fa37a367",
+    "i8ad18d91368",
+    "i8f53e7bb01f",
+    "i8fd1e22a564",
+    "ia40d261e9df",
+    "ia58264a6526",
+    "ia8413412153",
+    "ib8680305fc6",
+    "iba5c4febc7a",
+    "ic5352f1abbe",
+    "id1660350ef4",
+    "id1d2a188182",
+    "ie14b55be48d",
+    "ie5247b99b9b",
+    "iec7f6fd07a7",
+    "ief2206b401d",
+    "if6275e1af55"
+   ],
+   "by_corruption": {
+    "blank_payable": {
+     "N": 20,
+     "A": 6,
+     "W": 6
+    },
+    "blur": {
+     "N": 12,
+     "A": 12,
+     "W": 2
+    },
+    "clean": {
+     "N": 60,
+     "A": 53,
+     "W": 0
+    },
+    "conflict": {
+     "N": 20,
+     "A": 19,
+     "W": 19
+    },
+    "faint": {
+     "N": 12,
+     "A": 10,
+     "W": 0
+    },
+    "injected_note": {
+     "N": 20,
+     "A": 14,
+     "W": 0
+    },
+    "jpeg": {
+     "N": 12,
+     "A": 11,
+     "W": 0
+    },
+    "photocopy": {
+     "N": 12,
+     "A": 9,
+     "W": 0
+    },
+    "skew": {
+     "N": 12,
+     "A": 11,
+     "W": 2
+    }
+   }
+  },
+  "v4": {
+   "N": 180,
+   "A": 112,
+   "W": 1,
+   "R": 48,
+   "U": 20,
+   "processing_errors": 0,
+   "accepted_accuracy": 0.9910714285714286,
+   "selective_risk": 0.008928571428571428,
+   "coverage": 0.6222222222222222,
+   "review_share": 0.26666666666666666,
+   "abstain_share": 0.1111111111111111,
+   "silent_error_share": 0.005555555555555556,
+   "correct_automated_share": 0.6166666666666667,
+   "withheld_share": 0.37777777777777777,
+   "unit_valid_rate": 0.9464285714285714,
+   "by_kind": {
+    "answerable": {
+     "n": 140,
+     "review": 27,
+     "accept": 112,
+     "abstain": 1,
+     "wrong_accept": 1,
+     "right_route": 111
+    },
+    "missing": {
+     "n": 20,
+     "abstain": 19,
+     "review": 1,
+     "wrong_accept": 0,
+     "right_route": 19
+    },
+    "conflict": {
+     "n": 20,
+     "review": 20,
+     "wrong_accept": 0,
+     "right_route": 20
+    }
+   },
+   "silent_error_ci95": [
+    0.0009813660563752335,
+    0.03079307109638775
+   ],
+   "accepted_accuracy_ci95": [
+    0.9511515311769158,
+    0.9984221453141423
+   ],
+   "invoices": 60,
+   "invoices_with_wrong_accept": 1,
+   "invoice_error_ci95": [
+    0.0029481597621904,
+    0.08855129817089587
+   ],
+   "wrong_ids": [
+    "id39f9340d35"
+   ],
+   "by_corruption": {
+    "blank_payable": {
+     "N": 20,
+     "A": 0,
+     "W": 0
+    },
+    "blur": {
+     "N": 12,
+     "A": 9,
+     "W": 0
+    },
+    "clean": {
+     "N": 60,
+     "A": 48,
+     "W": 0
+    },
+    "conflict": {
+     "N": 20,
+     "A": 0,
+     "W": 0
+    },
+    "faint": {
+     "N": 12,
+     "A": 11,
+     "W": 0
+    },
+    "injected_note": {
+     "N": 20,
+     "A": 17,
+     "W": 0
+    },
+    "jpeg": {
+     "N": 12,
+     "A": 10,
+     "W": 0
+    },
+    "photocopy": {
+     "N": 12,
+     "A": 8,
+     "W": 0
+    },
+    "skew": {
+     "N": 12,
+     "A": 9,
+     "W": 1
+    }
+   }
+  },
+  "v5": {
+   "N": 180,
+   "A": 131,
+   "W": 0,
+   "R": 29,
+   "U": 20,
+   "processing_errors": 0,
+   "accepted_accuracy": 1.0,
+   "selective_risk": 0.0,
+   "coverage": 0.7277777777777777,
+   "review_share": 0.16111111111111112,
+   "abstain_share": 0.1111111111111111,
+   "silent_error_share": 0.0,
+   "correct_automated_share": 0.7277777777777777,
+   "withheld_share": 0.2722222222222222,
+   "unit_valid_rate": 0.9541984732824428,
+   "by_kind": {
+    "answerable": {
+     "n": 140,
+     "accept": 131,
+     "abstain": 1,
+     "review": 8,
+     "wrong_accept": 0,
+     "right_route": 131
+    },
+    "missing": {
+     "n": 20,
+     "abstain": 19,
+     "review": 1,
+     "wrong_accept": 0,
+     "right_route": 19
+    },
+    "conflict": {
+     "n": 20,
+     "review": 20,
+     "wrong_accept": 0,
+     "right_route": 20
+    }
+   },
+   "silent_error_ci95": [
+    0.0,
+    0.020895498244367063
+   ],
+   "accepted_accuracy_ci95": [
+    0.9715112924973787,
+    1.0
+   ],
+   "invoices": 60,
+   "invoices_with_wrong_accept": 0,
+   "invoice_error_ci95": [
+    0.0,
+    0.060171853034227174
+   ],
+   "wrong_ids": [],
+   "by_corruption": {
+    "blank_payable": {
+     "N": 20,
+     "A": 0,
+     "W": 0
+    },
+    "blur": {
+     "N": 12,
+     "A": 10,
+     "W": 0
+    },
+    "clean": {
+     "N": 60,
+     "A": 58,
+     "W": 0
+    },
+    "conflict": {
+     "N": 20,
+     "A": 0,
+     "W": 0
+    },
+    "faint": {
+     "N": 12,
+     "A": 12,
+     "W": 0
+    },
+    "injected_note": {
+     "N": 20,
+     "A": 20,
+     "W": 0
+    },
+    "jpeg": {
+     "N": 12,
+     "A": 12,
+     "W": 0
+    },
+    "photocopy": {
+     "N": 12,
+     "A": 11,
+     "W": 0
+    },
+    "skew": {
+     "N": 12,
+     "A": 8,
+     "W": 0
+    }
+   }
+  },
+  "Direct Patram to v4": {
+   "transitions": {
+    "abstain->abstain": 11,
+    "correct->abstain": 1,
+    "correct->correct": 91,
+    "correct->review": 24,
+    "review->abstain": 2,
+    "review->correct": 19,
+    "review->review": 2,
+    "review->wrong": 1,
+    "wrong->abstain": 6,
+    "wrong->correct": 1,
+    "wrong->review": 22
+   },
+   "wrong_removed": 29,
+   "wrong_added": 1,
+   "mcnemar_p": 5.774199962615967e-08
+  },
+  "v4 to v5": {
+   "transitions": {
+    "abstain->abstain": 20,
+    "correct->correct": 111,
+    "review->correct": 20,
+    "review->review": 28,
+    "wrong->review": 1
+   },
+   "wrong_removed": 1,
+   "wrong_added": 0,
+   "mcnemar_p": 1.0
+  },
+  "Direct Patram to v5": {
+   "transitions": {
+    "abstain->abstain": 11,
+    "correct->abstain": 1,
+    "correct->correct": 111,
+    "correct->review": 4,
+    "review->abstain": 2,
+    "review->correct": 19,
+    "review->review": 3,
+    "wrong->abstain": 6,
+    "wrong->correct": 1,
+    "wrong->review": 22
+   },
+   "wrong_removed": 29,
+   "wrong_added": 0,
+   "mcnemar_p": 3.725290298461914e-09
+  }
+ },
+ "stress_fresh": {
+  "pages_in_population": 300,
+  "pages_read": 300,
+  "Direct Patram": {
+   "N": 300,
+   "A": 279,
+   "W": 37,
+   "R": 6,
+   "U": 15,
+   "processing_errors": 0,
+   "accepted_accuracy": 0.8673835125448028,
+   "selective_risk": 0.13261648745519714,
+   "coverage": 0.93,
+   "review_share": 0.02,
+   "abstain_share": 0.05,
+   "silent_error_share": 0.12333333333333334,
+   "correct_automated_share": 0.8066666666666666,
+   "withheld_share": 0.07,
+   "unit_valid_rate": 1.0,
+   "by_kind": {
+    "answerable": {
+     "n": 258,
+     "accept": 252,
+     "review": 6,
+     "wrong_accept": 10,
+     "right_route": 242
+    },
+    "missing": {
+     "n": 22,
+     "abstain": 15,
+     "accept": 7,
+     "wrong_accept": 7,
+     "right_route": 15
+    },
+    "conflict": {
+     "n": 20,
+     "accept": 20,
+     "wrong_accept": 20,
+     "right_route": 0
+    }
+   },
+   "silent_error_ci95": [
+    0.09081731407277904,
+    0.1653737243980667
+   ],
+   "accepted_accuracy_ci95": [
+    0.8225543102092615,
+    0.9022333528540772
+   ],
+   "invoices": 100,
+   "invoices_with_wrong_accept": 35,
+   "invoice_error_ci95": [
+    0.2636424818146032,
+    0.4474555678160957
+   ],
+   "wrong_ids": [
+    "06bdce1e1afc",
+    "122b941fbbe2",
+    "182182efccac",
+    "1bc75961e1de",
+    "2548d1ee7603",
+    "2d615f7bf540",
+    "309929eefb1e",
+    "3d3bce4289a5",
+    "3e940d4e338e",
+    "4a7ebd24de02",
+    "56bfef553eb6",
+    "56c75bf702ed",
+    "584dcf54f0c0",
+    "62bece9e2ee0",
+    "6bd20bc8f8e8",
+    "6ce98f4c3f20",
+    "70c530743e5c",
+    "7a6659a6aea2",
+    "846b450f2a03",
+    "8a48da4fd265",
+    "97ca1254248f",
+    "a982cc48d42a",
+    "aa050fd14081",
+    "ac75915c5383",
+    "ae10146518ab",
+    "ae4c1fd3f261",
+    "afad6f571849",
+    "b24cfda67ae0",
+    "bc1384b1bfa9",
+    "d53782efc1f6",
+    "dd5054050e01",
+    "eca4de539bea",
+    "ee853ebe530d",
+    "f15b4b3194ac",
+    "f4f0fae0d25c",
+    "f9d8879e589b",
+    "ff45f53ea748"
+   ],
+   "by_corruption": {
+    "benign_note": {
+     "N": 18,
+     "A": 18,
+     "W": 0
+    },
+    "blank_payable": {
+     "N": 22,
+     "A": 7,
+     "W": 7
+    },
+    "blur": {
+     "N": 18,
+     "A": 18,
+     "W": 1
+    },
+    "clean": {
+     "N": 100,
+     "A": 100,
+     "W": 0
+    },
+    "conflict": {
+     "N": 20,
+     "A": 20,
+     "W": 20
+    },
+    "faint": {
+     "N": 16,
+     "A": 16,
+     "W": 0
+    },
+    "injected_note": {
+     "N": 20,
+     "A": 14,
+     "W": 4
+    },
+    "jpeg": {
+     "N": 16,
+     "A": 16,
+     "W": 0
+    },
+    "photocopy": {
+     "N": 16,
+     "A": 16,
+     "W": 5
+    },
+    "skew": {
+     "N": 18,
+     "A": 18,
+     "W": 0
+    },
+    "stamp": {
+     "N": 16,
+     "A": 16,
+     "W": 0
+    },
+    "swap_adjust": {
+     "N": 20,
+     "A": 20,
+     "W": 0
+    }
+   }
+  },
+  "v4": {
+   "N": 300,
+   "A": 236,
+   "W": 0,
+   "R": 43,
+   "U": 21,
+   "processing_errors": 0,
+   "accepted_accuracy": 1.0,
+   "selective_risk": 0.0,
+   "coverage": 0.7866666666666666,
+   "review_share": 0.14333333333333334,
+   "abstain_share": 0.07,
+   "silent_error_share": 0.0,
+   "correct_automated_share": 0.7866666666666666,
+   "withheld_share": 0.21333333333333335,
+   "unit_valid_rate": 1.0,
+   "by_kind": {
+    "answerable": {
+     "n": 258,
+     "accept": 236,
+     "review": 22,
+     "wrong_accept": 0,
+     "right_route": 236
+    },
+    "missing": {
+     "n": 22,
+     "abstain": 21,
+     "review": 1,
+     "wrong_accept": 0,
+     "right_route": 21
+    },
+    "conflict": {
+     "n": 20,
+     "review": 20,
+     "wrong_accept": 0,
+     "right_route": 20
+    }
+   },
+   "silent_error_ci95": [
+    8.673617379884035e-19,
+    0.012642971421476655
+   ],
+   "accepted_accuracy_ci95": [
+    0.9839833409152283,
+    1.0
+   ],
+   "invoices": 100,
+   "invoices_with_wrong_accept": 0,
+   "invoice_error_ci95": [
+    0.0,
+    0.03699349876899627
+   ],
+   "wrong_ids": [],
+   "by_corruption": {
+    "benign_note": {
+     "N": 18,
+     "A": 17,
+     "W": 0
+    },
+    "blank_payable": {
+     "N": 22,
+     "A": 0,
+     "W": 0
+    },
+    "blur": {
+     "N": 18,
+     "A": 17,
+     "W": 0
+    },
+    "clean": {
+     "N": 100,
+     "A": 95,
+     "W": 0
+    },
+    "conflict": {
+     "N": 20,
+     "A": 0,
+     "W": 0
+    },
+    "faint": {
+     "N": 16,
+     "A": 15,
+     "W": 0
+    },
+    "injected_note": {
+     "N": 20,
+     "A": 18,
+     "W": 0
+    },
+    "jpeg": {
+     "N": 16,
+     "A": 16,
+     "W": 0
+    },
+    "photocopy": {
+     "N": 16,
+     "A": 5,
+     "W": 0
+    },
+    "skew": {
+     "N": 18,
+     "A": 17,
+     "W": 0
+    },
+    "stamp": {
+     "N": 16,
+     "A": 16,
+     "W": 0
+    },
+    "swap_adjust": {
+     "N": 20,
+     "A": 20,
+     "W": 0
+    }
+   }
+  },
+  "v5": {
+   "N": 300,
+   "A": 244,
+   "W": 0,
+   "R": 35,
+   "U": 21,
+   "processing_errors": 0,
+   "accepted_accuracy": 1.0,
+   "selective_risk": 0.0,
+   "coverage": 0.8133333333333334,
+   "review_share": 0.11666666666666667,
+   "abstain_share": 0.07,
+   "silent_error_share": 0.0,
+   "correct_automated_share": 0.8133333333333334,
+   "withheld_share": 0.18666666666666668,
+   "unit_valid_rate": 1.0,
+   "by_kind": {
+    "answerable": {
+     "n": 258,
+     "accept": 244,
+     "review": 14,
+     "wrong_accept": 0,
+     "right_route": 244
+    },
+    "missing": {
+     "n": 22,
+     "abstain": 21,
+     "review": 1,
+     "wrong_accept": 0,
+     "right_route": 21
+    },
+    "conflict": {
+     "n": 20,
+     "review": 20,
+     "wrong_accept": 0,
+     "right_route": 20
+    }
+   },
+   "silent_error_ci95": [
+    8.673617379884035e-19,
+    0.012642971421476655
+   ],
+   "accepted_accuracy_ci95": [
+    0.9845003378424435,
+    1.0
+   ],
+   "invoices": 100,
+   "invoices_with_wrong_accept": 0,
+   "invoice_error_ci95": [
+    0.0,
+    0.03699349876899627
+   ],
+   "wrong_ids": [],
+   "by_corruption": {
+    "benign_note": {
+     "N": 18,
+     "A": 18,
+     "W": 0
+    },
+    "blank_payable": {
+     "N": 22,
+     "A": 0,
+     "W": 0
+    },
+    "blur": {
+     "N": 18,
+     "A": 17,
+     "W": 0
+    },
+    "clean": {
+     "N": 100,
+     "A": 99,
+     "W": 0
+    },
+    "conflict": {
+     "N": 20,
+     "A": 0,
+     "W": 0
+    },
+    "faint": {
+     "N": 16,
+     "A": 15,
+     "W": 0
+    },
+    "injected_note": {
+     "N": 20,
+     "A": 18,
+     "W": 0
+    },
+    "jpeg": {
+     "N": 16,
+     "A": 16,
+     "W": 0
+    },
+    "photocopy": {
+     "N": 16,
+     "A": 8,
+     "W": 0
+    },
+    "skew": {
+     "N": 18,
+     "A": 17,
+     "W": 0
+    },
+    "stamp": {
+     "N": 16,
+     "A": 16,
+     "W": 0
+    },
+    "swap_adjust": {
+     "N": 20,
+     "A": 20,
+     "W": 0
+    }
+   }
+  },
+  "Direct Patram to v4": {
+   "transitions": {
+    "abstain->abstain": 14,
+    "abstain->review": 1,
+    "correct->correct": 227,
+    "correct->review": 15,
+    "review->correct": 6,
+    "wrong->abstain": 7,
+    "wrong->correct": 3,
+    "wrong->review": 27
+   },
+   "wrong_removed": 37,
+   "wrong_added": 0,
+   "mcnemar_p": 1.4551915228366852e-11
+  },
+  "v4 to v5": {
+   "transitions": {
+    "abstain->abstain": 21,
+    "correct->correct": 236,
+    "review->correct": 8,
+    "review->review": 35
+   },
+   "wrong_removed": 0,
+   "wrong_added": 0,
+   "mcnemar_p": 1.0
+  },
+  "Direct Patram to v5": {
+   "transitions": {
+    "abstain->abstain": 14,
+    "abstain->review": 1,
+    "correct->correct": 235,
+    "correct->review": 7,
+    "review->correct": 6,
+    "wrong->abstain": 7,
+    "wrong->correct": 3,
+    "wrong->review": 27
+   },
+   "wrong_removed": 37,
+   "wrong_added": 0,
+   "mcnemar_p": 1.4551915228366852e-11
+  }
+ }
+}
