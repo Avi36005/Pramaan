@@ -113,6 +113,7 @@ This checks file hashes, re-fits the risk threshold from calibration data, repla
 | Data | Pages | Used for |
 |---|---:|---|
 | Fresh synthetic Indian and international sets | 480 | The v4 result above |
+| [Planned new test](docs/v5/README.md#prospective-result), stopped at the spending limit | 769 of 1,080 | v4 and v5 on new content |
 | Planted notes that fit the arithmetic | 24 | Attack test |
 | [CORD-v2](docs/RECEIPTS.md) real Indonesian receipts | 100 | Neighbouring task: the printed total |
 | Hyperbots [Invoice Totals](https://huggingface.co/datasets/hyperbots-inc/synthetic-invoice-totals) and [Invoice Extraction](https://huggingface.co/datasets/hyperbots-inc/synthetic-invoice-extraction) | 100 + 200 | Public synthetic benchmarks, v1 to v3 |
