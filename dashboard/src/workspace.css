@@ -146,3 +146,6 @@ summary {cursor:pointer;font-weight:700;padding:12px 0}
 .compareStages dt {font-size:13px;color:#52617a}.compareStages dd {margin:0;font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
 .compareStages .bad dd {color:#a3233a}
 @media(max-width:760px){.compareStages .sides{grid-template-columns:1fr}.compareStages dl{grid-template-columns:repeat(3,1fr)}}
+.compareStages {margin-top:44px}
+.discrepancies {margin-top:44px}
+.compareStages label+p {margin-top:8px}
