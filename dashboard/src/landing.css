@@ -133,3 +133,10 @@
 .candidate b {display:block;font-size:26px;margin-top:20px}
 .candidate a {color:#2549cb;font-weight:bold}
 @media(max-width:860px){.candidate-grid{grid-template-columns:1fr}}
+
+.pressure figure {margin:22px 0 0;border:1px solid var(--rule);border-radius:16px;overflow:hidden;aspect-ratio:1240/350;max-width:900px;background:white}
+.pressure figure img {display:block;width:100%;margin-top:-59.4%}
+.pressure h3 {font-size:20px;letter-spacing:-.02em;margin:0 0 8px}
+.verdicts {display:flex;flex-wrap:wrap;gap:18px 56px;margin:22px 0 30px}
+.verdicts b {display:block;margin-top:4px;font-size:clamp(30px,3.4vw,46px);letter-spacing:-.04em;color:var(--blue);font-variant-numeric:tabular-nums}
+.verdicts b.bad {color:#c2263f}

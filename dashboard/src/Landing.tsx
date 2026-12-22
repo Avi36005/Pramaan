@@ -1,4 +1,5 @@
 import { Candidate } from "./Candidate";
+import { Pressure } from "./Pressure";
 import { useEffect, useState } from "react";
 import type { Bundle } from "./types";
 import { money } from "./format";
@@ -97,6 +98,7 @@ export function Landing({ b }: { b: Bundle }) {
           <hr/>v4 · {r.variants.V3.accepted} accepted · {r.variants.V3.review} for review · {r.variants.V3.abstain} abstained
         </a>)}</div>
       </section>
+      <Pressure b={b}/>
       <Candidate/>
       <section className="evidenceLab">
         <article>
