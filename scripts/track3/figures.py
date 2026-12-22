@@ -58,6 +58,9 @@ def build():
                       yaxis=dict(title="Silent errors per 1,000 pages", range=[-12, 180], fixedrange=True))
     fig.write_html(OUT / "risk.html", include_plotlyjs=True, div_id="risk",
                    config=dict(displayModeBar=False, responsive=True))
+    page = OUT / "risk.html"
+    # Default body margins overflow a frame sized to 100% and add a scrollbar.
+    page.write_text(page.read_text().replace("html, body {height: 100%;}", "html, body {height: 100%; margin: 0; overflow: hidden;}"))
 
 
 if __name__ == "__main__":

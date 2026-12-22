@@ -243,7 +243,7 @@ python scripts/run_on_folder.py path/to/your/pages --backend cuda      # your ow
       </dl>
       <h3>Limits</h3>
       <ul>
-        <li>All pages are synthetic, including both public Hyperbots benchmarks. No claim is made about real business invoices.</li>
+        <li>Every page in this workspace is synthetic, including both public Hyperbots benchmarks. A separate test used real receipts. No claim is made about real business invoices.</li>
         <li>This page replays stored outputs. It does not call the model.</li>
         <li>Earlier test sets (v1–v3) were not rerun under v4; their results are shown as they were frozen.</li>
         <li>Acceptance covers one extracted field. Pramaan never approves an invoice or moves money.</li>

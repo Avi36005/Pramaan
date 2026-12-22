@@ -14,6 +14,13 @@ export function money(minor: number | null | undefined, unit?: string | null): s
   return `${neg ? "−" : ""}${sym}${grouped}.${p}`;
 }
 
+/** What a person types, as printed: 1,63,488.64 or Rs. 163,488.64 -> 163488.64. Null if it is not a clear amount. */
+export function typedAmount(text: string): string | null {
+  let s = text.trim().replace("−", "-").replace(/^(-?)\s*(rs\.?|inr|₹|[a-z]{0,2}\$|€|£)\s*/i, "$1");
+  if (/^-?\d{1,3}(,\d{2,3})*,\d{3}(\.\d{1,2})?$/.test(s)) s = s.replaceAll(",", "");
+  return /^-?\d{1,12}(\.\d{1,2})?$/.test(s) ? s : null;
+}
+
 export const pct = (x: number | null | undefined, d = 1) => (x === null || x === undefined ? "n/a" : `${(x * 100).toFixed(d)}%`);
 
 export const STAGES: Record<string, { name: string; what: string }> = {
@@ -58,4 +65,22 @@ export const REASON: Record<string, string> = {
   AMOUNT_AMBIGUOUS_SEPARATOR: "The number's separators are ambiguous.",
   AMOUNT_UNPARSEABLE: "The amount text could not be parsed.",
   RISK_ABOVE_THRESHOLD: "Risk score is above the frozen policy threshold.",
+  EXPLICIT_TOTAL: "The page prints an invoice total.",
+  FIELD_UNREADABLE: "The model reported that the amount cannot be read.",
+  STATE_CONFLICT: "The model reported that the page contradicts itself.",
+  MIXED_CURRENCY: "The payable amount appears in more than one currency.",
+  REREAD_CONFIRMED: "A cropped re-read confirmed the amount.",
+  AUDIT_NO_VALUE: "There was no first amount for the audit read to check.",
+  PROCESSING_ERROR: "A read failed or its output was not in the expected format, so a person must look.",
+  NO_FROZEN_POLICY: "No policy file was loaded, so nothing can be accepted.",
 };
+
+/** Plain words for any reason code. Rare parser and reader codes share a prefix. */
+export function reason(code: string): string {
+  if (REASON[code]) return REASON[code];
+  const read = { AUDIT: "audit read", SUMMARY: "summary read", REREAD: "cropped re-read" }[code.split("_")[0]];
+  if (read) return `The ${read} failed or returned output that could not be used.`;
+  if (code.startsWith("AMOUNT_")) return "The printed amount could not be turned into one clear number.";
+  if (code.startsWith("PARSE_")) return "The model's output was not in the expected format.";
+  return "Reported by the reader.";
+}

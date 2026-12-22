@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import type { Arith, Case, Dec } from "./types";
-import { money, OUTCOME_LABEL, PROMPT_LABEL, REASON, STATUS_LABEL } from "./format";
+import { money, OUTCOME_LABEL, PROMPT_LABEL, reason, STATUS_LABEL } from "./format";
 
 const SIGN: Record<string, string> = { invoice_total: "", previous_balance: "+", advance: "−", payment: "−", credit: "−" };
 const ROLE: Record<string, string> = {
@@ -16,7 +16,7 @@ function Reasons({ codes }: { codes: string[] }) {
   return (
     <ul className="reasons">
       {codes.map((c) => (
-        <li key={c}><span className="code">{c}</span><span>{REASON[c] ?? ""}</span></li>
+        <li key={c}><span className="code">{c}</span><span>{reason(c)}</span></li>
       ))}
     </ul>
   );

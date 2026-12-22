@@ -1,7 +1,7 @@
 import { useState } from "react";
 import type { Bundle, Case, Status } from "./types";
 import { CaseView, PageView } from "./CaseView";
-import { STATUS_LABEL } from "./format";
+import { STATUS_LABEL, typedAmount } from "./format";
 
 const examples = ["ac75915c5383","012c1816ba5c","3e940d4e338e","227072b66671","114dc10c5a3e","id39f9340d35","i311de1cd09f"];
 
@@ -9,8 +9,9 @@ function Attempt({c, threshold}:{c:Case;threshold:number}) {
   const [status, choose] = useState<Status|null>(null);
   const [amount, edit] = useState("");
   const [shown, reveal] = useState(false);
-  const valid = /^-?\d{1,12}(\.\d{1,2})?$/.test(amount);
-  const guess = status==="accept" && valid ? (amount.startsWith("-")?-1:1) * (Number(amount.replace("-","").split(".")[0])*100 + Number((amount.split(".")[1]??"").padEnd(2,"0"))) : null;
+  const typed = typedAmount(amount);
+  const valid = typed !== null;
+  const guess = status==="accept" && typed !== null ? (typed.startsWith("-")?-1:1) * (Number(typed.replace("-","").split(".")[0])*100 + Number((typed.split(".")[1]??"").padEnd(2,"0"))) : null;
   const matches = c.answer_key.kind==="answerable" ? guess === c.answer_key.minor :
     status===(c.answer_key.kind==="missing"?"abstain":"review");
   if(shown && status) return <>
@@ -32,9 +33,9 @@ function Attempt({c, threshold}:{c:Case;threshold:number}) {
           {s==="accept"?"Enter an amount":STATUS_LABEL[s]}
         </label>)}
       </fieldset>
-      {status==="accept" && <label>Amount · digits and a decimal point only
+      {status==="accept" && <label>Amount · as printed, with a decimal point
         <input className="search" inputMode="decimal" required value={amount} placeholder="0.00" onChange={e=>edit(e.target.value)}/>
-        {amount && !valid && <span role="alert">Use up to 12 digits and two decimal places, without grouping.</span>}
+        {amount && !valid && <span role="alert">Enter an amount such as 1,63,488.64 or 163488.64.</span>}
       </label>}
       <button className="reveal" disabled={!status || (status==="accept" && !valid)}>Reveal recorded decision →</button>
       <p className="muted small">Recorded replay · Your choice stays in this tab and never changes the evaluation.</p>

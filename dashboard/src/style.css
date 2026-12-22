@@ -149,7 +149,7 @@ pre { margin: 0; background: var(--wash); border-left: 2px solid var(--ink); pad
 .list .small { text-align: right; }
 .dot { width: 8px; height: 8px; border-radius: 50%; }
 .dot.o-correct_accept { background: var(--ok); } .dot.o-wrong_accept { background: var(--wrong); } .dot.o-review { background: var(--review); } .dot.o-abstain { background: var(--abstain); }
-.empty { padding: 12px 4px; }
+.list .empty { padding: 12px 4px; text-align: left; }
 
 /* reproduce */
 .prose { max-width: 820px; }
