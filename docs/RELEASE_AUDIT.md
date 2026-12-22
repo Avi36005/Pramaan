@@ -30,7 +30,7 @@ A clean local clone at `1637f21` and an empty Python 3.12.12 environment used 58
 | `python scripts/check_dashboard.py --single-process` | 0 | Chromium, eight views at widths 390, 768, 1024 and 1440. No horizontal overflow or external requests. |
 | `python scripts/pack_demo.py Pramaan.html` | 0 | Opened directly in offline Chromium. Invoice loaded, the negative answer was visible and both charts rendered. |
 | Missing-read negative test | 1 | A temporary raw copy without the first B0 record raised a missing-read error for 012c1816ba5c. No fallback. |
-| CUDA evaluation and single-folder CLI | 3 | Help returned 0. Both execution paths stopped before inference because torch was absent. |
+| CUDA evaluation and single-folder CLI | 3 | Help returned 0. Both execution paths stopped before inference because torch was absent. The folder CLI later ran on a clean L4 container on 22 December ([record](../results/gpu_folder_check/)). |
 
 The integrity stage digests gold files and refitting reads calibration labels. During a separate full replay, a Python audit hook rejected any opening of gold.jsonl inside predict. Both prediction passes completed before scoring. This checks current code paths, without independently witnessing the historical inference jobs.
 

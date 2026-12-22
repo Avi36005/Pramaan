@@ -30,7 +30,7 @@ The runner reconstructs v4 from recorded reads, checks historical evaluation dec
 
 ## Separate prospective study
 
-A new cohort contains 540 Indian and 540 international synthetic pages, three related pages per invoice. The generators and layout families have been used before. Fresh inference and independent physical capture are pending. Score each population separately using all pages, with wrong accepts, review and abstention as separate counts. Report currency, paired changes and source-level uncertainty. Do not tune the policy on this cohort.
+A new cohort contains 540 Indian and 540 international synthetic pages, three related pages per invoice. The generators and layout families have been used before. Fresh inference began on 22 December 2026 and is in progress under a [plan committed first](PROSPECTIVE.md). Independent physical capture is pending. Score each population separately using all pages, with wrong accepts, review and abstention as separate counts. Report currency, paired changes and source-level uncertainty. Do not tune the policy on this cohort.
 
 The blind-pages.zip and scoring-only.zip archives extract into var/v5-cohort from the project root. Keep the key local and separate from uploaded model inputs. Alternatively, scripts/v5/prepare.py generates both on a machine with Playwright and Chromium. Fonts and renderer versions can change pixel hashes. Use the original archives for the locked run. The local evaluation runner expects both archives extracted for integrity checks and scoring. Only the image inputs and prompts reach the model.
 
@@ -39,7 +39,7 @@ python scripts/v5/preflight.py
 python scripts/v5/evaluate_candidate.py cuda runs/v5-prospective
 ```
 
-Use the separate [GPU setup](../INSTALL.md#fresh-inference) for the second command. The command has no hosted backend or live fallback. Require a complete run before reporting results. A local attempt returned exit 3 before inference because PyTorch was unavailable.
+Use the separate [GPU setup](../INSTALL.md#fresh-inference) for the second command. The command has no hosted backend or live fallback, and it needs a complete run. The current study reads the pages through Modal instead. If the budget ends it early, the [plan](PROSPECTIVE.md) says how a partial result must be labelled. A local attempt returned exit 3 before inference because PyTorch was unavailable.
 
 The blank [physical capture register](captures.csv) expands the [field protocol](../FIELD_TEST.md) to 54 independently authored fictional invoices, each with a digital original and a phone photo. No captures have been collected. Synthetic corruption does not count as physical capture.
 

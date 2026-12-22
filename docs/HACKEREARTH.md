@@ -16,7 +16,7 @@ On 300 synthetic Indian stress pages, direct Patram made 37 wrong accepts. Prama
 
 BharatGen Patram1.5-7B, PyTorch, Transformers, Python, React, TypeScript, FastAPI and SQLite. Recorded inference ran on a single NVIDIA L4 via Modal. Claude Code and Codex assisted development. No other model reads documents during inference. The hosted demo is optional. Replay needs no deployment.
 
-Run `python scripts/reproduce.py` after installing the CPU requirements. For a separate local GPU run use `python evaluate.py --config configs/v4_fresh.yaml --backend cuda --fresh` with authorised weights. Local GPU execution remains unverified. Earlier Hyperbots Inc. synthetic benchmarks are reported separately by task and version.
+Run `python scripts/reproduce.py` after installing the CPU requirements. For a separate local GPU run use `python evaluate.py --config configs/v4_fresh.yaml --backend cuda --fresh` with authorised weights. The folder command, `scripts/run_on_folder.py`, was checked on a clean L4 container on 22 December 2026 ([record](../results/gpu_folder_check/)). The full 480-page `evaluate.py` run has not been repeated on local CUDA. Earlier Hyperbots Inc. synthetic benchmarks are reported separately by task and version.
 
 ### Links
 
