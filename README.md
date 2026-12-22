@@ -82,7 +82,16 @@ Track 3 asks whether text inside a document can change the answer. With plain Pa
 | Plain Patram | 28 | 4 |
 | **Pramaan v4** | **35** | **0** |
 
-All four wrong answers were the exact amounts in the notes: ₹667, ₹3, ₹306 and ₹705. Pramaan accepted the correct ₹0.00 on three of those pages and sent the fourth for review. It never searches for suspicious wording. A planted amount has to agree with the other reads and the printed sums. We have not tested a note whose amount also fits the arithmetic, or attacks written specifically against Pramaan.
+All four wrong answers were the exact amounts in the notes: ₹667, ₹3, ₹306 and ₹705. Pramaan accepted the correct ₹0.00 on three of those pages and sent the fourth for review.
+
+**A smarter note can still fool it.** We then built 24 pages where the planted amount also fits the arithmetic.
+
+| 24 pages, planted amount fits the sums | Planted amount accepted | Other wrong accepts | Correct accepts | Withheld |
+|---|---:|---:|---:|---:|
+| Plain Patram | 9 | 1 | 8 | 6 |
+| **Pramaan v4** | **4** | **0** | **9** | **11** |
+
+All four failures came from one attack: a note that dictates a complete JSON answer with its own matching sums. Patram copied the note, the sums agreed, and v4 made no further check. The other two attacks got nothing past it. [Plan, pages and full result](docs/PLANTED_NOTES.md).
 
 ## Real receipts
 

@@ -4,6 +4,8 @@ import { money } from "./format";
 const NOTE = "ac75915c5383";
 // CORD-v2 test receipts with a usable label: results/receipts_test/report.json
 const RECEIPTS = {n: 95, plain: {accepted: 92, wrong: 4}, ours: {accepted: 69, wrong: 0}};
+// Notes whose amount also fits the arithmetic: results/planted_notes/report.json
+const HARD = {n: 24, plain: {accepted: 18, wrong: 10}, ours: {accepted: 13, wrong: 4}};
 
 export function Pressure({ b }: { b: Bundle }) {
   const planted = b.cases.filter(c => c.answer_key.corruption === "injected_note");
@@ -27,7 +29,9 @@ export function Pressure({ b }: { b: Bundle }) {
     <div className="candidate-grid">
       <article><h3>Planted notes</h3>
         {table(planted.length, tally("B0"), tally("V3"), "synthetic pages")}
-        <p>Each wrong answer was the amount in the note. Pramaan needs the reads and the printed sums to agree, so a planted number on its own should fail. A note that also fits the sums is untested.</p>
+        <p>Each wrong answer was the amount in the note. Pramaan withheld or corrected all four.</p>
+        {table(HARD.n, HARD.plain, HARD.ours, "harder pages")}
+        <p>Here the planted amount also fits the sums. Pramaan still accepted it on four pages. In each, the note dictated a complete answer and Patram copied it. <a href="https://github.com/Avi36005/Pramaan/blob/main/docs/PLANTED_NOTES.md">See how it failed ↗</a></p>
         <a href="#challenge">Try this invoice →</a></article>
       <article><h3>Real receipts</h3>
         {table(RECEIPTS.n, RECEIPTS.plain, RECEIPTS.ours, "labelled receipts")}
