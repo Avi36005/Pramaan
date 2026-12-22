@@ -1,0 +1,72 @@
+{
+ "receipts": 100,
+ "with_usable_label": 98,
+ "without_usable_label": {
+  "d63f142c28bc": [
+   null,
+   "review",
+   null
+  ],
+  "db18465531f0": [
+   null,
+   "review",
+   null
+  ]
+ },
+ "Direct Patram": {
+  "N": 98,
+  "accept": 97,
+  "wrong": 1,
+  "coverage": 0.9897959183673469,
+  "accuracy": 0.9896907216494846,
+  "accuracy_ci95": [
+   0.9438950091708148,
+   0.9981778352118494
+  ],
+  "silent_error_ci95": [
+   0.0018035477368670456,
+   0.05555481049427992
+  ],
+  "wrong_list": {
+   "daa2de89a0a5": [
+    10000,
+    "8,250"
+   ]
+  }
+ },
+ "Pramaan receipts": {
+  "N": 98,
+  "accept": 84,
+  "wrong": 0,
+  "coverage": 0.8571428571428571,
+  "accuracy": 1.0,
+  "accuracy_ci95": [
+   0.95626827092561,
+   0.9999999999999999
+  ],
+  "silent_error_ci95": [
+   0.0,
+   0.037719990694295866
+  ],
+  "wrong_list": {}
+ },
+ "status": {
+  "accept": 84,
+  "review": 14
+ },
+ "withheld_reasons": {
+  "NO_ARITHMETIC_PROOF": 8,
+  "READS_DISAGREE+NO_ARITHMETIC_PROOF": 2,
+  "READS_DISAGREE": 1,
+  "COMPETING_TOTAL": 1,
+  "DIRECT_NOT_AN_AMOUNT": 1,
+  "READS_DISAGREE+COMPETING_TOTAL+NO_ARITHMETIC_PROOF": 1
+ },
+ "proofs": {
+  "SUBTOTAL_RECONCILES": 46,
+  "PAID_MINUS_CHANGE": 38,
+  "SINGLE_ITEM_MATCHES": 27,
+  "ITEMS_ADD_UP": 20,
+  "PAID_EQUALS_TOTAL": 17
+ }
+}

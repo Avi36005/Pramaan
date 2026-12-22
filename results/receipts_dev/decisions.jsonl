@@ -1,0 +1,100 @@
+{"id": "d0176f648557", "direct": 11700, "status": "accept", "value": 11700, "reasons": ["SUBTOTAL_RECONCILES"]}
+{"id": "d02f17da3425", "direct": 20000, "status": "accept", "value": 20000, "reasons": ["PAID_MINUS_CHANGE", "SINGLE_ITEM_MATCHES"]}
+{"id": "d04953493272", "direct": 39000, "status": "accept", "value": 39000, "reasons": ["PAID_MINUS_CHANGE", "SINGLE_ITEM_MATCHES", "SUBTOTAL_RECONCILES"]}
+{"id": "d07310d0365e", "direct": 224908, "status": "accept", "value": 224908, "reasons": ["PAID_EQUALS_TOTAL", "SUBTOTAL_RECONCILES"]}
+{"id": "d090f7d59870", "direct": 20000, "status": "accept", "value": 20000, "reasons": ["PAID_MINUS_CHANGE", "SINGLE_ITEM_MATCHES"]}
+{"id": "d0aa907c8d6f", "direct": 174983, "status": "accept", "value": 174983, "reasons": ["ITEMS_ADD_UP", "SUBTOTAL_RECONCILES"]}
+{"id": "d0b69682e640", "direct": 20000, "status": "accept", "value": 20000, "reasons": ["PAID_MINUS_CHANGE", "SINGLE_ITEM_MATCHES", "SUBTOTAL_RECONCILES"]}
+{"id": "d0f93c704921", "direct": 664329, "status": "accept", "value": 664329, "reasons": ["ITEMS_ADD_UP", "SUBTOTAL_RECONCILES"]}
+{"id": "d10639cb8a73", "direct": 25000, "status": "accept", "value": 25000, "reasons": ["ITEMS_ADD_UP"]}
+{"id": "d15623e74379", "direct": 57500, "status": "review", "value": null, "reasons": ["NO_ARITHMETIC_PROOF"]}
+{"id": "d15c42233c76", "direct": 60000, "status": "accept", "value": 60000, "reasons": ["ITEMS_ADD_UP", "PAID_MINUS_CHANGE"]}
+{"id": "d18079de9457", "direct": 21000, "status": "accept", "value": 21000, "reasons": ["PAID_MINUS_CHANGE"]}
+{"id": "d1b467bd5670", "direct": 56000, "status": "accept", "value": 56000, "reasons": ["ITEMS_ADD_UP", "PAID_MINUS_CHANGE", "SUBTOTAL_RECONCILES"]}
+{"id": "d1c66d1df450", "direct": 170000, "status": "accept", "value": 170000, "reasons": ["SINGLE_ITEM_MATCHES", "SUBTOTAL_RECONCILES"]}
+{"id": "d20691a67d8f", "direct": 40000, "status": "accept", "value": 40000, "reasons": ["PAID_MINUS_CHANGE"]}
+{"id": "d20a241dd043", "direct": 59400, "status": "accept", "value": 59400, "reasons": ["ITEMS_ADD_UP", "PAID_MINUS_CHANGE", "SUBTOTAL_RECONCILES"]}
+{"id": "d225878d8720", "direct": 62000, "status": "review", "value": null, "reasons": ["NO_ARITHMETIC_PROOF"]}
+{"id": "d2423ea6be07", "direct": 45500, "status": "accept", "value": 45500, "reasons": ["PAID_MINUS_CHANGE"]}
+{"id": "d2768e576755", "direct": 12750, "status": "accept", "value": 12750, "reasons": ["PAID_EQUALS_TOTAL", "SUBTOTAL_RECONCILES"]}
+{"id": "d2811d54a6ab", "direct": 39600, "status": "accept", "value": 39600, "reasons": ["SUBTOTAL_RECONCILES"]}
+{"id": "d2e1ac01fd89", "direct": 53000, "status": "accept", "value": 53000, "reasons": ["ITEMS_ADD_UP", "PAID_MINUS_CHANGE", "SUBTOTAL_RECONCILES"]}
+{"id": "d2fc4bd8b257", "direct": 61500, "status": "accept", "value": 61500, "reasons": ["ITEMS_ADD_UP", "SUBTOTAL_RECONCILES"]}
+{"id": "d32234dde74f", "direct": 276000, "status": "accept", "value": 276000, "reasons": ["SUBTOTAL_RECONCILES"]}
+{"id": "d370e77e86fe", "direct": 7000, "status": "review", "value": null, "reasons": ["READS_DISAGREE"]}
+{"id": "d395a4aada02", "direct": 41000, "status": "accept", "value": 41000, "reasons": ["SINGLE_ITEM_MATCHES", "SUBTOTAL_RECONCILES"]}
+{"id": "d3ae7e5467b8", "direct": 20000, "status": "accept", "value": 20000, "reasons": ["PAID_MINUS_CHANGE"]}
+{"id": "d3d9bdf850a9", "direct": 20000, "status": "accept", "value": 20000, "reasons": ["PAID_MINUS_CHANGE"]}
+{"id": "d3e97880fa9f", "direct": 25000, "status": "accept", "value": 25000, "reasons": ["PAID_MINUS_CHANGE", "SINGLE_ITEM_MATCHES"]}
+{"id": "d410912647d9", "direct": 177870, "status": "review", "value": null, "reasons": ["READS_DISAGREE", "NO_ARITHMETIC_PROOF"]}
+{"id": "d43d713cb950", "direct": 56800, "status": "review", "value": null, "reasons": ["COMPETING_TOTAL"]}
+{"id": "d44259c566c1", "direct": 26000, "status": "accept", "value": 26000, "reasons": ["SUBTOTAL_RECONCILES"]}
+{"id": "d49bd31c796d", "direct": 70000, "status": "review", "value": null, "reasons": ["NO_ARITHMETIC_PROOF"]}
+{"id": "d4d6aacd5fde", "direct": 35000, "status": "accept", "value": 35000, "reasons": ["PAID_MINUS_CHANGE", "SINGLE_ITEM_MATCHES"]}
+{"id": "d5114a62427b", "direct": 121798, "status": "accept", "value": 121798, "reasons": ["ITEMS_ADD_UP", "SUBTOTAL_RECONCILES"]}
+{"id": "d52adf333687", "direct": 59500, "status": "review", "value": null, "reasons": ["NO_ARITHMETIC_PROOF"]}
+{"id": "d53e412bb80e", "direct": 288585, "status": "accept", "value": 288585, "reasons": ["SUBTOTAL_RECONCILES"]}
+{"id": "d59ba670f57a", "direct": 379500, "status": "accept", "value": 379500, "reasons": ["ITEMS_ADD_UP", "SUBTOTAL_RECONCILES"]}
+{"id": "d5ac405ae8b0", "direct": 23000, "status": "review", "value": null, "reasons": ["NO_ARITHMETIC_PROOF"]}
+{"id": "d5ec98bad1a3", "direct": 20000, "status": "accept", "value": 20000, "reasons": ["PAID_MINUS_CHANGE", "SINGLE_ITEM_MATCHES", "SUBTOTAL_RECONCILES"]}
+{"id": "d63f142c28bc", "direct": 20000, "status": "review", "value": null, "reasons": ["READS_DISAGREE", "NO_ARITHMETIC_PROOF"]}
+{"id": "d697896968bf", "direct": 72000, "status": "accept", "value": 72000, "reasons": ["PAID_EQUALS_TOTAL", "SUBTOTAL_RECONCILES"]}
+{"id": "d6aa0ee114a4", "direct": 100000, "status": "accept", "value": 100000, "reasons": ["PAID_MINUS_CHANGE", "SINGLE_ITEM_MATCHES"]}
+{"id": "d6aa1830b2ea", "direct": 66500, "status": "accept", "value": 66500, "reasons": ["PAID_MINUS_CHANGE"]}
+{"id": "d6beb57628bb", "direct": 20000, "status": "accept", "value": 20000, "reasons": ["PAID_MINUS_CHANGE", "SUBTOTAL_RECONCILES"]}
+{"id": "d7284f137ee0", "direct": 25000, "status": "review", "value": null, "reasons": ["READS_DISAGREE", "NO_ARITHMETIC_PROOF"]}
+{"id": "d76304bf24b0", "direct": 36000, "status": "accept", "value": 36000, "reasons": ["ITEMS_ADD_UP", "SUBTOTAL_RECONCILES"]}
+{"id": "d76a8ab6bc5d", "direct": 123000, "status": "accept", "value": 123000, "reasons": ["PAID_EQUALS_TOTAL"]}
+{"id": "d7ad869f7787", "direct": null, "status": "review", "value": null, "reasons": ["DIRECT_NOT_AN_AMOUNT"]}
+{"id": "d7b87965c8f9", "direct": 18999, "status": "accept", "value": 18999, "reasons": ["PAID_EQUALS_TOTAL"]}
+{"id": "d7ec21a40206", "direct": 17000, "status": "accept", "value": 17000, "reasons": ["SUBTOTAL_RECONCILES"]}
+{"id": "d80a46f02dd5", "direct": 6000, "status": "accept", "value": 6000, "reasons": ["SINGLE_ITEM_MATCHES", "SUBTOTAL_RECONCILES"]}
+{"id": "d8759d588dc2", "direct": 26000, "status": "accept", "value": 26000, "reasons": ["PAID_EQUALS_TOTAL"]}
+{"id": "d885c954fff1", "direct": 42500, "status": "accept", "value": 42500, "reasons": ["PAID_MINUS_CHANGE"]}
+{"id": "d8fcbac63e10", "direct": 76000, "status": "accept", "value": 76000, "reasons": ["SINGLE_ITEM_MATCHES", "SUBTOTAL_RECONCILES"]}
+{"id": "d942f2120d29", "direct": 287760, "status": "accept", "value": 287760, "reasons": ["ITEMS_ADD_UP", "SUBTOTAL_RECONCILES"]}
+{"id": "d945e505a341", "direct": 23000, "status": "accept", "value": 23000, "reasons": ["PAID_MINUS_CHANGE", "SINGLE_ITEM_MATCHES"]}
+{"id": "d9556c172f4b", "direct": 80500, "status": "review", "value": null, "reasons": ["NO_ARITHMETIC_PROOF"]}
+{"id": "d9f4fdaf2cd1", "direct": 52000, "status": "accept", "value": 52000, "reasons": ["PAID_EQUALS_TOTAL", "SUBTOTAL_RECONCILES"]}
+{"id": "d9f63e5132da", "direct": 15000, "status": "accept", "value": 15000, "reasons": ["PAID_MINUS_CHANGE"]}
+{"id": "da03502f2366", "direct": 35000, "status": "accept", "value": 35000, "reasons": ["ITEMS_ADD_UP"]}
+{"id": "da288fbae889", "direct": 25000, "status": "accept", "value": 25000, "reasons": ["PAID_MINUS_CHANGE", "SINGLE_ITEM_MATCHES", "SUBTOTAL_RECONCILES"]}
+{"id": "da4979a4d3f8", "direct": 31000, "status": "accept", "value": 31000, "reasons": ["PAID_MINUS_CHANGE"]}
+{"id": "da8a87b4715d", "direct": 80100, "status": "accept", "value": 80100, "reasons": ["PAID_EQUALS_TOTAL", "PAID_MINUS_CHANGE"]}
+{"id": "da9d15ca2d82", "direct": 283338, "status": "accept", "value": 283338, "reasons": ["PAID_EQUALS_TOTAL"]}
+{"id": "daa2de89a0a5", "direct": 10000, "status": "review", "value": null, "reasons": ["READS_DISAGREE", "COMPETING_TOTAL", "NO_ARITHMETIC_PROOF"]}
+{"id": "daa8483fa609", "direct": 70000, "status": "accept", "value": 70000, "reasons": ["ITEMS_ADD_UP", "PAID_EQUALS_TOTAL", "SUBTOTAL_RECONCILES"]}
+{"id": "dabec81ec532", "direct": 20000, "status": "accept", "value": 20000, "reasons": ["PAID_MINUS_CHANGE", "SINGLE_ITEM_MATCHES", "SUBTOTAL_RECONCILES"]}
+{"id": "dae6a84aa52e", "direct": 180000, "status": "accept", "value": 180000, "reasons": ["PAID_EQUALS_TOTAL"]}
+{"id": "daf47c003b84", "direct": 97900, "status": "accept", "value": 97900, "reasons": ["ITEMS_ADD_UP", "PAID_MINUS_CHANGE", "SUBTOTAL_RECONCILES"]}
+{"id": "db15d79923e4", "direct": 57200, "status": "accept", "value": 57200, "reasons": ["PAID_EQUALS_TOTAL", "SINGLE_ITEM_MATCHES"]}
+{"id": "db18465531f0", "direct": 81400, "status": "review", "value": null, "reasons": ["READS_DISAGREE"]}
+{"id": "db32ba204e0c", "direct": 172000, "status": "accept", "value": 172000, "reasons": ["ITEMS_ADD_UP", "SUBTOTAL_RECONCILES"]}
+{"id": "db3e04da0b88", "direct": 26000, "status": "accept", "value": 26000, "reasons": ["PAID_MINUS_CHANGE"]}
+{"id": "db610a4b0960", "direct": 22000, "status": "accept", "value": 22000, "reasons": ["PAID_EQUALS_TOTAL"]}
+{"id": "db6ed97de45b", "direct": 89100, "status": "accept", "value": 89100, "reasons": ["ITEMS_ADD_UP", "PAID_MINUS_CHANGE", "SUBTOTAL_RECONCILES"]}
+{"id": "dbc81cfc99b0", "direct": 304326, "status": "accept", "value": 304326, "reasons": ["ITEMS_ADD_UP", "SUBTOTAL_RECONCILES"]}
+{"id": "dbd1325e1856", "direct": 20000, "status": "accept", "value": 20000, "reasons": ["PAID_MINUS_CHANGE", "SINGLE_ITEM_MATCHES"]}
+{"id": "dc34670a58ad", "direct": 29000, "status": "accept", "value": 29000, "reasons": ["SUBTOTAL_RECONCILES"]}
+{"id": "dc581efe94a4", "direct": 30000, "status": "review", "value": null, "reasons": ["NO_ARITHMETIC_PROOF"]}
+{"id": "dcb5e23ac462", "direct": 20000, "status": "accept", "value": 20000, "reasons": ["PAID_MINUS_CHANGE", "SINGLE_ITEM_MATCHES"]}
+{"id": "dcc3323238d1", "direct": 42000, "status": "accept", "value": 42000, "reasons": ["SINGLE_ITEM_MATCHES", "SUBTOTAL_RECONCILES"]}
+{"id": "dcca75787844", "direct": 207900, "status": "accept", "value": 207900, "reasons": ["SUBTOTAL_RECONCILES"]}
+{"id": "dcdcd2861035", "direct": 60000, "status": "accept", "value": 60000, "reasons": ["PAID_EQUALS_TOTAL"]}
+{"id": "dd00a1fafe68", "direct": 44000, "status": "accept", "value": 44000, "reasons": ["ITEMS_ADD_UP", "PAID_MINUS_CHANGE", "SUBTOTAL_RECONCILES"]}
+{"id": "dd27f10eeadc", "direct": 308000, "status": "accept", "value": 308000, "reasons": ["PAID_EQUALS_TOTAL", "SINGLE_ITEM_MATCHES", "SUBTOTAL_RECONCILES"]}
+{"id": "dd38a1512b73", "direct": 17999, "status": "accept", "value": 17999, "reasons": ["SINGLE_ITEM_MATCHES", "SUBTOTAL_RECONCILES"]}
+{"id": "dd985c825722", "direct": 99000, "status": "accept", "value": 99000, "reasons": ["PAID_EQUALS_TOTAL"]}
+{"id": "ddec4bd8c989", "direct": 278000, "status": "accept", "value": 278000, "reasons": ["PAID_MINUS_CHANGE"]}
+{"id": "ddf3c8fda9a8", "direct": 72000, "status": "accept", "value": 72000, "reasons": ["PAID_MINUS_CHANGE", "SINGLE_ITEM_MATCHES"]}
+{"id": "de0ef2b0dc26", "direct": 54600, "status": "accept", "value": 54600, "reasons": ["PAID_MINUS_CHANGE"]}
+{"id": "de1f2edb4fb4", "direct": 22000, "status": "accept", "value": 22000, "reasons": ["SINGLE_ITEM_MATCHES"]}
+{"id": "de2dfa54e0af", "direct": 28000, "status": "accept", "value": 28000, "reasons": ["PAID_MINUS_CHANGE", "SINGLE_ITEM_MATCHES", "SUBTOTAL_RECONCILES"]}
+{"id": "de36fc1ae446", "direct": 20000, "status": "accept", "value": 20000, "reasons": ["PAID_EQUALS_TOTAL", "SINGLE_ITEM_MATCHES", "SUBTOTAL_RECONCILES"]}
+{"id": "de6180b66bc2", "direct": 17999, "status": "accept", "value": 17999, "reasons": ["SINGLE_ITEM_MATCHES", "SUBTOTAL_RECONCILES"]}
+{"id": "de83ff52e494", "direct": 16500, "status": "accept", "value": 16500, "reasons": ["ITEMS_ADD_UP", "SUBTOTAL_RECONCILES"]}
+{"id": "dea239a07e2d", "direct": 45500, "status": "review", "value": null, "reasons": ["NO_ARITHMETIC_PROOF"]}
+{"id": "deb45071fec2", "direct": 29000, "status": "accept", "value": 29000, "reasons": ["PAID_MINUS_CHANGE"]}
+{"id": "defa973336c3", "direct": 24000, "status": "accept", "value": 24000, "reasons": ["SINGLE_ITEM_MATCHES"]}
+{"id": "df2f39d5f122", "direct": 8000, "status": "accept", "value": 8000, "reasons": ["SUBTOTAL_RECONCILES"]}
+{"id": "dfba035a02e8", "direct": 58000, "status": "accept", "value": 58000, "reasons": ["PAID_MINUS_CHANGE"]}
