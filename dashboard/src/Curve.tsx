@@ -1,9 +1,11 @@
 import { useState } from "react";
 import type { Bundle } from "./types";
 import { pct } from "./format";
+import { usePlay } from "./CaseView";
 
 export function Curve({b}:{b:Bundle}) {
   const [threshold,setThreshold]=useState(b.provenance.threshold);
+  const [chart,play]=usePlay<SVGSVGElement>();
   const sets=["stress_fresh","intl_fresh"].map(name=>{
     const cases=b.cases.filter(x=>x.set===name);
     const eligible=cases.filter(x=>x.decisions.V2.status==="accept");
@@ -19,14 +21,14 @@ export function Curve({b}:{b:Bundle}) {
   const px=(v:number)=>44+v*366, py=(r:number)=>144-r*11000;
   return <div className="analysis"><section>
     <h3>Risk vs. coverage</h3>
-    <svg viewBox="0 0 440 182" role="img" aria-label="Wrong share among accepted values by coverage. Numerical values below.">
+    <svg ref={chart} className={play} viewBox="0 0 440 182" role="img" aria-label="Wrong share among accepted values by coverage. Numerical values below.">
       {[0,.005,.01].map(z=><g key={z}><text x="0" y={py(z)+4}>{pct(z)}</text><path d={"M44 "+py(z)+"h366"} stroke="#dee5f0"/></g>)}
       {[0,.25,.5,.75,1].map(z=><text key={z} x={px(z)} y="166" textAnchor="middle">{pct(z,0)}</text>)}
       {sets.map(({name,points},i)=>{
         const p=points[Math.round(threshold*20)],col=i?"#008074":"#3057ea";
-        return <g key={name}><polyline fill="none" stroke={col} strokeWidth="2.5" points={points.map(t=>px(t.coverage)+","+py(t.risk)).join(" ")}/>
+        return <g key={name}><polyline pathLength={1} fill="none" stroke={col} strokeWidth="2.5" points={points.map(t=>px(t.coverage)+","+py(t.risk)).join(" ")}/>
           {points.map((t,j)=><circle key={j} cx={px(t.coverage)} cy={py(t.risk)} r={3} fill={col}><title>{name} · {pct(t.coverage)} coverage · {pct(t.risk)} risk</title></circle>)}
-          <circle cx={px(p.coverage)} cy={py(p.risk)} r={6} fill={col} stroke="white" strokeWidth={2}/></g>;
+          <circle className="marker" style={{transform:`translate(${px(p.coverage)}px,${py(p.risk)}px)`}} r={6} fill={col} stroke="white" strokeWidth={2}/></g>;
       })}
     </svg>
     <label>Risk threshold <b>{threshold.toFixed(2)}</b>

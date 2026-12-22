@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import type { Bundle } from "./types";
 import { money } from "./format";
 import "./landing.css";
+import { Stack } from "./Stack";
+import { Count, useReveal } from "./motion";
 
 export function Brand() {
   return <a href="#home" className="brand"><svg width="34" height="36" viewBox="0 0 34 36" aria-hidden="true">
@@ -28,9 +30,9 @@ export function Landing({ b }: { b: Bundle }) {
     }, 5000);
     return () => window.clearTimeout(timer);
   }, [active, playing]);
-  const [angle, rotate] = useState(-32);
   const c = b.cases.find(x => x.id === b.featured.caught)!;
   const original = c.reads.find(r => r.prompt.startsWith("B0"))?.output;
+  const findings = useReveal(), lab = useReveal();
   const steps = [
     ["Page pixels", "Render the invoice", "This synthetic photocopy enters as pixels. The model sees no answer key or embedded PDF text."],
     ["Patram 1.5", "Read the amount", "Patram answered “" + original + "”. Its structured read and audit repeated the same digit error."],
@@ -44,28 +46,18 @@ export function Landing({ b }: { b: Bundle }) {
       <section className="intro">
         <div className="pitch">
           <div className="eyebrow"><i/>Patram Innovision &nbsp; / &nbsp; Track 03</div>
-          <h1>What’s<br/><em>actually</em> due?</h1>
+          <h1>What’s<br/><em>actually<svg className="swash" viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 8C70 2 190 1 297 6"/></svg></em> due?</h1>
           <p>Pramaan checks the amount payable on an invoice. Patram 1.5 reads the page, then arithmetic and a review policy decide whether to trust the answer.</p>
           <div className="actions"><a className="primary" href="#challenge">Try an invoice <span>→</span></a><a href="#results">See results</a></div>
           <small>Recorded inference &nbsp;·&nbsp; Synthetic invoices &nbsp;·&nbsp; Frozen v4</small>
         </div>
         <div className="assembly">
-          <div className="model" aria-hidden="true">
-            <div className="layers" style={{transform:"rotateX(56deg) rotateZ("+angle+"deg)"}}>
-              {[3,2,1,0].map(i=><div key={i} className={"slab layer"+i+(i===active?" lit":"")}>
-                {i===0 && <><img alt="" src={c.image}/><div className="laser"/></>}
-                {i===1 && <><div className="circuits"/><div className="chip"><span>Patram</span><small>1.5 &nbsp; / &nbsp; 7B</small></div></>}
-                {i===2 && <div className="equations">{["Σ","−","+","="].map(x=><b key={x}>{x}</b>)}</div>}
-                {i===3 && <div className="routes"><b>Accept</b><b>Review</b><b>Abstain</b></div>}
-              </div>)}
-            </div>
-          </div>
+          <Stack image={c.image} active={active} hold={playing}/>
           <div className="callouts">{steps.map(([label], i)=><button key={i} aria-pressed={active===i} onClick={()=>select(i)}><span>0{i+1}</span>{label}</button>)}</div>
           <button className="tour" onClick={() => {
             if (!playing) setActive(0);
             play(!playing);
           }}>{playing ? "Ⅱ Stop replay" : "▶ Play walkthrough"}</button>
-          <label className="orbit">Rotate <input type="range" aria-label="Rotate 3D pipeline" min="-60" max="8" value={angle} onChange={e=>rotate(+e.target.value)}/></label>
         </div>
       </section>
       <section className="walk">
@@ -74,11 +66,11 @@ export function Landing({ b }: { b: Bundle }) {
         <div><button aria-label="Previous stage" onClick={()=>select((active+3)%4)}>←</button>
         <button aria-label="Next stage" onClick={()=>select((active+1)%4)}>→</button></div>
       </section>
-      <section className="findings"><h2>Where the checks helped</h2><p>Each base invoice appears in three variants. The layouts also appeared in earlier tests.</p>
+      <section className="findings" ref={findings}><h2>Where the checks helped</h2><p>Each base invoice appears in three variants. The layouts also appeared in earlier tests.</p>
         <aside className="barKey">{["Correct", "Wrong", "Review", "Abstain"].map(label => <span key={label}>{label}</span>)}</aside>
         <div>{b.runs.filter(r=>r.kind==="headline").map(r=><a href="#results" key={r.name}>
           <strong>{r.N} {r.name.startsWith("intl")?"international":"Indian stress"} pages ↗</strong>
-          <b>{r.variants.B0.wrong_accepted} → {r.variants.V3.wrong_accepted}</b>
+          <b><Count to={r.variants.B0.wrong_accepted}/> → {r.variants.V3.wrong_accepted}</b>
           wrong accepts, plain Patram to v4
           <hr/>
           {["B0", "V3"].map(key => {
@@ -100,7 +92,7 @@ export function Landing({ b }: { b: Bundle }) {
       </section>
       <Pressure b={b}/>
       <Candidate/>
-      <section className="evidenceLab">
+      <section className="evidenceLab" ref={lab}>
         <article>
           <h2>What does automation cost?</h2>
           <p>Each point is a recorded method. Hover or tap for model time and review counts. Select a legend item to hide a method.</p>

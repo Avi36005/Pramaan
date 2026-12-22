@@ -15,12 +15,12 @@ function Attempt({c, threshold}:{c:Case;threshold:number}) {
   const matches = c.answer_key.kind==="answerable" ? guess === c.answer_key.minor :
     status===(c.answer_key.kind==="missing"?"abstain":"review");
   if(shown && status) return <>
-    <div className="my-choice">
+    <div className={`my-choice ${status==="accept" && matches?"match":""}`}>
       <div><b>Your decision · {status==="accept"?amount:STATUS_LABEL[status]}</b>
       <div>{status==="accept" ? (matches?"Amount matches the key":"Amount differs from the key") : (status===c.decisions.V3.status?"Same action as v4":"Different action from v4")} · No change to recorded scores.</div></div>
       <button onClick={()=>reveal(false)}>Change decision</button>
     </div>
-    <CaseView c={c} threshold={threshold}/>
+    <CaseView c={c} threshold={threshold} replay/>
   </>;
   return <div className="case blind">
     <PageView c={c} blind/>

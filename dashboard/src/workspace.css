@@ -66,3 +66,38 @@ summary {cursor:pointer;font-weight:700;padding:12px 0}
 .points img {width:100%}
 .points figcaption {color:#294cbc;font-weight:700}
 @media(max-width:600px){.choices{gap:6px}.challenge .choices button{flex:1;white-space:nowrap}.blind form{padding:16px}}
+
+/* motion: entrances only move or uncover content that is visible without them */
+.my-choice {position:relative}
+.my-choice.match {background:#eaf6f0}
+.desk :is(button,select,summary,.search,.blind label),.rail a {transition:background-color .15s,border-color .15s,color .15s,box-shadow .15s,transform .15s}
+.eq .chk {display:inline-block}
+.marker {transition:transform .22s ease-out}
+@media(hover:hover){
+  .challenge button:not(.page-btn,.link,.reveal,[aria-pressed=true],:disabled):hover {border-color:#3556cf;background:#f5f8ff}
+  .challenge button:is(.reveal,[aria-pressed=true]):not(:disabled):hover {background:#1f41c4}
+  .seg-ctl button:not([aria-pressed=true]):hover {background:var(--wash)}
+  .blind fieldset label:hover,.desk select:hover,.desk .search:hover {border-color:#8fa3d8}
+  .desk .page-btn:hover {box-shadow:0 8px 28px #142f592b}
+  .desk .link:hover,summary:hover {color:#1f3fae}
+}
+@media(prefers-reduced-motion:no-preference){
+  .desk button:not(.page-btn,.link,:disabled):active,.rail nav a:active {transform:scale(.98)}
+  .desk>:not(.crumb) {animation:ws-rise .2s ease-out backwards}
+  .my-choice {animation:ws-rise .25s ease-out backwards}
+  .my-choice::after {content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;box-shadow:0 0 0 2px #9fb4ee;animation:ws-ring .7s .1s ease-out}
+  .my-choice.match::after {box-shadow:0 0 0 3px #3f9f74}
+  .my-choice+.case .verdict-row>* {animation:ws-rise .22s .18s ease-out backwards}
+  .my-choice+.case .verdict-row>.status {animation:ws-stamp .24s .28s ease-out backwards}
+  .my-choice+.case .reasons li {animation:ws-rise .2s calc(.4s + var(--i)*.06s) ease-out backwards}
+  .my-choice+.case .play:not(.late) {--wait:.5s}
+  .play tr {animation:ws-rise .2s calc(var(--wait,.05s) + var(--i)*.035s) ease-out backwards}
+  .play :is(.chk,.exp) {animation:ws-stamp .2s calc(var(--wait,.05s) + var(--i)*.035s + .1s) ease-out backwards}
+  .desk .bar.play {animation:ws-uncover .6s ease-out backwards}
+  .play polyline {animation:ws-draw .8s ease-out backwards}
+}
+@keyframes ws-rise {from{opacity:0;transform:translateY(8px)}}
+@keyframes ws-stamp {from{opacity:0;transform:scale(1.12)}}
+@keyframes ws-ring {30%{opacity:1}}
+@keyframes ws-uncover {from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+@keyframes ws-draw {from{stroke-dasharray:1;stroke-dashoffset:1}to{stroke-dasharray:1;stroke-dashoffset:0}}

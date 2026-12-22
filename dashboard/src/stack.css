@@ -1,0 +1,39 @@
+.model {pointer-events:auto;cursor:grab;touch-action:pan-y;user-select:none}
+.model:active {cursor:grabbing}
+.layers {--sx:-.53;--sy:.85;transition:none;will-change:transform}
+/* Edge and shadow offsets follow the turn, so the thickness always faces the reader. */
+.slab {box-shadow:
+  calc(var(--sx)*2px) calc(var(--sy)*2px) var(--e1,#c4d5ef),
+  calc(var(--sx)*5px) calc(var(--sy)*5px) var(--e2,#a3bde9),
+  calc(var(--sx)*9px) calc(var(--sy)*9px) var(--e3,#8fa9d7),
+  calc(var(--sx)*22px) calc(var(--sy)*22px) 26px var(--drop,#00267031)}
+.layer0 {--e1:#b4c9f0;--e2:#fff;--e3:#c8d5ef;--drop:#10296f40}
+.layer1 {--e1:#5477ff;--e2:#1330ac;--e3:#071e8e;--drop:#1631a94a}
+.layer3 {--e1:#677fb9;--e2:#2b3c70;--e3:#0d1d4b;--drop:#11245048}
+.equations b {box-shadow:calc(var(--sx)*3px) calc(var(--sy)*3px) 0 #7598dc}
+/* Values travelling from the page to the decision. */
+.spark {position:absolute;width:.5em;height:.5em;border-radius:50%;background:#3d68ff;box-shadow:0 0 .7em .15em #7fa2ff;opacity:0}
+.spark:nth-of-type(1) {left:-1.4em;top:22%}
+.spark:nth-of-type(2) {right:-1.4em;top:64%}
+.spark:nth-of-type(3) {left:32%;top:-1.4em}
+.spark:nth-of-type(4) {left:70%;bottom:-1.4em}
+.pitch em {position:relative;display:inline-block;isolation:isolate}
+.swash {position:absolute;z-index:-1;left:2%;bottom:-.11em;width:92%;height:.16em;overflow:visible;fill:none;stroke:#9db7ff;stroke-width:5;stroke-linecap:round}
+@media(prefers-reduced-motion:no-preference){
+  .slab {animation:pr-stack .85s cubic-bezier(.2,.8,.3,1) backwards,pr-float 6s ease-in-out infinite alternate}
+  .layer3 {animation-delay:0s,0s}
+  .layer2 {animation-delay:.09s,-1.6s}
+  .layer1 {animation-delay:.18s,-3.2s}
+  .layer0 {animation-delay:.27s,-4.8s}
+  .laser {animation:pr-scan 4.5s .8s ease-in-out infinite}
+  .spark {animation:pr-fall 4.4s linear infinite}
+  .spark:nth-of-type(2) {animation-delay:-1.1s}
+  .spark:nth-of-type(3) {animation-delay:-2.2s}
+  .spark:nth-of-type(4) {animation-delay:-3.3s}
+  .swash path {stroke-dasharray:1;animation:pr-draw .8s .65s cubic-bezier(.5,0,.2,1) backwards}
+  .eyebrow i {animation:pr-ping 2.6s ease-out infinite}
+}
+@keyframes pr-float {from{translate:0 0 -.28em}to{translate:0 0 .28em}}
+@keyframes pr-fall {0%{transform:translateZ(12em);opacity:0}10%{opacity:1}88%{opacity:1}100%{transform:translateZ(-11em);opacity:0}}
+@keyframes pr-draw {from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes pr-ping {0%{box-shadow:0 0 0 0 #3862ff66}70%,100%{box-shadow:0 0 0 11px #3862ff00}}

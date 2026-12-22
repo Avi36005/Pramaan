@@ -6,7 +6,7 @@ import "@fontsource/hanken-grotesk/700.css";
 import "@fontsource/jetbrains-mono/400.css";
 import "./style.css";
 import type { Bundle, Case, Run } from "./types";
-import { CaseView } from "./CaseView";
+import { CaseView, usePlay } from "./CaseView";
 import { money, pct, STAGES } from "./format";
 
 import { Brand, Landing } from "./Landing";
@@ -36,10 +36,11 @@ function useHash(): [string, (h: string) => void] {
 }
 
 function Bar({ v, N }: { v: Run["variants"][string]; N: number }) {
+  const [ref, play] = usePlay<HTMLDivElement>();
   const ok = v.accepted - v.wrong_accepted;
   const seg = [["ok", ok], ["wrong", v.wrong_accepted], ["review", v.review], ["abstain", v.abstain]] as const;
   return (
-    <div className="bar" role="img" aria-label={`${ok} correct accepts, ${v.wrong_accepted} wrong, ${v.review} review, ${v.abstain} abstain of ${N}`}>
+    <div ref={ref} className={`bar ${play}`} role="img" aria-label={`${ok} correct accepts, ${v.wrong_accepted} wrong, ${v.review} review, ${v.abstain} abstain of ${N}`}>
       {seg.map(([k, n]) => n > 0 && <span key={k} className={`seg ${k}`} style={{ flexGrow: n }} />)}
     </div>
   );

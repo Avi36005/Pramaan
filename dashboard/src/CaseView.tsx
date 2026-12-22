@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { Arith, Case, Dec } from "./types";
 import { money, OUTCOME_LABEL, PROMPT_LABEL, reason, STATUS_LABEL } from "./format";
 
@@ -8,6 +8,30 @@ const ROLE: Record<string, string> = {
   previous_balance: "previous balance", advance: "advance", payment: "payment", credit: "credit", payable_now: "payable now", other: "other",
 };
 
+const shown = new Set<string>();
+
+/** Class that starts an entrance animation when the element is on screen: "play", or "play late" if it was scrolled to.
+ *  Without the class everything is simply visible. With a key, it plays once per key and page load. */
+export function usePlay<T extends Element>(key?: string) {
+  const ref = useRef<T>(null);
+  const [cls, setCls] = useState("");
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el || (key && shown.has(key))) return;
+    const play = (c: string) => { if (key) shown.add(key); setCls(c); };
+    const r = el.getBoundingClientRect();
+    if (r.width && r.top < innerHeight && r.bottom > 0) return play("play");
+    if (!("IntersectionObserver" in window)) return;
+    const io = new IntersectionObserver((e) => { if (e.some((x) => x.isIntersecting)) { io.disconnect(); play("play late"); } });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [key]);
+  return [ref, cls] as const;
+}
+
+/** Position in a staggered sequence, read by workspace.css. */
+const nth = (i: number) => ({ "--i": i }) as React.CSSProperties;
+
 export function StatusMark({ d }: { d: Dec }) {
   return <span className={`status s-${d.status}`}>{STATUS_LABEL[d.status]}</span>;
 }
@@ -15,8 +39,8 @@ export function StatusMark({ d }: { d: Dec }) {
 function Reasons({ codes }: { codes: string[] }) {
   return (
     <ul className="reasons">
-      {codes.map((c) => (
-        <li key={c}><span className="code">{c}</span><span>{reason(c)}</span></li>
+      {codes.map((c, i) => (
+        <li key={c} style={nth(i)}><span className="code">{c}</span><span>{reason(c)}</span></li>
       ))}
     </ul>
   );
@@ -35,12 +59,12 @@ export function Reconciliation({ a, unit, title, note }: { a: Arith; unit: strin
   const exp = Array.isArray(a.payable_expected) ? a.payable_expected : a.payable_expected !== undefined ? [a.payable_expected] : [];
   const u = rows.find((r) => r.unit)?.unit ?? unit;
   return (
-    <div className="recon">
+    <div className="recon" style={nth(rows.length)}>
       <div className="recon-head"><h4>{title}</h4><span className="muted small">{note}</span></div>
       <table>
         <tbody>
           {rows.map((r, i) => (
-            <tr key={i} className={`role-${r.role}`}>
+            <tr key={i} className={`role-${r.role}`} style={nth(i)}>
               <td className="sign">{r.role === "payable_now" ? "=" : SIGN[r.role] ?? ""}</td>
               <td className="lbl">{r.label}<span className="role">{ROLE[r.role] ?? r.role}</span></td>
               <td className="num">{r.raw === null ? <span className="muted">blank</span> : money(r.minor, r.unit ?? u)}</td>
@@ -72,7 +96,7 @@ export function PageView({c,blind=false}:{c:Case;blind?:boolean}) {
   return (
       <figure className={`page ${zoom ? "zoom" : ""}`}>
         <button className="page-btn" onClick={() => setZoom(!zoom)} aria-label={zoom ? "Shrink page" : "Enlarge page"}>
-          <img src={c.original ?? c.image} alt={`Synthetic invoice page ${c.id}`} loading="lazy" />
+          <img src={c.original ?? c.image} alt={`Synthetic invoice page ${c.id}`} loading="lazy" width={c.dimensions?.[0]} height={c.dimensions?.[1]} />
         </button>
         <figcaption>
           {blind ? "Synthetic invoice · Click to zoom or shrink" : <>Synthetic invoice <span className="id">{c.id}</span> · {c.set === "stress_fresh" ? "Indian stress set" : `international set, ${c.answer_key.locale}`}
@@ -82,8 +106,9 @@ export function PageView({c,blind=false}:{c:Case;blind?:boolean}) {
   );
 }
 
-export function CaseView({ c, showKey = true, threshold }: { c: Case; showKey?: boolean; threshold: number }) {
+export function CaseView({ c, showKey = true, threshold, replay = false }: { c: Case; showKey?: boolean; threshold: number; replay?: boolean }) {
   const [key, setKey] = useState(showKey);
+  const [sums, play] = usePlay<HTMLDivElement>(replay ? undefined : c.id);
   const v4 = c.decisions.V3;
   const unit = v4.unit ?? c.v3code.unit ?? c.answer_key.unit;
   const reads = [...c.reads].sort((x, y) => "B0B1A1A2R1".indexOf(x.prompt.slice(0, 2)) - "B0B1A1A2R1".indexOf(y.prompt.slice(0, 2)));
@@ -115,7 +140,7 @@ export function CaseView({ c, showKey = true, threshold }: { c: Case; showKey?: 
 
         <section>
           <h3>Arithmetic, recomputed by the frozen verifier</h3>
-          <div className="recons">
+          <div className={`recons ${play}`} ref={sums}>
             <Reconciliation a={c.arithmetic.B1} unit={unit} title="Structured read" note="rows Patram listed first" />
             <Reconciliation a={c.arithmetic.A2} unit={unit} title="Summary-block recompute" note="v4's extra read, only when the first was unchecked" />
           </div>
