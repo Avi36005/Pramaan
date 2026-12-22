@@ -11,16 +11,33 @@ from fastapi import FastAPI
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
-from pramaan.app.api import create_app
+from pramaan.app import api
+from pramaan.intake import split
+from pramaan.render import RenderError, render_bytes
 
 
-def dashboard():
+def upright(data):
+    """Turn phone photos the right way up before the frozen renderer sees them."""
+    try:
+        parts = split("upload", data)
+    except ValueError as e:
+        raise RenderError(str(e)) from None
+    if len(parts) != 1:
+        raise RenderError(f"{len(parts)} pages; upload one page, or use scripts/run_on_folder.py")
+    return render_bytes(parts[0][2])
+
+
+api.render_bytes = upright  # api.py itself is locked by docs/FROZEN.sha256
+
+
+def dashboard(db=ROOT / "var/dashboard-v4.sqlite", backend="patram-cuda", fixtures=None):
     dist = ROOT / "dashboard/dist"
     if not (dist / "data/bundle.json").exists():
         raise SystemExit("Build the dashboard first. See docs/INSTALL.md.")
-    service = create_app(
-        db_path=str(ROOT / "var/dashboard-v4.sqlite"),
-        backend="patram-cuda",
+    service = api.create_app(
+        db_path=str(db),
+        backend=backend,
+        fixtures=fixtures,
         policy_path=str(ROOT / "policies/policy-v4.json"),
     )
     app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
@@ -29,7 +46,7 @@ def dashboard():
     def index():
         return FileResponse(dist / "index.html")
 
-    for name in ("assets", "data"):
+    for name in ("assets", "data", "figures"):
         app.mount("/" + name, StaticFiles(directory=dist / name))
     app.mount("/", service)
     return app

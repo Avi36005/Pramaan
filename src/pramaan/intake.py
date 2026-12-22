@@ -15,6 +15,7 @@ from .render import DPI, MAX_BYTES, MAX_PIXELS
 
 EXT = {".pdf", ".png", ".jpg", ".jpeg", ".webp", ".tif", ".tiff", ".heic", ".heif"}
 MAX_PAGES = 20
+HEIF = {b"ftyp" + x for x in (b"heic", b"heix", b"mif1", b"msf1", b"hevc")}
 DECODE_CAP = 250_000_000  # refuse to decode anything larger than this
 
 
@@ -48,19 +49,24 @@ def _pdf(data: bytes) -> list[bytes] | None:
 
 
 def pages(path: Path) -> list[tuple[str, str, bytes]]:
+    """Read one file. See `split`."""
+    path = Path(path)
+    if path.stat().st_size > MAX_BYTES:
+        raise ValueError(f"larger than {MAX_BYTES // 2**20} MB")
+    return split(path.name, path.read_bytes())
+
+
+def split(name: str, data: bytes) -> list[tuple[str, str, bytes]]:
     """[(label, extension, bytes)]. Raises ValueError with a plain reason when a file cannot be used.
 
     Damaged or encrypted files pass through unchanged so the pipeline records the error and sends them for review.
     """
-    path = Path(path)
-    if path.stat().st_size > MAX_BYTES:
-        raise ValueError(f"larger than {MAX_BYTES // 2**20} MB")
-    data, ext = path.read_bytes(), path.suffix.lower()
-    keep = [(path.name, ext, data)]
+    ext = Path(name).suffix.lower()
+    keep = [(name, ext, data)]
     if data[:5] == b"%PDF-":
-        split = _pdf(data)
-        return keep if split is None else [(f"{path.name} · page {i}", ".png", b) for i, b in enumerate(split, 1)]
-    if ext in {".heic", ".heif"}:
+        parts = _pdf(data)
+        return keep if parts is None else [(f"{name} · page {i}", ".png", b) for i, b in enumerate(parts, 1)]
+    if data[4:12] in HEIF:
         try:
             import pillow_heif
         except ImportError:
@@ -81,11 +87,11 @@ def pages(path: Path) -> list[tuple[str, str, bytes]]:
                 out = []
                 for i in range(frames):
                     img.seek(i)
-                    out.append((f"{path.name} · page {i + 1}", ".png", _png(img)))
+                    out.append((f"{name} · page {i + 1}", ".png", _png(img)))
                 return out
             turned = img.getexif().get(0x0112, 1) not in (0, 1)
             if turned or img.format == "HEIF" or img.width * img.height > MAX_PIXELS:
-                return [(path.name, ".png", _png(img))]
+                return [(name, ".png", _png(img))]
     except ValueError:
         raise
     except Exception:  # noqa: BLE001 - any damaged image goes on to review
