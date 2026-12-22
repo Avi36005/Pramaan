@@ -13,4 +13,4 @@ Real photographed and scanned Indonesian receipts, not synthetic pages. This tes
 
 ## Development result (rules were tuned on these)
 
-98 labelled receipts. Plain Patram accepted 97 with 1 wrong. The receipt rules accepted 86 with 0 wrong and sent 12 for review. This is not a test result.
+98 labelled receipts. Plain Patram accepted 97 with 1 wrong. The receipt rules accepted 84 with 0 wrong and sent 14 for review. This is not a test result.
