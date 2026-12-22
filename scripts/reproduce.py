@@ -120,6 +120,9 @@ def integrity(log: Log) -> None:
         present = [r for r in rows if (ds / r["path"]).exists()]
         if not present and ds.name in {"invoice_extraction", "invoice_totals"}:
             continue  # labels-only set (e.g. public benchmark pages are downloaded, not shipped)
+        if not present and (ROOT / "ZIP_README.txt").exists():
+            print(f"  [SKIP] data/built/{ds.name}: page images are only in the full repository")
+            continue  # compact submission ZIP; a normal clone still fails here
         bad = [r["id"] for r in present if sha(ds / r["path"]) != r["file_sha256"]]
         log.check("integrity", f"data/built/{ds.name}: {len(present)}/{len(rows)} page digests",
                   not bad and len(present) == len(rows), ", ".join(bad[:3]))
