@@ -1,6 +1,8 @@
 """Serve the recorded dashboard and local v4 CUDA reader together on loopback."""
 
+import inspect
 import sys
+import threading
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -28,6 +30,27 @@ def upright(data):
 
 
 api.render_bytes = upright  # api.py itself is locked by docs/FROZEN.sha256
+
+
+class SharedStore(api.Store):
+    """The server answers requests in several threads but keeps one SQLite connection, so take turns."""
+
+    def __init__(self, path):
+        self._turn = threading.RLock()
+        super().__init__(path)
+
+    def __getattribute__(self, name):
+        value = super().__getattribute__(name)
+        if not inspect.ismethod(value):
+            return value
+
+        def locked(*args, **kwargs):
+            with self._turn:
+                return value(*args, **kwargs)
+        return locked
+
+
+api.Store = SharedStore  # store.py is locked as well
 
 
 def dashboard(db=ROOT / "var/dashboard-v4.sqlite", backend="patram-cuda", fixtures=None):

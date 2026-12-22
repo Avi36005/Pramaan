@@ -1,0 +1,66 @@
+{
+ "gpu": "NVIDIA L4, 24 GB, one container at a time, no retries",
+ "jobs": 51,
+ "wall_seconds": 56037,
+ "calls": 8276,
+ "model_seconds": 43692,
+ "billed_cents": 767,
+ "estimated_cents": 845,
+ "guard_cents": 2237,
+ "phases": [
+  {
+   "phase": "Pilot: does Patram load and answer",
+   "jobs": 3,
+   "wall_seconds": 490,
+   "cents": 55
+  },
+  {
+   "phase": "v1: first pipeline, calibration and first tests",
+   "jobs": 6,
+   "wall_seconds": 8994,
+   "cents": 360
+  },
+  {
+   "phase": "v2: parser fixes, rerun",
+   "jobs": 3,
+   "wall_seconds": 3752,
+   "cents": 138
+  },
+  {
+   "phase": "v3: image-quality risk, targeted reread",
+   "jobs": 10,
+   "wall_seconds": 6575,
+   "cents": 293
+  },
+  {
+   "phase": "v4: summary read, 480 new pages",
+   "jobs": 17,
+   "wall_seconds": 15155,
+   "cents": 546
+  },
+  {
+   "phase": "v5: planned test, 769 new pages",
+   "jobs": 6,
+   "wall_seconds": 16937,
+   "cents": 677
+  },
+  {
+   "phase": "Clean-machine check of the upload command",
+   "jobs": 2,
+   "wall_seconds": 653,
+   "cents": 27
+  },
+  {
+   "phase": "Real receipts, CORD-v2",
+   "jobs": 2,
+   "wall_seconds": 2869,
+   "cents": 116
+  },
+  {
+   "phase": "Harder planted notes",
+   "jobs": 2,
+   "wall_seconds": 612,
+   "cents": 25
+  }
+ ]
+}

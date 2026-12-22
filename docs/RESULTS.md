@@ -99,6 +99,8 @@ See the [evaluation audit](EVALUATION_AUDIT.md) for an independent recount.
 
 ## Compute
 
+Jobs, hours, cost and the history of each version: [compute record](COMPUTE.md).
+
 | Item | Value |
 |---|---|
 | GPU | NVIDIA L4 via Modal, one container, no retries |

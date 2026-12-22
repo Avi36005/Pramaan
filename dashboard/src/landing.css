@@ -161,3 +161,9 @@
 .copies .slideKey {display:flex;justify-content:space-between;max-width:900px;margin:8px 0 18px;font-size:14px;color:#52617a}
 .copies table {max-width:900px}
 .copies table td.bad {color:#a3233a;font-weight:700}
+.pitch h1 {font-size:clamp(46px,4.5vw,66px);line-height:1.03;letter-spacing:-.055em}
+.pitch p b {color:#a3203a}
+@media(max-width:1100px){.pitch h1{font-size:5.2vw}}
+@media(max-width:860px){.pitch h1{font-size:clamp(42px,9vw,64px)}}
+@media(max-width:560px){.pitch h1{font-size:11vw}}
+@media(max-width:560px){.pitch .actions{flex-wrap:wrap;gap:12px 14px}.pitch .actions .primary{padding-inline:14px}.pitch .actions a{font-size:14px}}

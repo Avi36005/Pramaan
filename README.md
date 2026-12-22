@@ -1,8 +1,10 @@
 # Pramaan
 
-## What’s actually due?
+## Three reads agreed. All three were wrong.
 
 **Team Kryptonite · BharatGen Patram Innovision Hackathon · Track 3: Zero silent errors**
+
+On one photocopied test invoice, Patram 1.5 read ₹6,84,471 as ₹8,84,471 three times. That is ₹2,00,000 too high. Pramaan ran one more check, found the conflict and sent it to a person.
 
 An invoice total can be right and still be the wrong amount to pay. An advance lowers it. An old balance raises it. Pramaan reads one invoice page with **Patram 1.5**, checks the printed arithmetic, and then **accepts** the amount payable now, **sends it for review**, or **abstains**. It never approves an invoice or moves money.
 
@@ -54,7 +56,7 @@ The clerk sees the reads, the printed rows and the reason for each decision. We 
 | Criterion | Evidence |
 |---|---|
 | **Evaluation quality** (25) | [Evaluation audit](docs/EVALUATION_AUDIT.md) · [split lineage and grouped statistics](docs/RESEARCH.md) · [datasets](docs/DATASETS.md) · [exploratory subgroups](docs/SUBGROUPS.md) · [100 real receipts, rules fixed first](#real-receipts) · [planted instructions](#hidden-instructions) · [paired changes on identical pages](docs/TRACK3.md) · [test plan committed before reading](docs/v5/PROSPECTIVE.md) |
-| **Results** (25) | [Every version, including the ones that got worse](docs/RESULTS.md) · one command below re-derives them |
+| **Results** (25) | [Every version, including the ones that got worse](docs/RESULTS.md) · [GPU, run time and cost](docs/COMPUTE.md) · one command below re-derives them |
 | **Use of Patram 1.5** (20) | [Four kinds of read from one model](#how-patram-15-is-used) · [prompts](prompts/), [reader](src/pramaan/readers/patram.py), [pipeline](src/pramaan/pipeline.py) |
 | **Problem and impact** (15) | [Two-page report](docs/WRITEUP.pdf) · [plan for a real phone-photo test](docs/FIELD_TEST.md), not yet run |
 | **Demo and docs** (15) | [Live demo](https://pramaan-track3-avi36005.web.app) · [try your own invoice](#try-your-own-invoice) · [installation](docs/INSTALL.md) · [release audit](docs/RELEASE_AUDIT.md) |

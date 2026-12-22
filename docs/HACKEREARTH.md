@@ -1,4 +1,4 @@
-# Pramaan · What’s actually due?
+# Pramaan · Three reads agreed. All three were wrong.
 
 **Team Kryptonite · Track 3 · Zero silent errors**
 

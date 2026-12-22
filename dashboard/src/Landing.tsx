@@ -49,14 +49,14 @@ export function Landing({ b }: { b: Bundle }) {
       <section className="intro">
         <div className="pitch">
           <div className="eyebrow"><i/>Patram Innovision &nbsp; / &nbsp; Track 03</div>
-          <h1>What’s<br/><em>actually<svg className="swash" viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 8C70 2 190 1 297 6"/></svg></em> due?</h1>
-          <p>An invoice total is not always the amount to pay. An advance lowers it and an old balance raises it. Patram 1.5 reads the page, but it can misread a digit or obey a planted note. Pramaan checks its reads and the arithmetic, then accepts the amount, sends it for review or leaves it blank.</p>
+          <h1>Three reads agreed. All three were <em>wrong.<svg className="swash" viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 8C70 2 190 1 297 6"/></svg></em></h1>
+          <p>On one photocopied test invoice, Patram 1.5 read ₹6,84,471 as ₹8,84,471 three times. That is <b>₹2,00,000 too high</b>. Pramaan ran one more check, found the conflict and sent it to a person.</p>
           <small className="proofHead">{plain.pages} recorded synthetic pages &nbsp;·&nbsp; Plain Patram → Pramaan v4</small>
           <dl className="proof">
             <div><dt>Wrong amounts accepted</dt><dd>{plain.wrong} <i>→</i> {ours.wrong}</dd><dd>of {plain.accepted} and {ours.accepted} accepted</dd></div>
-            <div><dt>Accepted without a person</dt><dd>{pct(plain.accepted / plain.pages)} <i>→</i> {pct(ours.accepted / ours.pages)}</dd><dd>the cost of the checks</dd></div>
+            <div><dt>Accepted without a person</dt><dd>{pct(plain.accepted / plain.pages)} <i>→</i> {pct(ours.accepted / ours.pages)}</dd><dd>the cost of being careful</dd></div>
           </dl>
-          <div className="actions"><a className="primary" href="#challenge">Try the challenge <span>→</span></a><a href="#fresh">Test your own invoice</a></div>
+          <div className="actions"><a className="primary" href="#challenge">Can you beat the AI? <span>→</span></a><a href="#fresh">Test your own invoice</a></div>
         </div>
         <div className="assembly">
           <Stack image={c.image} active={active} hold={playing}/>

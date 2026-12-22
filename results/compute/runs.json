@@ -1,0 +1,368 @@
+{
+ "note": "One row per Modal job. wall_seconds runs from launch to the end of the job, including container start and model loading. counted_usd is our spending guard, which is deliberately cautious and higher than the bill.",
+ "gpu": "NVIDIA L4, 24 GB, one container at a time, no retries",
+ "billed_usd": {
+  "through_utc": "2026-12-20",
+  "amount": 7.67,
+  "source": "Modal billing report read on 22 December 2026, this project only; the 22 December runs were not on it yet"
+ },
+ "runs": [
+  {
+   "run": "pilot-001",
+   "phase": "Pilot: does Patram load and answer",
+   "date_ist": "2026-12-19",
+   "wall_seconds": 219,
+   "counted_usd": 0.1
+  },
+  {
+   "run": "pilot-002",
+   "phase": "Pilot: does Patram load and answer",
+   "date_ist": "2026-12-19",
+   "wall_seconds": 56,
+   "counted_usd": 0.2
+  },
+  {
+   "run": "pilot-003",
+   "phase": "Pilot: does Patram load and answer",
+   "date_ist": "2026-12-19",
+   "wall_seconds": 215,
+   "counted_usd": 0.25
+  },
+  {
+   "run": "calib-001",
+   "phase": "v1: first pipeline, calibration and first tests",
+   "date_ist": "2026-12-19",
+   "wall_seconds": 2004,
+   "counted_usd": 0.6
+  },
+  {
+   "run": "frozen-invoice_totals-001",
+   "phase": "v1: first pipeline, calibration and first tests",
+   "date_ist": "2026-12-19",
+   "wall_seconds": 85,
+   "counted_usd": 0.4
+  },
+  {
+   "run": "devaudit-001",
+   "phase": "v1: first pipeline, calibration and first tests",
+   "date_ist": "2026-12-19",
+   "wall_seconds": 1186,
+   "counted_usd": 0.6
+  },
+  {
+   "run": "calib-002",
+   "phase": "v1: first pipeline, calibration and first tests",
+   "date_ist": "2026-12-19",
+   "wall_seconds": 2451,
+   "counted_usd": 0.81
+  },
+  {
+   "run": "frozen-invoice_totals-002",
+   "phase": "v1: first pipeline, calibration and first tests",
+   "date_ist": "2026-12-19",
+   "wall_seconds": 1156,
+   "counted_usd": 0.44
+  },
+  {
+   "run": "frozen-stress_test-002",
+   "phase": "v1: first pipeline, calibration and first tests",
+   "date_ist": "2026-12-19",
+   "wall_seconds": 2112,
+   "counted_usd": 0.75
+  },
+  {
+   "run": "v2-invoice_totals-001",
+   "phase": "v2: parser fixes, rerun",
+   "date_ist": "2026-12-19",
+   "wall_seconds": 286,
+   "counted_usd": 0.18
+  },
+  {
+   "run": "v2-stress_test-001",
+   "phase": "v2: parser fixes, rerun",
+   "date_ist": "2026-12-19",
+   "wall_seconds": 1788,
+   "counted_usd": 0.62
+  },
+  {
+   "run": "v2-invoice_extraction-001",
+   "phase": "v2: parser fixes, rerun",
+   "date_ist": "2026-12-19",
+   "wall_seconds": 1678,
+   "counted_usd": 0.58
+  },
+  {
+   "run": "v3-intl_dev-001",
+   "phase": "v3: image-quality risk, targeted reread",
+   "date_ist": "2026-12-19",
+   "wall_seconds": 1101,
+   "counted_usd": 0.42
+  },
+  {
+   "run": "v3-hb_dev-001",
+   "phase": "v3: image-quality risk, targeted reread",
+   "date_ist": "2026-12-19",
+   "wall_seconds": 1029,
+   "counted_usd": 0.4
+  },
+  {
+   "run": "v3-stress_dev-001",
+   "phase": "v3: image-quality risk, targeted reread",
+   "date_ist": "2026-12-19",
+   "wall_seconds": 120,
+   "counted_usd": 0.14
+  },
+  {
+   "run": "v3-intl_calib-001",
+   "phase": "v3: image-quality risk, targeted reread",
+   "date_ist": "2026-12-19",
+   "wall_seconds": 1369,
+   "counted_usd": 0.5
+  },
+  {
+   "run": "v3-hb_calib-001",
+   "phase": "v3: image-quality risk, targeted reread",
+   "date_ist": "2026-12-19",
+   "wall_seconds": 983,
+   "counted_usd": 0.39
+  },
+  {
+   "run": "v3-stress_calib-001",
+   "phase": "v3: image-quality risk, targeted reread",
+   "date_ist": "2026-12-19",
+   "wall_seconds": 234,
+   "counted_usd": 0.17
+  },
+  {
+   "run": "v3-intl_heldout-001",
+   "phase": "v3: image-quality risk, targeted reread",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 1383,
+   "counted_usd": 0.51
+  },
+  {
+   "run": "v3-stress_test-001",
+   "phase": "v3: image-quality risk, targeted reread",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 184,
+   "counted_usd": 0.15
+  },
+  {
+   "run": "v3-invoice_totals-001",
+   "phase": "v3: image-quality risk, targeted reread",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 41,
+   "counted_usd": 0.11
+  },
+  {
+   "run": "v3-invoice_extraction-001",
+   "phase": "v3: image-quality risk, targeted reread",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 131,
+   "counted_usd": 0.14
+  },
+  {
+   "run": "v4-intl_calib-001",
+   "phase": "v4: summary read, 480 new pages",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 628,
+   "counted_usd": 0.1
+  },
+  {
+   "run": "v4-hb_calib-001",
+   "phase": "v4: summary read, 480 new pages",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 251,
+   "counted_usd": 0.1
+  },
+  {
+   "run": "v4-stress_calib-001",
+   "phase": "v4: summary read, 480 new pages",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 1690,
+   "counted_usd": 0.9
+  },
+  {
+   "run": "v4-stress_fresh-001",
+   "phase": "v4: summary read, 480 new pages",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 6378,
+   "counted_usd": 1.11
+  },
+  {
+   "run": "v4-intl_fresh-001",
+   "phase": "v4: summary read, 480 new pages",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 2072,
+   "counted_usd": 1.11
+  },
+  {
+   "run": "v4-intl_heldout-001",
+   "phase": "v4: summary read, 480 new pages",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 808,
+   "counted_usd": 0.1
+  },
+  {
+   "run": "v4-invoice_totals-001",
+   "phase": "v4: summary read, 480 new pages",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 845,
+   "counted_usd": 1.04
+  },
+  {
+   "run": "v4-invoice_extraction-001",
+   "phase": "v4: summary read, 480 new pages",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 41,
+   "counted_usd": 0.1
+  },
+  {
+   "run": "v4-intl_calib-002",
+   "phase": "v4: summary read, 480 new pages",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 173,
+   "counted_usd": 0.1
+  },
+  {
+   "run": "v4-stress_calib-002",
+   "phase": "v4: summary read, 480 new pages",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 562,
+   "counted_usd": 0.1
+  },
+  {
+   "run": "v4-stress_fresh-002",
+   "phase": "v4: summary read, 480 new pages",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 991,
+   "counted_usd": 0.1
+  },
+  {
+   "run": "v4-intl_fresh-002",
+   "phase": "v4: summary read, 480 new pages",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 234,
+   "counted_usd": 0.1
+  },
+  {
+   "run": "v4-stress_calib-003",
+   "phase": "v4: summary read, 480 new pages",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 99,
+   "counted_usd": 0.1
+  },
+  {
+   "run": "v4-stress_fresh-003",
+   "phase": "v4: summary read, 480 new pages",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 226,
+   "counted_usd": 0.1
+  },
+  {
+   "run": "v4-intl_fresh-003",
+   "phase": "v4: summary read, 480 new pages",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 51,
+   "counted_usd": 0.1
+  },
+  {
+   "run": "v4-stress_fresh-004",
+   "phase": "v4: summary read, 480 new pages",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 64,
+   "counted_usd": 0.1
+  },
+  {
+   "run": "v4-intl_fresh-004",
+   "phase": "v4: summary read, 480 new pages",
+   "date_ist": "2026-12-20",
+   "wall_seconds": 42,
+   "counted_usd": 0.1
+  },
+  {
+   "run": "v5p-001",
+   "phase": "v5: planned test, 769 new pages",
+   "date_ist": "2026-12-22",
+   "wall_seconds": 3435,
+   "counted_usd": 1.37
+  },
+  {
+   "run": "judge-001",
+   "phase": "Clean-machine check of the upload command",
+   "date_ist": "2026-12-22",
+   "wall_seconds": 279,
+   "counted_usd": 0.12
+  },
+  {
+   "run": "cord-dev-001",
+   "phase": "Real receipts, CORD-v2",
+   "date_ist": "2026-12-22",
+   "wall_seconds": 1410,
+   "counted_usd": 0.57
+  },
+  {
+   "run": "cord-test-001",
+   "phase": "Real receipts, CORD-v2",
+   "date_ist": "2026-12-22",
+   "wall_seconds": 1459,
+   "counted_usd": 0.59
+  },
+  {
+   "run": "v5p-002",
+   "phase": "v5: planned test, 769 new pages",
+   "date_ist": "2026-12-22",
+   "wall_seconds": 5050,
+   "counted_usd": 2.01
+  },
+  {
+   "run": "attack-001",
+   "phase": "Harder planted notes",
+   "date_ist": "2026-12-22",
+   "wall_seconds": 522,
+   "counted_usd": 0.21
+  },
+  {
+   "run": "judge-002",
+   "phase": "Clean-machine check of the upload command",
+   "date_ist": "2026-12-22",
+   "wall_seconds": 374,
+   "counted_usd": 0.15
+  },
+  {
+   "run": "attack-002",
+   "phase": "Harder planted notes",
+   "date_ist": "2026-12-22",
+   "wall_seconds": 90,
+   "counted_usd": 0.04
+  },
+  {
+   "run": "v5p-003",
+   "phase": "v5: planned test, 769 new pages",
+   "date_ist": "2026-12-22",
+   "wall_seconds": 5769,
+   "counted_usd": 2.3
+  },
+  {
+   "run": "v5p-004",
+   "phase": "v5: planned test, 769 new pages",
+   "date_ist": "2026-12-22",
+   "wall_seconds": 1450,
+   "counted_usd": 0.58
+  },
+  {
+   "run": "v5p-005",
+   "phase": "v5: planned test, 769 new pages",
+   "date_ist": "2026-12-22",
+   "wall_seconds": 780,
+   "counted_usd": 0.32
+  },
+  {
+   "run": "v5p-006",
+   "phase": "v5: planned test, 769 new pages",
+   "date_ist": "2026-12-22",
+   "wall_seconds": 453,
+   "counted_usd": 0.19
+  }
+ ]
+}

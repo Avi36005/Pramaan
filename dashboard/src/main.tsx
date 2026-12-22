@@ -1,3 +1,4 @@
+import { Build } from "./Build";
 import { StageCompare } from "./Evidence";
 import { StrictMode, useEffect, useMemo, useState } from "react";
 import { createRoot } from "react-dom/client";
@@ -287,7 +288,7 @@ function App() {
       {v==="stories" && <Stories b={b} open={x=>go("pages/"+x)}/>}
       {(v==="pages" || v==="queue") && <Pages key={v} queue={v==="queue"} b={b} id={id??null} open={x=>go(v+"/"+x)}/>}
       {v==="impact" && <Impact b={b}/>}
-      {v==="reproduce" && <Reproduce b={b}/>}
+      {v==="reproduce" && <><Reproduce b={b}/><Build/></>}
       {v==="fresh" && <Fresh bHash={b.provenance.policy_sha256}/>}
     </main>
   </div>

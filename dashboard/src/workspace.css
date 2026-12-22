@@ -149,3 +149,14 @@ summary {cursor:pointer;font-weight:700;padding:12px 0}
 .compareStages {margin-top:44px}
 .discrepancies {margin-top:44px}
 .compareStages label+p {margin-top:8px}
+.build {margin-top:44px}
+.build .facts {display:flex;flex-wrap:wrap;gap:18px 40px;margin:22px 0 30px}
+.build .facts dt {font-size:14px;color:#52617a}
+.build .facts dd {margin:2px 0 0;font-size:22px;font-weight:700;letter-spacing:-.02em}
+.build h3 {margin:28px 0 10px}
+.build table {width:100%;border-collapse:collapse;font-size:15px}
+.build th,.build td {text-align:left;padding:10px 14px 10px 0;border-bottom:1px solid #e3e8f2;vertical-align:top;font-weight:400}
+.build thead th {font-size:13px;color:#52617a}
+.build tbody th,.build .main th,.build .main td {font-weight:650}
+.build .table-area {overflow-x:auto}
+@media(max-width:860px){.build table{min-width:760px}.build .table-area+.muted+h3+.table-area table{min-width:480px}}

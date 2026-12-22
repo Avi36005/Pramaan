@@ -9,7 +9,9 @@ async function request(path: string, options?: RequestInit) {
   const body = res.headers.get("content-type")?.includes("application/json") ? await res.json() : null;
   if (!res.ok || !body) {
     if (typeof body?.detail === "string") {
-      const why = body.detail.replace("rejected: ", "").replace("CORRUPT_IMAGE", "it is not a readable PDF or image");
+      const why = body.detail.replace("rejected: ", "").replace("CORRUPT_IMAGE", "it is not a readable PDF or image")
+        .replace("CORRUPT_PDF", "the PDF is damaged").replace("EMPTY_FILE", "it is empty").replace("BYTE_CAP", "it is larger than 25 MB")
+        .replace("PIXEL_CAP", "the image has too many pixels").replace("ENCRYPTED_PDF", "the PDF has a password");
       throw Error("This file was not read: " + why + ".");
     }
     throw Error("The reader failed on this page (" + (body?.error ?? res.status) + "). No decision was made.");
