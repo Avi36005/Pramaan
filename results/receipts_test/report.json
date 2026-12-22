@@ -1,0 +1,99 @@
+{
+ "receipts": 100,
+ "with_usable_label": 95,
+ "without_usable_label": {
+  "r0411c4d9beb": [
+   null,
+   "review",
+   null
+  ],
+  "r50fb8ed728f": [
+   null,
+   "accept",
+   3112800
+  ],
+  "r5247f1a4f69": [
+   null,
+   "review",
+   null
+  ],
+  "r885a3bc80bd": [
+   null,
+   "accept",
+   20000
+  ],
+  "rbebf2e07acd": [
+   null,
+   "review",
+   null
+  ]
+ },
+ "Direct Patram": {
+  "N": 95,
+  "accept": 92,
+  "wrong": 4,
+  "coverage": 0.968421052631579,
+  "accuracy": 0.9565217391304348,
+  "accuracy_ci95": [
+   0.8934831427744904,
+   0.9829642838453175
+  ],
+  "silent_error_ci95": [
+   0.016493772747985642,
+   0.10330877787520015
+  ],
+  "wrong_list": {
+   "r0f6a25eb66f": [
+    40500,
+    "60,500"
+   ],
+   "r2421927a282": [
+    62000,
+    "61,799"
+   ],
+   "r2c73d02e152": [
+    200200,
+    "198000"
+   ],
+   "rd7bb9ae6973": [
+    334011,
+    "334,000"
+   ]
+  }
+ },
+ "Pramaan receipts": {
+  "N": 95,
+  "accept": 69,
+  "wrong": 0,
+  "coverage": 0.7263157894736842,
+  "accuracy": 1.0,
+  "accuracy_ci95": [
+   0.9472627410228545,
+   1.0
+  ],
+  "silent_error_ci95": [
+   0.0,
+   0.038864854128766085
+  ],
+  "wrong_list": {}
+ },
+ "status": {
+  "review": 26,
+  "accept": 69
+ },
+ "withheld_reasons": {
+  "NO_ARITHMETIC_PROOF": 12,
+  "READS_DISAGREE": 4,
+  "READS_DISAGREE+COMPETING_TOTAL+NO_ARITHMETIC_PROOF": 3,
+  "DIRECT_NOT_AN_AMOUNT": 3,
+  "READS_DISAGREE+NO_ARITHMETIC_PROOF": 2,
+  "COMPETING_TOTAL": 2
+ },
+ "proofs": {
+  "SUBTOTAL_RECONCILES": 35,
+  "PAID_MINUS_CHANGE": 27,
+  "PAID_EQUALS_TOTAL": 21,
+  "ITEMS_ADD_UP": 17,
+  "SINGLE_ITEM_MATCHES": 14
+ }
+}

@@ -71,6 +71,17 @@ This checks file hashes, re-fits the risk threshold from calibration data, repla
 
 Each row adds one step, so the table doubles as an ablation. Accuracy counts exact amounts to the last paisa or cent. Silent error is wrong accepts divided by all pages. Zero observed errors is not a guarantee: counted by source invoice, the 95% upper limits are 3.7% (0 of 100) and 8.9% (1 of 60).
 
+## Real receipts
+
+We also ran 100 real photographed and scanned receipts from the public [CORD-v2](https://huggingface.co/datasets/naver-clova-ix/cord-v2) test set. The rules and a hash of the answer key were [published first](https://github.com/Avi36005/Pramaan/commit/5a187bf), then the answers were opened and scored once.
+
+| 95 receipts with a usable label | Accepted | Wrong accepts | Accuracy when accepted |
+|---|---:|---:|---:|
+| Plain Patram | 92 (96.8%) | 4 | 95.7% |
+| **Pramaan receipt rules** | **69 (72.6%)** | **0** | **100%** |
+
+Two of Patram's four errors were the cash handed over instead of the total. All four went to review. The sample is small: the 95% interval for wrong accepts still reaches 3.9% of receipts, and the difference is not statistically significant (p = 0.125). These are Indonesian retail receipts read with separate receipt rules, so they do not prove accuracy on real invoices. [Plan, errors, limits and scoring command](docs/RECEIPTS.md).
+
 ## What still fails
 
 - **The one wrong accept.** On a paid-in-full invoice, v4 accepted **−€42,102.00** instead of €0.00. Patram misread the rows and the misread rows still added up.
@@ -147,4 +158,4 @@ Please use invented or public documents. Without a GPU the command stops with ex
 - [Reproduction](scripts/reproduce.py), [scoring](src/pramaan/score.py), [verification](src/pramaan/verify.py), [routing](src/pramaan/policy.py) and [recorded results](results/).
 - [Video storyboard](docs/VIDEO_SCRIPT.md) and [technical write-up](docs/WRITEUP.pdf).
 
-Code is [Apache-2.0](LICENSE). Original synthetic data and results are CC BY 4.0. Hyperbots Inc. published the [Invoice Totals](https://huggingface.co/datasets/hyperbots-inc/synthetic-invoice-totals) and [Invoice Extraction](https://huggingface.co/datasets/hyperbots-inc/synthetic-invoice-extraction) benchmarks under CC BY 4.0. The dataset card records revisions and transformations. Public benchmark page images and model weights are excluded. Claude Code and Codex supported software development.
+Code is [Apache-2.0](LICENSE). Original synthetic data and results are CC BY 4.0. Hyperbots Inc. published the [Invoice Totals](https://huggingface.co/datasets/hyperbots-inc/synthetic-invoice-totals) and [Invoice Extraction](https://huggingface.co/datasets/hyperbots-inc/synthetic-invoice-extraction) benchmarks under CC BY 4.0. The dataset card records revisions and transformations. Receipt reads and labels derive from [CORD-v2](docs/RECEIPTS.md) by NAVER Clova, CC BY 4.0. Public benchmark page images and model weights are excluded. Claude Code and Codex supported software development.
