@@ -146,7 +146,7 @@ npm --prefix dashboard run build
 python scripts/pack_demo.py Pramaan.html
 ```
 
-Open **Pramaan.html** directly. Choose **Try an invoice** and enter a number, request review or abstain. Reveal the direct answer, arithmetic and final decision. Your choice stays separate from the recorded results. Try Case 2 for the photocopy error or Case 5 for the paid-in-full failure. The review queue contains all 91 recorded review decisions.
+Open **Pramaan.html** directly. Choose **Try an invoice** and enter a number, request review or abstain. Reveal the direct answer, arithmetic and final decision. Your choice stays separate from the recorded results. Try Case 1 for the planted note, Case 3 for the photocopy error or Case 6 for the paid-in-full failure. The review queue contains all 91 recorded review decisions.
 
 ![Comparison with the recorded decision on a disputed photocopy](docs/screenshots/workspace/reveal_1440.png)
 
