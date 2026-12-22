@@ -1,0 +1,39 @@
+[6s] $ git clone -q https://github.com/Avi36005/Pramaan.git /content/Pramaan && git -C /content/Pramaan log -1 --format=%h
+95097c5
+
+[62s] $ cd /content/Pramaan && pip install -q uv && uv venv -q --python 3.12 /content/env && uv pip install -q --python /content/env/bin/python -r requirements-gpu.txt
+
+[200s] $ cd /content/Pramaan && /content/env/bin/python scripts/run_on_folder.py /content/pages-1 --backend cuda --model-path /content/patram
+SKIPPED notes.docx: not a supported file type
+
+file                                     status           value
+iphone.heic                              accepted         ₹0.00  EXPLICIT_BALANCE MATH_UNCHECKED AUDIT_CONFIRMED SUMMARY_MATH_CONFIRMED
+sideways-photo.jpg                       accepted         ₹1,82,749.94  EXPLICIT_BALANCE MATH_UNCHECKED AUDIT_CONFIRMED SUMMARY_MATH_CONFIRMED
+two-invoices.pdf · page 1                send for review    EXPLICIT_BALANCE MATH_UNCHECKED AUDIT_CONFIRMED SUMMARY_MATH_CONFLICT
+two-invoices.pdf · page 2                accepted         ₹1,63,488.64  EXPLICIT_BALANCE MATH_UNCHECKED AUDIT_CONFIRMED SUMMARY_MATH_CONFIRMED
+
+Full outputs: /content/Pramaan/runs/folder-20261222T121940/decisions
+
+[200s] $ cd /content/Pramaan && /content/env/bin/python /tmp/step5.py
+
+iphone.heic  ->  ACCEPT 0.00 INR
+  reasons: EXPLICIT_BALANCE, MATH_UNCHECKED, AUDIT_CONFIRMED, SUMMARY_MATH_CONFIRMED
+  Net Amount Payable                       Rs. 0.00
+
+sideways-photo.jpg  ->  ACCEPT 182,749.94 INR
+  reasons: EXPLICIT_BALANCE, MATH_UNCHECKED, AUDIT_CONFIRMED, SUMMARY_MATH_CONFIRMED
+  Balance Due                              Rs. 1,82,749.94
+
+two-invoices.pdf · page 1  ->  REVIEW 
+  reasons: EXPLICIT_BALANCE, MATH_UNCHECKED, AUDIT_CONFIRMED, SUMMARY_MATH_CONFLICT
+  Amount Payable Now                       Rs. 8,84,471.16
+
+two-invoices.pdf · page 2  ->  ACCEPT 163,488.64 INR
+  reasons: EXPLICIT_BALANCE, MATH_UNCHECKED, AUDIT_CONFIRMED, SUMMARY_MATH_CONFIRMED
+  Amount Payable Now                       Rs. 1,63,488.64
+
+[200s] $ cd /content/Pramaan && mkdir -p dashboard/dist/assets dashboard/dist/data dashboard/dist/figures && echo '{}' > dashboard/dist/data/bundle.json && echo stub > dashboard/dist/index.html
+
+SERVER health {"ok":true,"reader":"patram-cuda","reader_available":true,"reader_status":"CUDA available: NVIDIA L4","test_fixture":false,"policy":"policy-v4:5a9296f5e66a","policy_frozen":true,"cloud_calls":"This server never contacts Modal or any cloud service."}
+SERVER upload {'id': 'u031fea27792', 'state': 'new'}
+SERVER V3 {"id": "u031fea27792", "task": "payable_now", "status": "accept", "minor": 18274994, "unit": "INR", "reason_codes": ["EXPLICIT_BALANCE", "MATH_UNCHECKED", "AUDIT_CONFIRMED", "SUMMARY_MATH_CONFIRMED"], "evidence": [{"page": 1, "label": "Balance Due", "raw": "Rs. 1,82,749.94", "role": "payable_now", "region": "full_page"}], "variant": "V3", "error": null, "risk": 0.1, "candidates": [], "reader": "patram-cuda", "test_fixture": false, "run_id": "ui-ce6f7dba"}

@@ -162,7 +162,7 @@ python scripts/run_on_folder.py path/to/pages --backend cuda
 
 No labels, Modal account or internet reader is involved. We ran this command on 22 December in a clean Linux container with an NVIDIA L4. The three test pages got the same decisions and amounts as our recorded results: one accepted, two sent for review. All 11 raw Patram answers matched character for character. [Console output, raw reads and package versions](results/gpu_folder_check/). The Colab page wraps the same command, but we have not run it inside Colab.
 
-Phone photos are turned upright first. Each page of a longer PDF is read and decided separately, so check the page that carries the amount due. Files that cannot be used are listed with the reason. This file handling was added after the L4 check and has CPU tests only.
+Phone photos are turned upright first. Each page of a longer PDF is read and decided separately, so check the page that carries the amount due. Files that cannot be used are listed with the reason. We checked this on an L4 too, from a fresh GitHub clone with the notebook's own install and run commands: a sideways JPEG, an iPhone-format HEIC, a two-page PDF and a Word file. The Word file was skipped with a reason. All four invoice pages got their recorded decision, and the three accepted amounts were correct. The local upload server gave the same answer for the sideways photo. The files were made from our synthetic pages, not taken with a camera. [Console output](results/gpu_folder_check/clean_clone/)
 
 Please use invented or public documents. Without a GPU the command stops with exit code 3 and never falls back to another reader. To repeat the full 480-page inference, run `python evaluate.py --config configs/v4_fresh.yaml --backend cuda --fresh`.
 
