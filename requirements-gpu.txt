@@ -8,6 +8,7 @@ accelerate
 einops
 numpy
 pillow
+pillow-heif
 pymupdf
 pydantic>=2,<3
 pyyaml

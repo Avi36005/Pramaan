@@ -1,15 +1,14 @@
 #!/usr/bin/env python3
-"""Run frozen Pramaan v4 on your own invoice pages (PDF first page, PNG or JPEG). Needs one CUDA GPU + Patram 1.5.
+"""Run frozen Pramaan v4 on your own invoices (PDF, PNG, JPEG, WebP, TIFF or HEIC). Needs one CUDA GPU + Patram 1.5.
 
   python scripts/run_on_folder.py path/to/pages --backend cuda [--task payable_now|invoice_total] [--model-path DIR]
 
-No labels are needed or read. Writes runs/folder-<stamp>/ with decisions_V3.jsonl (accept / review / abstain),
+No labels are needed or read. Each page of a longer PDF is read and decided separately. Writes runs/folder-<stamp>/ with decisions_V3.jsonl (accept / review / abstain),
 raw.jsonl (verbatim Patram outputs) and a printed table. There is no fallback reader: without a GPU it stops.
 """
 import argparse
 import hashlib
 import json
-import shutil
 import sys
 import time
 from pathlib import Path
@@ -17,12 +16,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from pramaan.evaluate import predict
+from pramaan.intake import EXT, pages
 from pramaan.money import format_inr
 from pramaan.policy import Policy
 from pramaan.readers import ReaderUnavailable, get_reader
 
 REVISION = "02bef1fe7f87ee19288aacca852a7314567e3d96"
-EXT = {".pdf", ".png", ".jpg", ".jpeg"}
 
 
 def money_plain(minor: int, unit: str | None) -> str:
@@ -33,22 +32,32 @@ def money_plain(minor: int, unit: str | None) -> str:
 
 
 def build_manifest(src: Path, out: Path, task: str) -> Path:
-    files = sorted(p for p in src.iterdir() if p.suffix.lower() in EXT)
-    if not files:
-        raise SystemExit(f"No PDF, PNG or JPEG files in {src}. Add pages and run again.")
+    if not src.exists():
+        raise SystemExit(f"{src} does not exist.")
+    found = [src] if src.is_file() else sorted(p for p in src.iterdir() if p.is_file() and not p.name.startswith("."))
     (out / "pages").mkdir(parents=True)
     rows: dict[str, dict] = {}
     names: dict[str, list[str]] = {}
-    for p in files:
-        data = p.read_bytes()
-        h = hashlib.sha256(data).hexdigest()
-        pid = "u" + h[:11]
-        names.setdefault(pid, []).append(p.name)
-        if pid in rows:  # identical file content: read once, report every file name
+    for p in found:
+        if p.suffix.lower() not in EXT:
+            print(f"SKIPPED {p.name}: not a supported file type")
             continue
-        dst = out / "pages" / f"{pid}{p.suffix.lower()}"
-        shutil.copyfile(p, dst)
-        rows[pid] = {"id": pid, "path": f"pages/{dst.name}", "task": task, "file_sha256": h}
+        try:
+            items = pages(p)
+        except ValueError as e:
+            print(f"SKIPPED {p.name}: {e}")
+            continue
+        for label, ext, data in items:
+            h = hashlib.sha256(data).hexdigest()
+            pid = "u" + h[:11]
+            names.setdefault(pid, []).append(label)
+            if pid in rows:  # identical page content: read once, report every name
+                continue
+            dst = out / "pages" / f"{pid}{ext}"
+            dst.write_bytes(data)
+            rows[pid] = {"id": pid, "path": f"pages/{dst.name}", "task": task, "file_sha256": h}
+    if not rows:
+        raise SystemExit(f"No usable PDF or image files in {src}. Add pages and run again.")
     (out / "inputs.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows.values()))
     (out / "names.json").write_text(json.dumps({k: " = ".join(v) for k, v in names.items()}, indent=1))
     return out / "inputs.jsonl"

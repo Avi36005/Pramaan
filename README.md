@@ -154,13 +154,15 @@ Open **Pramaan.html** directly. Choose **Try an invoice** and enter a number, re
 
 **In a browser:** [open the notebook in Colab](https://colab.research.google.com/github/Avi36005/Pramaan/blob/main/notebooks/try_your_invoice.ipynb), choose an L4 or A100 GPU, upload pages and read the decision with its reasons. It needs a Hugging Face token with access to [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B).
 
-**On a machine with a 24 GB NVIDIA GPU:** after the [GPU setup](docs/INSTALL.md#fresh-inference), put one-page invoices (PNG, JPEG or PDF) in a folder and run
+**On a machine with a 24 GB NVIDIA GPU:** after the [GPU setup](docs/INSTALL.md#fresh-inference), put invoices (PDF, PNG, JPEG, WebP, TIFF or HEIC) in a folder and run
 
 ```sh
 python scripts/run_on_folder.py path/to/pages --backend cuda
 ```
 
 No labels, Modal account or internet reader is involved. We ran this command on 22 December in a clean Linux container with an NVIDIA L4. The three test pages got the same decisions and amounts as our recorded results: one accepted, two sent for review. All 11 raw Patram answers matched character for character. [Console output, raw reads and package versions](results/gpu_folder_check/). The Colab page wraps the same command, but we have not run it inside Colab.
+
+Phone photos are turned upright first. Each page of a longer PDF is read and decided separately, so check the page that carries the amount due. Files that cannot be used are listed with the reason. This file handling was added after the L4 check and has CPU tests only.
 
 Please use invented or public documents. Without a GPU the command stops with exit code 3 and never falls back to another reader. To repeat the full 480-page inference, run `python evaluate.py --config configs/v4_fresh.yaml --backend cuda --fresh`.
 
