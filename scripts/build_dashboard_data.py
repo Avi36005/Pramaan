@@ -166,8 +166,7 @@ def main() -> int:
                        "gpu": first["versions"].get("gpu"), "torch": first["versions"].get("torch"),
                        "transformers": first["versions"].get("transformers"),
                        "policy": "policy-v4", "policy_sha256": sha(ROOT / "policies" / "policy-v4.json"),
-                       "threshold": pol.get("threshold"), "calibration_accepted": pol.get("accepted_at_threshold"),
-                       "spend_usd_total": 7.67, "spend_note": "Total Modal spend for all Patram runs (v1–v4), credits only."},
+                       "threshold": pol.get("threshold"), "calibration_accepted": pol.get("accepted_at_threshold")},
         "featured": FEATURED, "runs": runs, "cases": sorted(cases, key=lambda c: (c["set"], c["id"])),
     }
     (OUT / "bundle.json").write_text(json.dumps(bundle, ensure_ascii=False, separators=(",", ":")))

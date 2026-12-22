@@ -123,7 +123,7 @@ export function CaseView({ c, showKey = true, threshold, replay = false }: { c: 
               <div className="muted small">Pramaan v4 decision</div>
               <div className="big">{v4.status === "accept" ? money(v4.minor, v4.unit) : "No value published"}</div>
             </div>
-            <StatusMark d={v4} />
+            {key && c.outcome==="wrong_accept" ? <span className="status s-wrong">Accepted, wrong</span> : <StatusMark d={v4} />}
           </div>
           {v4.status !== "accept" && v4.candidates?.length > 0 && (
             <p className="small">Candidates shown to the reviewer as evidence: {v4.candidates.map((x) => money(x, unit)).join(", ")}</p>

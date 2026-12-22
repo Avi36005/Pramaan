@@ -23,6 +23,6 @@ export type Bundle = {
   charts?: Record<string,string>;
   label: string;
   provenance: { model: string; revision: string; decoding: Record<string, unknown>; gpu: string; torch: string; transformers: string;
-    policy: string; policy_sha256: string; threshold: number; calibration_accepted: number; spend_usd_total: number; spend_note: string };
+    policy: string; policy_sha256: string; threshold: number; calibration_accepted: number };
   featured: { caught: string; failure: string }; runs: Run[]; cases: Case[];
 };

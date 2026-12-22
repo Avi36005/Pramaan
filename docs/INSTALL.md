@@ -12,11 +12,11 @@ python -m pip check
 python scripts/reproduce.py
 ```
 
-The report lives under `runs/reproduce-*/`. The command checks the frozen manifest, archived results and input files, re-fits the threshold, regenerates decisions using the saved reads and scores all 12 comparisons. It never loads weights. Only the two optional Hyperbots benchmark image sets can be absent. To audit grouped statistics run `python scripts/research_audit.py` and compare its JSON with [the saved results](research-audit.json). Run `python -m pytest -q` for the suite. Two tests use a separate project kit and skip in an independent clone.
+The report lives under `runs/reproduce-*/`. The command checks the frozen manifest, archived results and input files, re-fits the threshold, regenerates decisions using the saved reads and scores all 12 comparisons. It never loads weights. Only the two optional Hyperbots benchmark image sets can be absent. To audit grouped statistics run `python scripts/research_audit.py` and compare its JSON with [the saved results](research-audit.json). Run `python -m pytest -q` for the suite. Tests that need the private project kit, a built dashboard or a machine without PyTorch skip when that is missing.
 
 ## Fresh inference
 
-Use a separate Python environment on Linux with a compatible NVIDIA driver, one 24 GB CUDA GPU and space for model weights. The CPU lock pins Hub 2.8.0. [Transformers 4.57.6](https://github.com/huggingface/transformers/blob/v4.57.6/setup.py#L106) requires Hub below 1.0. The GPU requirements therefore stand alone. The exact package versions from the checked run are in [pip-freeze.txt](../results/gpu_folder_check/pip-freeze.txt). The folder command was checked on 22 December 2026 in a clean Linux container with an L4 ([record](../results/gpu_folder_check/)). Other GPUs and the upload server remain unverified.
+Use a separate Python environment on Linux with a compatible NVIDIA driver, one 24 GB CUDA GPU and space for model weights. The CPU lock pins Hub 2.8.0. [Transformers 4.57.6](https://github.com/huggingface/transformers/blob/v4.57.6/setup.py#L106) requires Hub below 1.0. The GPU requirements therefore stand alone. The exact package versions from the checked run are in [pip-freeze.txt](../results/gpu_folder_check/pip-freeze.txt). The folder command was checked on 22 December 2026 in a clean Linux container with an L4 ([record](../results/gpu_folder_check/)). The upload server answered one page correctly in a second L4 check from a fresh clone ([console output](../results/gpu_folder_check/clean_clone/console.txt)). Other GPUs are unverified, and the full 480-page run has not been repeated this way.
 
 ```sh
 python3.12 -m venv .venv-gpu
@@ -26,7 +26,33 @@ python -m pip check
 python evaluate.py --config configs/v4_fresh.yaml --backend cuda --fresh
 ```
 
-First obtain authorised access to [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B). The reader executes custom model code. Review revision `02bef1fe7f87ee19288aacca852a7314567e3d96` and use a local snapshot of that revision via `PRAMAAN_PATRAM_PATH` or authenticate to the Hub yourself. For offline GPU use, set that path and `HF_HUB_OFFLINE=1`. Fresh work uses local CUDA and writes separate, timestamped runs. It requires no Modal credentials. Exit 3 indicates no available reader. Never pass a private financial document. For new synthetic examples use `python scripts/run_on_folder.py path/to/synthetic-pages --backend cuda`.
+### Access to Patram 1.5
+
+1. Sign in to Hugging Face, open [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B) and accept its terms once.
+2. Create a token that can read gated models you have access to.
+3. On your own machine run `hf auth login`, or set `HF_TOKEN`. In Colab, save it as the secret `HF_TOKEN`. Never paste it into a file or notebook cell.
+4. Allow about 16 GB for the weights on the first run.
+
+The reader executes custom model code. Review revision `02bef1fe7f87ee19288aacca852a7314567e3d96` and use a local snapshot of that revision via `PRAMAAN_PATRAM_PATH` or authenticate to the Hub yourself. For offline GPU use, set that path and `HF_HUB_OFFLINE=1`. Fresh work uses local CUDA and writes separate, timestamped runs. It requires no Modal credentials. Exit code 3 means no CUDA reader is available and nothing was read.
+
+### Your own files
+
+```sh
+python scripts/run_on_folder.py path/to/pages --backend cuda
+```
+
+The path can be a folder or one file. Add `--model-path DIR` for a local snapshot, `--task invoice_total` to read the invoice total instead of the amount due, or `--out DIR` to choose where results go. Use invented or public documents, never a private financial one.
+
+| File | What happens |
+|---|---|
+| PDF, one page | Rendered to pixels at 150 dpi; embedded text is ignored |
+| PDF or TIFF, 2 to 20 pages | Each page is read and decided separately |
+| PDF or TIFF over 20 pages | Skipped: “21 pages; the limit is 20” |
+| JPEG, PNG, WebP | Read as is; photos with a rotation tag are turned upright |
+| HEIC or HEIF | Converted. If `pillow-heif` is missing, the file is skipped with an install hint |
+| Over 25 MB | Skipped with the reason |
+| Damaged or password-protected | Kept, recorded as an error and sent for review |
+| Word, text or anything else | Skipped: “not a supported file type” |
 
 ## Interface
 

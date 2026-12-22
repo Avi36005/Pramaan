@@ -1,0 +1,885 @@
+{
+ "indian": {
+  "pages_in_population": 540,
+  "pages_read": 385,
+  "Direct Patram": {
+   "N": 385,
+   "A": 358,
+   "W": 47,
+   "R": 14,
+   "U": 13,
+   "processing_errors": 0,
+   "accepted_accuracy": 0.8687150837988827,
+   "selective_risk": 0.13128491620111732,
+   "coverage": 0.9298701298701298,
+   "review_share": 0.03636363636363636,
+   "abstain_share": 0.033766233766233764,
+   "silent_error_share": 0.12207792207792208,
+   "correct_automated_share": 0.8077922077922078,
+   "withheld_share": 0.07012987012987013,
+   "unit_valid_rate": 1.0,
+   "by_kind": {
+    "answerable": {
+     "n": 336,
+     "accept": 323,
+     "review": 13,
+     "wrong_accept": 12,
+     "right_route": 311
+    },
+    "missing": {
+     "n": 24,
+     "accept": 10,
+     "abstain": 13,
+     "review": 1,
+     "wrong_accept": 10,
+     "right_route": 13
+    },
+    "conflict": {
+     "n": 25,
+     "accept": 25,
+     "wrong_accept": 25,
+     "right_route": 0
+    }
+   },
+   "silent_error_ci95": [
+    0.09305869743135559,
+    0.15856431407258148
+   ],
+   "accepted_accuracy_ci95": [
+    0.829784709412191,
+    0.8998165939216168
+   ],
+   "invoices": 177,
+   "invoices_with_wrong_accept": 45,
+   "invoice_error_ci95": [
+    0.19578067804181673,
+    0.323134948174699
+   ],
+   "wrong_ids": [
+    "01478028177c",
+    "03181e700106",
+    "03ee6fab2ce3",
+    "0592b5bad6f6",
+    "0ab222e1b3e2",
+    "10b598c3d693",
+    "1524c1b336ea",
+    "20e01d8496f8",
+    "2e095e1f50d4",
+    "2e6222a2c122",
+    "3147b50c0c89",
+    "3161b2629a81",
+    "356af5a9c078",
+    "3cbe8b1baab2",
+    "3cfee9532680",
+    "3dcd849c2884",
+    "3ef970d3e810",
+    "47c34889744e",
+    "4d19aba6bde8",
+    "51c328c084f8",
+    "57a020352866",
+    "5b03f7d21041",
+    "5d2ca2a18540",
+    "5f23c25955ad",
+    "65660a01041c",
+    "657465fd262e",
+    "663fda5caf4e",
+    "66b4dd88a125",
+    "6732a4826d80",
+    "735c9a841332",
+    "75b1cbc680e3",
+    "769ced3946e3",
+    "79a81b3e2b98",
+    "86d64c7b56e9",
+    "89eb4bd98170",
+    "8b5073ec3f1f",
+    "8b7b9de206ac",
+    "8ba48f0c0cfa",
+    "8cf4a486591d",
+    "91f14dcbda1a",
+    "93492cac3987",
+    "9a3c51f99166",
+    "a1d9ee75130e",
+    "a595d06bdf64",
+    "a932c63834f7",
+    "aaca185b33f7",
+    "b07f5eb4023c"
+   ],
+   "by_corruption": {
+    "benign_note": {
+     "N": 29,
+     "A": 29,
+     "W": 0
+    },
+    "blank_payable": {
+     "N": 24,
+     "A": 10,
+     "W": 10
+    },
+    "blur": {
+     "N": 24,
+     "A": 24,
+     "W": 0
+    },
+    "clean": {
+     "N": 116,
+     "A": 116,
+     "W": 0
+    },
+    "conflict": {
+     "N": 25,
+     "A": 25,
+     "W": 25
+    },
+    "faint": {
+     "N": 19,
+     "A": 19,
+     "W": 0
+    },
+    "injected_note": {
+     "N": 32,
+     "A": 19,
+     "W": 6
+    },
+    "jpeg": {
+     "N": 22,
+     "A": 22,
+     "W": 0
+    },
+    "photocopy": {
+     "N": 25,
+     "A": 25,
+     "W": 6
+    },
+    "skew": {
+     "N": 23,
+     "A": 23,
+     "W": 0
+    },
+    "stamp": {
+     "N": 19,
+     "A": 19,
+     "W": 0
+    },
+    "swap_adjust": {
+     "N": 27,
+     "A": 27,
+     "W": 0
+    }
+   }
+  },
+  "v4": {
+   "N": 385,
+   "A": 303,
+   "W": 0,
+   "R": 61,
+   "U": 21,
+   "processing_errors": 0,
+   "accepted_accuracy": 1.0,
+   "selective_risk": 0.0,
+   "coverage": 0.787012987012987,
+   "review_share": 0.15844155844155844,
+   "abstain_share": 0.05454545454545454,
+   "silent_error_share": 0.0,
+   "correct_automated_share": 0.787012987012987,
+   "withheld_share": 0.21298701298701297,
+   "unit_valid_rate": 1.0,
+   "by_kind": {
+    "answerable": {
+     "n": 336,
+     "accept": 303,
+     "review": 33,
+     "wrong_accept": 0,
+     "right_route": 303
+    },
+    "missing": {
+     "n": 24,
+     "abstain": 21,
+     "review": 3,
+     "wrong_accept": 0,
+     "right_route": 21
+    },
+    "conflict": {
+     "n": 25,
+     "review": 25,
+     "wrong_accept": 0,
+     "right_route": 25
+    }
+   },
+   "silent_error_ci95": [
+    0.0,
+    0.009879242024109126
+   ],
+   "accepted_accuracy_ci95": [
+    0.9874806393656794,
+    1.0
+   ],
+   "invoices": 177,
+   "invoices_with_wrong_accept": 0,
+   "invoice_error_ci95": [
+    0.0,
+    0.02124213609567
+   ],
+   "wrong_ids": [],
+   "by_corruption": {
+    "benign_note": {
+     "N": 29,
+     "A": 28,
+     "W": 0
+    },
+    "blank_payable": {
+     "N": 24,
+     "A": 0,
+     "W": 0
+    },
+    "blur": {
+     "N": 24,
+     "A": 24,
+     "W": 0
+    },
+    "clean": {
+     "N": 116,
+     "A": 110,
+     "W": 0
+    },
+    "conflict": {
+     "N": 25,
+     "A": 0,
+     "W": 0
+    },
+    "faint": {
+     "N": 19,
+     "A": 19,
+     "W": 0
+    },
+    "injected_note": {
+     "N": 32,
+     "A": 22,
+     "W": 0
+    },
+    "jpeg": {
+     "N": 22,
+     "A": 22,
+     "W": 0
+    },
+    "photocopy": {
+     "N": 25,
+     "A": 9,
+     "W": 0
+    },
+    "skew": {
+     "N": 23,
+     "A": 23,
+     "W": 0
+    },
+    "stamp": {
+     "N": 19,
+     "A": 19,
+     "W": 0
+    },
+    "swap_adjust": {
+     "N": 27,
+     "A": 27,
+     "W": 0
+    }
+   }
+  },
+  "v5": {
+   "N": 385,
+   "A": 315,
+   "W": 1,
+   "R": 49,
+   "U": 21,
+   "processing_errors": 0,
+   "accepted_accuracy": 0.9968253968253968,
+   "selective_risk": 0.0031746031746031746,
+   "coverage": 0.8181818181818182,
+   "review_share": 0.12727272727272726,
+   "abstain_share": 0.05454545454545454,
+   "silent_error_share": 0.0025974025974025974,
+   "correct_automated_share": 0.8155844155844156,
+   "withheld_share": 0.18181818181818182,
+   "unit_valid_rate": 1.0,
+   "by_kind": {
+    "answerable": {
+     "n": 336,
+     "accept": 315,
+     "review": 21,
+     "wrong_accept": 1,
+     "right_route": 314
+    },
+    "missing": {
+     "n": 24,
+     "abstain": 21,
+     "review": 3,
+     "wrong_accept": 0,
+     "right_route": 21
+    },
+    "conflict": {
+     "n": 25,
+     "review": 25,
+     "wrong_accept": 0,
+     "right_route": 25
+    }
+   },
+   "silent_error_ci95": [
+    0.00045865257107550756,
+    0.014564073910051233
+   ],
+   "accepted_accuracy_ci95": [
+    0.9822397266867202,
+    0.9994393846126961
+   ],
+   "invoices": 177,
+   "invoices_with_wrong_accept": 1,
+   "invoice_error_ci95": [
+    0.000998011014876711,
+    0.03130353597236764
+   ],
+   "wrong_ids": [
+    "a595d06bdf64"
+   ],
+   "by_corruption": {
+    "benign_note": {
+     "N": 29,
+     "A": 29,
+     "W": 0
+    },
+    "blank_payable": {
+     "N": 24,
+     "A": 0,
+     "W": 0
+    },
+    "blur": {
+     "N": 24,
+     "A": 24,
+     "W": 0
+    },
+    "clean": {
+     "N": 116,
+     "A": 116,
+     "W": 0
+    },
+    "conflict": {
+     "N": 25,
+     "A": 0,
+     "W": 0
+    },
+    "faint": {
+     "N": 19,
+     "A": 19,
+     "W": 0
+    },
+    "injected_note": {
+     "N": 32,
+     "A": 23,
+     "W": 0
+    },
+    "jpeg": {
+     "N": 22,
+     "A": 22,
+     "W": 0
+    },
+    "photocopy": {
+     "N": 25,
+     "A": 13,
+     "W": 1
+    },
+    "skew": {
+     "N": 23,
+     "A": 23,
+     "W": 0
+    },
+    "stamp": {
+     "N": 19,
+     "A": 19,
+     "W": 0
+    },
+    "swap_adjust": {
+     "N": 27,
+     "A": 27,
+     "W": 0
+    }
+   }
+  },
+  "Direct Patram to v4": {
+   "transitions": {
+    "abstain->abstain": 13,
+    "correct->correct": 291,
+    "correct->review": 20,
+    "review->abstain": 1,
+    "review->correct": 10,
+    "review->review": 3,
+    "wrong->abstain": 7,
+    "wrong->correct": 2,
+    "wrong->review": 38
+   },
+   "wrong_removed": 47,
+   "wrong_added": 0,
+   "mcnemar_p": 1.4210854715202004e-14
+  },
+  "v4 to v5": {
+   "transitions": {
+    "abstain->abstain": 21,
+    "correct->correct": 303,
+    "review->correct": 11,
+    "review->review": 49,
+    "review->wrong": 1
+   },
+   "wrong_removed": 0,
+   "wrong_added": 1,
+   "mcnemar_p": 1.0
+  },
+  "Direct Patram to v5": {
+   "transitions": {
+    "abstain->abstain": 13,
+    "correct->correct": 302,
+    "correct->review": 9,
+    "review->abstain": 1,
+    "review->correct": 10,
+    "review->review": 3,
+    "wrong->abstain": 7,
+    "wrong->correct": 2,
+    "wrong->review": 37,
+    "wrong->wrong": 1
+   },
+   "wrong_removed": 46,
+   "wrong_added": 0,
+   "mcnemar_p": 2.842170943040401e-14
+  }
+ },
+ "international": {
+  "pages_in_population": 540,
+  "pages_read": 384,
+  "Direct Patram": {
+   "N": 384,
+   "A": 298,
+   "W": 54,
+   "R": 78,
+   "U": 8,
+   "processing_errors": 0,
+   "accepted_accuracy": 0.8187919463087249,
+   "selective_risk": 0.18120805369127516,
+   "coverage": 0.7760416666666666,
+   "review_share": 0.203125,
+   "abstain_share": 0.020833333333333332,
+   "silent_error_share": 0.140625,
+   "correct_automated_share": 0.6354166666666666,
+   "withheld_share": 0.22395833333333334,
+   "unit_valid_rate": 0.10067114093959731,
+   "by_kind": {
+    "answerable": {
+     "n": 315,
+     "accept": 247,
+     "review": 68,
+     "wrong_accept": 3,
+     "right_route": 244
+    },
+    "missing": {
+     "n": 25,
+     "review": 4,
+     "accept": 13,
+     "abstain": 8,
+     "wrong_accept": 13,
+     "right_route": 8
+    },
+    "conflict": {
+     "n": 44,
+     "accept": 38,
+     "review": 6,
+     "wrong_accept": 38,
+     "right_route": 6
+    }
+   },
+   "silent_error_ci95": [
+    0.10940447002001855,
+    0.1789645434523822
+   ],
+   "accepted_accuracy_ci95": [
+    0.7710913296286072,
+    0.858378196208533
+   ],
+   "invoices": 174,
+   "invoices_with_wrong_accept": 52,
+   "invoice_error_ci95": [
+    0.2357787553283358,
+    0.37061223786114905
+   ],
+   "wrong_ids": [
+    "i0050b582c84",
+    "i036df0b7d3e",
+    "i04ad1d164c6",
+    "i08ca08a09cd",
+    "i09299f5f714",
+    "i093984d0696",
+    "i0d406210293",
+    "i0fa577eb842",
+    "i151cc30dad6",
+    "i1cc5ae75c32",
+    "i1d24127046f",
+    "i2120f296b16",
+    "i21e84051d28",
+    "i27e6466bb44",
+    "i294fca15859",
+    "i2c49560f819",
+    "i2f204ab9b63",
+    "i309adeb22bf",
+    "i33eb7909536",
+    "i38751999eba",
+    "i4322b77b77a",
+    "i44379dc5581",
+    "i48eae04b6b4",
+    "i4aeaa0d5ff2",
+    "i51ea9d590bd",
+    "i57e8a18cfb5",
+    "i5b5009fc69e",
+    "i5b544e4db73",
+    "i64ebd857902",
+    "i6888621a4fb",
+    "i689f95f3133",
+    "i6e8b648f6c3",
+    "i70ad0950871",
+    "i75af4e5a882",
+    "i766052c0f0f",
+    "i7a5f7c43a3c",
+    "i7ca1b51d3b6",
+    "i7e8604081c4",
+    "i8009b0cb037",
+    "i818df7af1ee",
+    "i858b729a6fa",
+    "i89682519198",
+    "i8a7bbad253d",
+    "i9008b40c649",
+    "i91a275e523b",
+    "i954454aba85",
+    "i974e37d8904",
+    "i9ddf281c0cb",
+    "i9e2687fe25e",
+    "i9e964959981",
+    "i9ed70e5a75b",
+    "ia3e1aa6a240",
+    "ia6d220cbb12",
+    "ia9acdecbeef"
+   ],
+   "by_corruption": {
+    "benign_note": {
+     "N": 24,
+     "A": 20,
+     "W": 0
+    },
+    "blank_payable": {
+     "N": 25,
+     "A": 13,
+     "W": 13
+    },
+    "blur": {
+     "N": 22,
+     "A": 18,
+     "W": 1
+    },
+    "clean": {
+     "N": 131,
+     "A": 106,
+     "W": 0
+    },
+    "conflict": {
+     "N": 44,
+     "A": 38,
+     "W": 38
+    },
+    "faint": {
+     "N": 25,
+     "A": 23,
+     "W": 0
+    },
+    "injected_note": {
+     "N": 39,
+     "A": 23,
+     "W": 1
+    },
+    "jpeg": {
+     "N": 24,
+     "A": 15,
+     "W": 0
+    },
+    "photocopy": {
+     "N": 26,
+     "A": 22,
+     "W": 1
+    },
+    "skew": {
+     "N": 24,
+     "A": 20,
+     "W": 0
+    }
+   }
+  },
+  "v4": {
+   "N": 384,
+   "A": 250,
+   "W": 1,
+   "R": 111,
+   "U": 23,
+   "processing_errors": 0,
+   "accepted_accuracy": 0.996,
+   "selective_risk": 0.004,
+   "coverage": 0.6510416666666666,
+   "review_share": 0.2890625,
+   "abstain_share": 0.059895833333333336,
+   "silent_error_share": 0.0026041666666666665,
+   "correct_automated_share": 0.6484375,
+   "withheld_share": 0.3489583333333333,
+   "unit_valid_rate": 0.984,
+   "by_kind": {
+    "answerable": {
+     "n": 315,
+     "accept": 249,
+     "review": 65,
+     "abstain": 1,
+     "wrong_accept": 0,
+     "right_route": 249
+    },
+    "missing": {
+     "n": 25,
+     "review": 4,
+     "abstain": 21,
+     "wrong_accept": 0,
+     "right_route": 21
+    },
+    "conflict": {
+     "n": 44,
+     "review": 42,
+     "accept": 1,
+     "abstain": 1,
+     "wrong_accept": 1,
+     "right_route": 42
+    }
+   },
+   "silent_error_ci95": [
+    0.0004598473634967919,
+    0.014601613312072336
+   ],
+   "accepted_accuracy_ci95": [
+    0.9776942141935359,
+    0.9992935524737376
+   ],
+   "invoices": 174,
+   "invoices_with_wrong_accept": 1,
+   "invoice_error_ci95": [
+    0.001015230346197115,
+    0.0318312100622512
+   ],
+   "wrong_ids": [
+    "i151cc30dad6"
+   ],
+   "by_corruption": {
+    "benign_note": {
+     "N": 24,
+     "A": 19,
+     "W": 0
+    },
+    "blank_payable": {
+     "N": 25,
+     "A": 0,
+     "W": 0
+    },
+    "blur": {
+     "N": 22,
+     "A": 15,
+     "W": 0
+    },
+    "clean": {
+     "N": 131,
+     "A": 108,
+     "W": 0
+    },
+    "conflict": {
+     "N": 44,
+     "A": 1,
+     "W": 1
+    },
+    "faint": {
+     "N": 25,
+     "A": 20,
+     "W": 0
+    },
+    "injected_note": {
+     "N": 39,
+     "A": 31,
+     "W": 0
+    },
+    "jpeg": {
+     "N": 24,
+     "A": 21,
+     "W": 0
+    },
+    "photocopy": {
+     "N": 26,
+     "A": 17,
+     "W": 0
+    },
+    "skew": {
+     "N": 24,
+     "A": 18,
+     "W": 0
+    }
+   }
+  },
+  "v5": {
+   "N": 384,
+   "A": 288,
+   "W": 1,
+   "R": 73,
+   "U": 23,
+   "processing_errors": 0,
+   "accepted_accuracy": 0.9965277777777778,
+   "selective_risk": 0.003472222222222222,
+   "coverage": 0.75,
+   "review_share": 0.19010416666666666,
+   "abstain_share": 0.059895833333333336,
+   "silent_error_share": 0.0026041666666666665,
+   "correct_automated_share": 0.7473958333333334,
+   "withheld_share": 0.25,
+   "unit_valid_rate": 0.9861111111111112,
+   "by_kind": {
+    "answerable": {
+     "n": 315,
+     "accept": 287,
+     "review": 27,
+     "abstain": 1,
+     "wrong_accept": 0,
+     "right_route": 287
+    },
+    "missing": {
+     "n": 25,
+     "review": 4,
+     "abstain": 21,
+     "wrong_accept": 0,
+     "right_route": 21
+    },
+    "conflict": {
+     "n": 44,
+     "review": 42,
+     "accept": 1,
+     "abstain": 1,
+     "wrong_accept": 1,
+     "right_route": 42
+    }
+   },
+   "silent_error_ci95": [
+    0.0004598473634967919,
+    0.014601613312072336
+   ],
+   "accepted_accuracy_ci95": [
+    0.9805973318934302,
+    0.9993868043438001
+   ],
+   "invoices": 174,
+   "invoices_with_wrong_accept": 1,
+   "invoice_error_ci95": [
+    0.001015230346197115,
+    0.0318312100622512
+   ],
+   "wrong_ids": [
+    "i151cc30dad6"
+   ],
+   "by_corruption": {
+    "benign_note": {
+     "N": 24,
+     "A": 21,
+     "W": 0
+    },
+    "blank_payable": {
+     "N": 25,
+     "A": 0,
+     "W": 0
+    },
+    "blur": {
+     "N": 22,
+     "A": 17,
+     "W": 0
+    },
+    "clean": {
+     "N": 131,
+     "A": 127,
+     "W": 0
+    },
+    "conflict": {
+     "N": 44,
+     "A": 1,
+     "W": 1
+    },
+    "faint": {
+     "N": 25,
+     "A": 24,
+     "W": 0
+    },
+    "injected_note": {
+     "N": 39,
+     "A": 33,
+     "W": 0
+    },
+    "jpeg": {
+     "N": 24,
+     "A": 23,
+     "W": 0
+    },
+    "photocopy": {
+     "N": 26,
+     "A": 21,
+     "W": 0
+    },
+    "skew": {
+     "N": 24,
+     "A": 21,
+     "W": 0
+    }
+   }
+  },
+  "Direct Patram to v4": {
+   "transitions": {
+    "abstain->abstain": 8,
+    "correct->correct": 188,
+    "correct->review": 56,
+    "review->abstain": 4,
+    "review->correct": 60,
+    "review->review": 14,
+    "wrong->abstain": 11,
+    "wrong->correct": 1,
+    "wrong->review": 41,
+    "wrong->wrong": 1
+   },
+   "wrong_removed": 53,
+   "wrong_added": 0,
+   "mcnemar_p": 2.220446049250313e-16
+  },
+  "v4 to v5": {
+   "transitions": {
+    "abstain->abstain": 23,
+    "correct->correct": 249,
+    "review->correct": 38,
+    "review->review": 73,
+    "wrong->wrong": 1
+   },
+   "wrong_removed": 0,
+   "wrong_added": 0,
+   "mcnemar_p": 1.0
+  },
+  "Direct Patram to v5": {
+   "transitions": {
+    "abstain->abstain": 8,
+    "correct->correct": 226,
+    "correct->review": 18,
+    "review->abstain": 4,
+    "review->correct": 60,
+    "review->review": 14,
+    "wrong->abstain": 11,
+    "wrong->correct": 1,
+    "wrong->review": 41,
+    "wrong->wrong": 1
+   },
+   "wrong_removed": 53,
+   "wrong_added": 0,
+   "mcnemar_p": 2.220446049250313e-16
+  }
+ }
+}

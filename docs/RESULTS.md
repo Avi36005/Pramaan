@@ -1,6 +1,6 @@
 # Results, every version, every caveat
 
-All numbers below are recomputed by `python scripts/reproduce.py` from the frozen files in `results/`.
+The v1 to v4 numbers below are recomputed by `python scripts/reproduce.py` from the frozen files in `results/`.
 A = accepted, W = wrong among accepted, R = sent for review, U = abstained (no answer), N = pages.
 "Wrong" includes any value accepted on a page whose correct action is review (conflict) or abstain (missing).
 Silent error = W / N. Intervals are Wilson 95%. Paired tests are exact McNemar on wrong-accepted pages.
@@ -16,12 +16,15 @@ threshold.
 | v1 | B0/B1/V1/V2/V3 pipeline; policy-v1 (t = 0.35) | stress_calibration | invoice_totals (pre-registered) |
 | v2 | parser: S$/CA$/A$/AED, decimal comma for EUR/CHF; due label outranks role tag | same policy re-fitted, identical | stress_test, invoice_extraction, invoice_totals (post-hoc) |
 | v3 | image-quality risk feature, adaptive crop, audit ignores date/terms rows; policy-v3 (t = 0.55) | pooled: intl_calib, hb_calib, stress_calibration | intl_heldout (new), reruns of the others |
-| v4 | A2 summary-block recompute when the payable is arithmetically unchecked; policy-v4 (t = 0.55) | same pooled calibration splits | **stress_fresh, intl_fresh (never seen)** |
+| v4 | A2 summary-block recompute when the payable is arithmetically unchecked; policy-v4 (t = 0.55) | same pooled calibration splits | **stress_fresh, intl_fresh (new pages, reused layouts)** |
 
 Every policy was frozen before the test labels it was scored against were opened. The v4 fix was motivated by
 v2/v3 stress_test failures (diagnosed from raw outputs) and is therefore evaluated only on newly generated pages.
 
-## v4 headline: never-seen sets, scored once
+## v4 headline: new pages, scored once
+
+The pages were generated after v4 was frozen. Their layout families (famE/famF and I3–I5) also appeared in earlier tests,
+so this measures new content in known layouts. Each source invoice gives three related pages.
 
 ### stress_fresh (N = 300: 258 answerable, 20 conflict, 22 missing)
 
@@ -41,7 +44,7 @@ The six v3 errors: four photocopy prior-balance misreads (`3e940d4e338e`, `a982c
 Cost of the fix: coverage 85.0% → 78.7%. Fifteen answerable pages that B0 got right were not accepted by v4; on 13
 of them v4's own value was right and the A2 summary read disagreed (`SUMMARY_MATH_CONFLICT` false alarms).
 
-### intl_fresh (N = 180: 140 answerable, 20 conflict, 20 missing; 8 locales, unseen layouts I3–I5)
+### intl_fresh (N = 180: 140 answerable, 20 conflict, 20 missing; 8 locales, layouts I3–I5)
 
 | Stage | A | W | R | U | Accepted accuracy | Silent error |
 |---|---:|---:|---:|---:|---|---|
@@ -51,7 +54,7 @@ of them v4's own value was right and the A2 summary read disagreed (`SUMMARY_MAT
 | V2 | 112 | 1 | 48 | 20 | 99.1% (95.1–99.8) | 0.6% (0.1–3.1) |
 | **V3** | **112** | **1** | **48** | **20** | **99.1% (95.1–99.8)** | **0.6% (0.1–3.1)** |
 
-v3 code on the same reads: A 111, W 1, R 49, U 20. The summary check rarely fires on these layouts.
+v3 code on the same reads: A 111, W 1, R 49, U 20. The summary read ran on 90 of these 180 pages and changed no decision.
 The one wrong accept, `id39f9340d35`: a paid-in-full invoice (answer €0.00). The structured read returned rows that
 add up to −€42,102.00 and v4 accepted it (`EXPLICIT_BALANCE`, `MATH_MATCH`, risk 0.25). Patram's direct answer text
 was "0,00 €". Not fixed: a "never auto-accept a negative payable" rule is the next change and is not in any number
@@ -64,7 +67,7 @@ hit the per-page call cap. Their v3 (and v2) results stand as frozen.
 
 | Version | Set | N | B0 A / W | V3 A | V3 W | V3 R | V3 U | Note |
 |---|---|---:|---|---:|---:|---:|---:|---|
-| v3 | intl_heldout | 180 | 130 / 24 | 107 | 1 | 55 | 18 | unseen layouts; 1 conflict page accepted |
+| v3 | intl_heldout | 180 | 130 / 24 | 107 | 1 | 55 | 18 | layouts new at the time; 1 conflict page accepted |
 | v3 | stress_test | 300 | 282 / 30 | 254 | 2 | 26 | 20 | worse than v2 (looser pooled threshold); negative finding |
 | v2 | stress_test | 300 | 282 / 30 | 252 | 1 | 28 | 20 | first held-out result; the error motivated v4 |
 | v3 | invoice_extraction (invoice total) | 200 | 200 / 0 | 193 | 0 | 7 | 0 | 7 reviews are arithmetic false alarms |
@@ -76,20 +79,31 @@ hit the per-page call cap. Their v3 (and v2) results stand as frozen.
 Both Hyperbots sets are clean synthetic pages on which plain Patram makes no wrong accepts, so they measure how many
 correct answers Pramaan keeps, not its safety gain.
 
+## Later tests on 22 December 2026
+
+| Test | Pages | Plain Patram A / W | Pramaan A / W | Read this first |
+|---|---:|---|---|---|
+| [Planted notes that fit the sums](PLANTED_NOTES.md) | 24 | 18 / 10 | v4: 13 / 4 | v4 can be fooled; all four are one attack type |
+| [Real receipts, CORD-v2](RECEIPTS.md) | 95 labelled of 100 | 92 / 4 | receipt rules: 69 / 0 | separate rules, a different field, p = 0.125 |
+
+The v5 candidate is reported in [its own document](v5/README.md). Its replay on the pages above is not an independent test.
+See the [evaluation audit](EVALUATION_AUDIT.md) for an independent recount.
+
 ## Negative and null results
 
-- Risk routing (V2 → V3) adds nothing measurable on any set (paired p = 1.0 everywhere).
+- Risk routing (V2 → V3) removes no significant number of wrong accepts on any set (paired p = 1.0). In v4 it changed no page. In v1 and v2 it cut correct accepts on invoice_totals from 40 to 15 and from 84 to 36.
 - v3's pooled threshold made stress_test worse than v2 (2 wrong vs 1).
 - Every safety gain cost automation: v4 −6.3 points on stress_fresh; international coverage stays near 62%.
 - Repeated reads by one model on the same pixels are correlated: the v3 audit read confirmed photocopy misreads.
   v4 reduces this with a differently shaped read, not an independent model.
 
-## Cost and compute
+## Compute
 
 | Item | Value |
 |---|---|
 | GPU | NVIDIA L4 via Modal, one container, no retries |
 | Model | bharatgenai/Patram1.5-7B @ 02bef1fe7f87, bf16, greedy, max 768 new tokens |
 | Peak GPU memory | 16.8 GB |
-| Latency | median 3.7 s per call (calibration run); 2–4 calls per page |
-| Total spend, all runs v1–v4 | USD 7.67 of a USD 23 cap |
+| Latency | median 3.7 s per call (calibration run) |
+| Mean model time per page, plain Patram → v4 | Indian 3.3 → 25.0 s; international 2.0 → 12.8 s |
+| Mean calls per page, v4 | Indian 3.59; international 3.27 |

@@ -1,7 +1,20 @@
 import { useState } from "react";
 import study from "./v5.json";
+import planned from "./prospective.json";
 import { money, pct } from "./format";
 import { useReveal } from "./motion";
+
+function Planned() {
+  const sum = (s: "Direct Patram" | "v4" | "v5") => (["indian","international"] as const).map(p=>planned[p][s]).reduce((a,x)=>({N:a.N+x.N,A:a.A+x.A,W:a.W+x.W,R:a.R+x.R,U:a.U+x.U}),{N:0,A:0,W:0,R:0,U:0});
+  const all = [["Plain Patram",sum("Direct Patram")],["v4",sum("v4")],["v5",sum("v5")]] as const;
+  return <div className="planned">
+    <h3>Then we tested both on new pages</h3>
+    <p>We published the rules, page order and stopping rule before reading any page. The spending limit ended the run at {all[0][1].N} of 1,080 pages. v5 answered more pages but added one wrong amount, so v4 stays our main system. The content is new and the layouts are known.</p>
+    <div className="table-area"><table><thead><tr><th>{all[0][1].N} new pages</th><th>Accepted</th><th>Wrong</th><th>Review</th><th>Abstain</th></tr></thead>
+      <tbody>{all.map(([n,x])=><tr key={n}><th>{n}</th><td>{x.A}</td><td>{x.W}</td><td>{x.R}</td><td>{x.U}</td></tr>)}</tbody></table></div>
+    <a href="https://github.com/Avi36005/Pramaan/tree/main/docs/v5" target="_blank" rel="noreferrer">Read the plan and result ↗</a>
+  </div>;
+}
 
 export function Candidate() {
   const section = useReveal();
@@ -43,5 +56,6 @@ export function Candidate() {
         <a href={"#pages/"+current.id}>Inspect original evidence ↗</a>
       </article>
     </div>
+    <Planned/>
   </section>
 }

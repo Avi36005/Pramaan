@@ -132,3 +132,21 @@
 .verdicts {display:flex;flex-wrap:wrap;gap:18px 56px;margin:22px 0 30px}
 .verdicts b {display:block;margin-top:4px;font-size:clamp(30px,3.4vw,46px);letter-spacing:-.04em;color:var(--blue);font-variant-numeric:tabular-nums}
 .verdicts b.bad {color:#c2263f}
+.pitch p {font-size:clamp(16px,1.2vw,18px);max-width:500px}
+.pitch h1 {font-size:clamp(56px,5.7vw,82px);margin:24px 0 20px}
+.pitch .proofHead {display:block;margin-top:22px}
+.proof {display:flex;flex-wrap:wrap;gap:12px 34px;margin:10px 0 0}
+.proof dt,.proof dd {margin:0;font-size:14px;color:#52617a}
+.proof dd:nth-of-type(1) {font-size:28px;font-weight:700;letter-spacing:-.03em;line-height:1.25;color:#101c35}
+.proof i {font-style:normal;color:var(--blue)}
+.findings a.next {display:inline-block;border:0;padding:10px 0;color:#2549cb;font-weight:700}
+.findings a.next:hover {transform:none;box-shadow:none;text-decoration:underline}
+@media(max-width:1100px){.pitch h1{font-size:6.2vw}}
+@media(max-width:860px){.pitch h1{font-size:clamp(50px,11vw,76px)}}
+@media(max-width:560px){.pitch{padding-top:28px}.pitch h1{font-size:13.5vw;margin:18px 0 16px}.pitch .proofHead{line-height:1.6}.proof{gap:12px 22px}.proof dt,.proof dd{font-size:13px}.proof dd:nth-of-type(1){font-size:22px}.actions{gap:14px;margin:22px 0 14px;white-space:nowrap}.home a.primary{gap:10px;padding:14px 16px}}
+
+.planned {margin-top:36px;padding-top:28px;border-top:1px solid var(--line,#dde4f1)}
+.planned h3 {font-size:1.35rem;margin:0 0 8px}
+.planned table {max-width:720px;margin:14px 0}
+.planned table td:last-child {color:inherit;font-weight:inherit}
+.planned tr>:nth-child(3) {color:#a3233a;font-weight:700}

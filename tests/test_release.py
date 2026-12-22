@@ -197,3 +197,29 @@ def test_blind_packet_contains_no_key(tmp_path):
         data = list(csv.reader(f))[1:]
     assert len(data) == len(list(pack.glob("*.png"))) == 13
     assert all(not any(row[1:]) for row in data)
+
+
+def test_folder_survives_one_unexpected_read(tmp_path, monkeypatch):
+    """Two subtotal rows with a blank first one crash the frozen verifier. That page must become a review, not end the run."""
+    from pramaan import evaluate
+    rof = _mod("run_on_folder")
+    calls = []
+
+    def flaky(reader, id, *a, **k):
+        calls.append(id)
+        if len(calls) == 1:
+            None + 1
+        raise evaluate.RenderError("STOP_HERE")
+    src = tmp_path / "in"
+    src.mkdir()
+    for n in ("012c1816ba5c", "3e940d4e338e"):
+        (src / f"{n}.png").write_bytes((ROOT / f"data/built/stress_fresh/pages/{n}.png").read_bytes())
+    man = rof.build_manifest(src, tmp_path / "input", "payable_now")
+    monkeypatch.setattr(evaluate, "run_page", rof.one_bad_page_is_a_review(flaky))
+    from pramaan.readers import get_reader
+    evaluate.predict(man, get_reader("replay", publish=True, raw_path=str(ROOT / "results/v4_fresh/v4-stress_fresh/decisions_v4/raw.jsonl")), tmp_path / "d", policy=None)
+    rows = [json.loads(x) for x in (tmp_path / "d/decisions_V3.jsonl").read_text().splitlines()]
+    assert len(calls) == 2 and [r["status"] for r in rows] == ["review", "review"]
+    assert "UNEXPECTED_READ_TypeError" in rows[0]["reason_codes"]
+    with pytest.raises(RuntimeError):
+        rof.one_bad_page_is_a_review(lambda *a: (_ for _ in ()).throw(RuntimeError("CUDA out of memory")))(None, "x")

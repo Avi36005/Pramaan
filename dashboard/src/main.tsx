@@ -13,6 +13,8 @@ import { Brand, Landing } from "./Landing";
 import { Challenge } from "./Challenge";
 import { Curve } from "./Curve";
 import { Fresh } from "./Fresh";
+import { Impact } from "./Impact";
+import { headline } from "./projection";
 import "./workspace.css";
 
 const views = [
@@ -21,8 +23,9 @@ const views = [
   ["pages","Invoices","M5 3h14v18H5zM9 8h6m-6 4h6m-6 4h4"],
   ["queue","Review queue","M4 5h16v14H4zM8 12l3 3 5-6"],
   ["stories","Failure analysis","M12 3 2 21h20ZM12 10v4m0 3v.3"],
+  ["impact","Impact","M4 5h16v14H4zM4 10h16M9 10v9"],
   ["reproduce","Reproduce","M4 11a8 8 0 1 1 2 7M4 4v7h7"],
-  ["fresh","Local reader","M4 16v5h16v-5M12 3v13m-5-8 5-5 5 5"]
+  ["fresh","Test your own","M4 16v5h16v-5M12 3v13m-5-8 5-5 5 5"]
 ];
 
 const embedded = document.getElementById("recorded-data");
@@ -71,7 +74,7 @@ function StageTable({ run }: { run: Run }) {
 }
 
 const KIND_NOTE: Record<string, string> = {
-  headline: "Headline. Never-seen pages, scored once after the policy was frozen.",
+  headline: "Headline. New pages in known layouts, scored once after the policy was frozen.",
   comparison: "The same stored reads pushed through the previous (v3) code, for a paired comparison.",
   earlier: "Earlier frozen version. Not rerun under v4.",
   exploratory: "Exploratory. Parser fixes were informed by this set's failures, so treat as post-hoc.",
@@ -81,10 +84,12 @@ const KIND_NOTE: Record<string, string> = {
 function Results({ b }: { b: Bundle }) {
   const [sel, setSel] = useState(0);
   const run = b.runs[sel];
+  const plain = headline(b, "B0"), ours = headline(b, "V3");
   return (
     <>
       <h2>Evaluation overview</h2>
       <p className="muted">480 synthetic pages from 160 base invoices · Recorded Patram 1.5 reads</p>
+      <p className="note">Plain Patram accepted {plain.accepted} amounts and <b>{plain.wrong} were wrong</b>. Pramaan v4 accepted {ours.accepted} and <b>{ours.wrong} was wrong</b>. The cost is coverage: {pct(plain.accepted / plain.pages)} of pages accepted without a person falls to {pct(ours.accepted / ours.pages)}.</p>
       <div className="summary">
         {b.runs.filter(r=>r.kind==="headline").map(r=><div key={r.name}>
           <h3>{r.name.startsWith("intl")?"International":"Indian stress"} · {r.N} pages</h3>
@@ -118,7 +123,7 @@ function Results({ b }: { b: Bundle }) {
         </div>
         <p className="muted small">
           The Wilson intervals describe pages. Each headline base has three related variants. For v4, at least one wrong accept affected 0 of 100 stress bases and 1 of 60 international bases. Wrong means an accepted value that differs from the answer key, or any
-          value accepted on a page whose correct action is review or abstain. V2 and V3 agree on both headline sets.
+          value accepted on a page whose correct action is review or abstain. The last two stages agree on both headline sets.
         </p>
       </section>
     </>
@@ -157,7 +162,7 @@ function Stories({ b, open }: { b: Bundle; open: (id: string) => void }) {
           baseline sent it for review because the separator is ambiguous. The
           structured read misread the summary rows and produced {money(fail.decisions.V3.minor, "EUR")}. Its rows happen to
           add up, so v4 accepted a negative amount payable. A negative payable should never be accepted automatically.
-          That rule is the next fix. It is not in v4, and none of the numbers here include it.
+          The v5 candidate adds that rule. It is not in v4, and no v4 number includes it.
         </p>
         <CaseView c={fail} threshold={b.provenance.threshold} />
       </section>
@@ -221,14 +226,14 @@ function Reproduce({ b }: { b: Bundle }) {
   const pv = b.provenance;
   return (
     <section className="block prose">
-      <h2>Check every number yourself</h2>
+      <h2>Check the main results yourself</h2>
       <p>Everything on this page comes from files in the repository. Three commands, using the CPU environment.</p>
       <pre className="cmd">{`python3.12 -m venv .venv && . .venv/bin/activate
 pip install -r requirements-cpu.lock && pip install -e .
 python scripts/reproduce.py`}</pre>
       <p>It verifies the checksums of every frozen result and every page, re-fits the v4 threshold from calibration sets
-        only, replays all stored Patram outputs through the frozen v4 code and requires byte-identical decisions, then
-        re-scores every result from v1 to v4 with review and abstain counted separately.</p>
+        only, replays the stored Patram outputs for the 480 pages through the frozen v4 code and requires byte-identical decisions, then
+        re-scores every result from v1 to v4 with review and abstain counted separately. Run <code>python scripts/audit/recompute.py</code> to recount the receipts and planted-note tests too.</p>
       <h3>Run Patram yourself</h3>
       <p>Use a separate environment for a fresh run on one 24 GB NVIDIA GPU and the official Patram 1.5 weights (accept the model's terms on Hugging Face first):</p>
       <pre className="cmd">{`pip install -r requirements-gpu.txt && pip install -e .
@@ -240,7 +245,6 @@ python scripts/run_on_folder.py path/to/your/pages --backend cuda      # your ow
         <div><dt>Decoding</dt><dd>greedy, one beam, at most {String(pv.decoding.max_new_tokens)} new tokens</dd></div>
         <div><dt>Hardware</dt><dd>{pv.gpu}, torch {pv.torch}, transformers {pv.transformers}</dd></div>
         <div><dt>Policy</dt><dd>{pv.policy}, threshold {pv.threshold}, sha256 {pv.policy_sha256.slice(0, 16)}…</dd></div>
-        <div><dt>Spend</dt><dd>${pv.spend_usd_total.toFixed(2)}. {pv.spend_note}</dd></div>
       </dl>
       <h3>Limits</h3>
       <ul>
@@ -261,8 +265,11 @@ function App() {
   const [v,id] = hash.split("/");
   const heading = views.find(([k])=>k===v)?.[1];
   useEffect(()=>{window.scrollTo(0,0)},[hash]);
-  if(err) return <p role="alert" className="error">Could not load recorded data. Build the dashboard data and reload. {err}</p>;
-  if(!b) return <p className="muted">Loading recorded evidence…</p>;
+  // On a phone the menu scrolls sideways, so keep the open page in view.
+  useEffect(()=>{document.querySelector(".rail [aria-current]")?.scrollIntoView({block:"nearest",inline:"center"})},[v,b]);
+  useEffect(()=>{document.title=(heading?heading+" · ":"")+"Pramaan · amount payable, with evidence"},[heading]);
+  if(err) return <div role="alert" className="notice"><p>The recorded results did not load. Check your connection and try again.</p><button onClick={()=>location.reload()}>Try again</button><p className="muted small">{err}</p></div>;
+  if(!b) return <p role="status" className="notice muted">Loading recorded evidence…</p>;
   if(!heading) return <Landing b={b}/>;
   return <div className="shell">
     <aside className="rail"><Brand/><nav aria-label="Workspace">
@@ -272,11 +279,12 @@ function App() {
       </a>)}
     </nav><div className="rail-end">Patram 1.5<br/>Frozen policy · v4</div></aside>
     <main className="desk">
-      <header className="crumb"><span>{heading}</span><strong>{v==="fresh"?"Local CUDA":"Recorded inference · Synthetic"}</strong></header>
+      <header className="crumb"><h1>{heading}</h1><strong>{v==="fresh"?"Needs a 24 GB GPU":v==="impact"?"Hypothetical projection":"Recorded inference · Synthetic"}</strong></header>
       {v==="challenge" && <Challenge b={b}/>}
       {v==="results" && <Results b={b}/>}
       {v==="stories" && <Stories b={b} open={x=>go("pages/"+x)}/>}
       {(v==="pages" || v==="queue") && <Pages key={v} queue={v==="queue"} b={b} id={id??null} open={x=>go(v+"/"+x)}/>}
+      {v==="impact" && <Impact b={b}/>}
       {v==="reproduce" && <Reproduce b={b}/>}
       {v==="fresh" && <Fresh bHash={b.provenance.policy_sha256}/>}
     </main>

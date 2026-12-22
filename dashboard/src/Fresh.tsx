@@ -17,14 +17,16 @@ async function request(path: string, options?: RequestInit) {
   return body;
 }
 
+const local = ["127.0.0.1","localhost","[::1]"].includes(location.hostname);
+
 export function Fresh({ bHash }: {bHash:string}) {
   const [info, setInfo] = useState("Connecting to the local reader…");
   const [ready, setReady] = useState(false);
   const [busy, setBusy] = useState(false);
   const [result, setResult] = useState<Live>();
   useEffect(()=>{
-    if(!["127.0.0.1","localhost","[::1]"].includes(location.hostname)) {
-      setInfo("This public site shows recorded results only. To read your own invoice, run the local server on a machine with a 24 GB NVIDIA GPU, or use the notebook."); return;
+    if(!local) {
+      setInfo("This site shows recorded results only and cannot read an upload. The same page accepts files when you serve it yourself:"); return;
     }
     request("health").then(h=>{
       const ok = h.reader_available && h.reader === "patram-cuda" && !h.test_fixture && h.policy?.endsWith(bHash.slice(0,12));
@@ -43,15 +45,22 @@ export function Fresh({ bHash }: {bHash:string}) {
       setInfo(job.state === "cached" ? "Previously computed local result" : "Fresh local run completed");
     } catch(e) { setInfo(e instanceof Error ? e.message : String(e)); } finally {setBusy(false);}
   }
-  return <section className="block prose"><h2>Local document reader</h2>
-    <p>Use synthetic invoices only. A local server stores page pixels and decisions in SQLite. Each document is separate from the recorded evaluation.</p>
+  return <section className="block prose"><h2>Test your own invoice</h2>
+    <p>Patram 1.5 needs a GPU, so this happens outside the public site. Use invented or public documents. There are two ways:</p>
+    <div className="routes-own">
+      <div><h3>In a browser, with Colab</h3><p>Open the notebook, choose an L4 or A100 GPU, upload pages and read each decision with its reasons. You need a Hugging Face token with access to Patram 1.5. We have not run the notebook inside Colab ourselves.</p>
+        <a href="https://colab.research.google.com/github/Avi36005/Pramaan/blob/main/notebooks/try_your_invoice.ipynb">Open the notebook ↗</a></div>
+      <div><h3>On a machine with a 24 GB NVIDIA GPU</h3><p>Install the project, put PDFs or images in a folder and run:</p>
+        <pre className="cmd">python scripts/run_on_folder.py path/to/pages --backend cuda</pre></div>
+    </div>
+    <p><a href="https://github.com/Avi36005/Pramaan#try-your-own-invoice">Full steps and what we tested ↗</a></p>
+    <h3>Upload page on your own GPU machine</h3>
     <p role="status">{info}</p>
     {!ready && <pre className="cmd">python scripts/serve_dashboard.py{"\n"}http://127.0.0.1:8765</pre>}
-    <p><a href="https://github.com/Avi36005/Pramaan#try-your-own-invoice">How to try your own invoice ↗</a></p>
-    <label>Single-page PDF, JPEG, PNG, HEIC, WebP or TIFF · 25 MB maximum<br/>
+    {local && <label>Single-page PDF, JPEG, PNG, HEIC, WebP or TIFF · 25 MB maximum<br/>
       <input type="file" accept=".pdf,.jpg,.jpeg,.png,.webp,.tif,.tiff,.heic,.heif" disabled={!ready || busy} onChange={e=>{
         const file=e.target.files?.[0]; if(file) void upload(file); e.target.value="";
-      }}/></label>
+      }}/></label>}
     {result && <div className="case"><img style={{width:"100%"}} src={"/api/page/"+result.id+".png"} alt="Local synthetic invoice"/>
       <section>{["B0","V3"].map(k=>{
         const d=result.variants[k];

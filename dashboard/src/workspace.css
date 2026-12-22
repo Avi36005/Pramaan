@@ -101,3 +101,36 @@ summary {cursor:pointer;font-weight:700;padding:12px 0}
 @keyframes ws-ring {30%{opacity:1}}
 @keyframes ws-uncover {from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
 @keyframes ws-draw {from{stroke-dasharray:1;stroke-dashoffset:1}to{stroke-dasharray:1;stroke-dashoffset:0}}
+.notice {padding:32px}
+.notice button {min-height:44px;padding:9px 17px;border:1px solid #d2d9e6;border-radius:9px;background:#fff;cursor:pointer;margin-bottom:14px}
+.answers {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin:0 0 16px;background:var(--rule);border:1px solid var(--rule);border-radius:12px;overflow:hidden}
+.answers div {background:#fff;padding:12px 16px}
+.answers dt {font-size:13px;color:var(--ink-2)}
+.answers dd {margin:2px 0 0;font-weight:700;overflow-wrap:anywhere}
+.lesson {max-width:80ch;margin-bottom:26px}
+.desk .note a,.desk .prose a {color:#2549cb}
+.impact .note {margin:10px 0 24px}
+.impact-grid {display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:32px;margin-bottom:30px}
+.impact form label {display:block;font-size:14px;margin-bottom:14px}
+.impact form .search {display:block;width:100%;min-height:44px;margin-top:4px}
+.impact [aria-invalid=true] {border-color:var(--wrong)}
+.impact [role=alert] {color:var(--wrong);font-size:13px}
+.versus {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}
+.versus>div {border:1px solid var(--rule);border-radius:14px;padding:16px 20px;overflow-wrap:anywhere}
+.versus h3 {font-size:14px;font-weight:500;color:var(--ink-2);margin:0 0 6px}
+.versus b {display:block;font-size:20px;line-height:1.35}
+.desk .impact .stages {min-width:0}
+.impact .stages td {padding:9px 10px}
+.impact .stages .final td {font-weight:700}
+.impact li {max-width:80ch;margin-bottom:.4rem}
+.impact ul {padding-left:1.2rem}
+.routes-own {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0 0 18px}
+.routes-own>div {border:1px solid var(--rule);border-radius:14px;padding:18px 20px;min-width:0}
+.desk .routes-own h3 {margin-top:0}
+.routes-own a {font-weight:700}
+@media(max-width:1000px){.impact-grid{grid-template-columns:minmax(0,1fr)}.impact form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px;align-items:end}}
+@media(max-width:730px){.answers{grid-template-columns:1fr 1fr}.versus,.routes-own{grid-template-columns:1fr}.impact .stages :is(td,th){padding:9px 4px;font-size:13px}.impact .stages .n{white-space:normal}}
+.crumb h1 {font:inherit;letter-spacing:0}
+
+.s-wrong {color:#a3233a;border-color:#e2a3ad;background:#fdf1f3}
+.my-choice {scroll-margin-top:16px}

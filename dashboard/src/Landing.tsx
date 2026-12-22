@@ -2,7 +2,8 @@ import { Candidate } from "./Candidate";
 import { Pressure } from "./Pressure";
 import { useEffect, useState } from "react";
 import type { Bundle } from "./types";
-import { money } from "./format";
+import { money, pct } from "./format";
+import { headline } from "./projection";
 import "./landing.css";
 import { Stack } from "./Stack";
 import { Count, useReveal } from "./motion";
@@ -32,6 +33,7 @@ export function Landing({ b }: { b: Bundle }) {
   }, [active, playing]);
   const c = b.cases.find(x => x.id === b.featured.caught)!;
   const original = c.reads.find(r => r.prompt.startsWith("B0"))?.output;
+  const plain = headline(b, "B0"), ours = headline(b, "V3");
   const findings = useReveal(), lab = useReveal();
   const steps = [
     ["Page pixels", "Render the invoice", "This synthetic photocopy enters as pixels. The model sees no answer key or embedded PDF text."],
@@ -40,16 +42,20 @@ export function Landing({ b }: { b: Bundle }) {
     ["Decision", "Send for review", "The conflict blocks acceptance before the risk threshold. A reviewer gets both candidates. No amount is published."],
   ];
   return <div className="home">
-    <header className="mast"><Brand/><nav><a href="#results">Evaluation</a><a href="#stories">Failures</a><a href="#reproduce">Reproduce</a></nav>
+    <header className="mast"><Brand/><nav><a href="#challenge">Challenge</a><a href="#results">Evaluation</a><a href="#stories">Failures</a><a href="#impact">Impact</a><a href="#reproduce">Reproduce</a></nav>
       <a className="enter" href="#pages">Open workspace <span>↗</span></a></header>
     <main>
       <section className="intro">
         <div className="pitch">
           <div className="eyebrow"><i/>Patram Innovision &nbsp; / &nbsp; Track 03</div>
           <h1>What’s<br/><em>actually<svg className="swash" viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 8C70 2 190 1 297 6"/></svg></em> due?</h1>
-          <p>Pramaan checks the amount payable on an invoice. Patram 1.5 reads the page, then arithmetic and a review policy decide whether to trust the answer.</p>
-          <div className="actions"><a className="primary" href="#challenge">Try an invoice <span>→</span></a><a href="#results">See results</a></div>
-          <small>Recorded inference &nbsp;·&nbsp; Synthetic invoices &nbsp;·&nbsp; Frozen v4</small>
+          <p>An invoice total is not always the amount to pay. An advance lowers it and an old balance raises it. Patram 1.5 reads the page, but it can misread a digit or obey a planted note. Pramaan checks its reads and the arithmetic, then accepts the amount, sends it for review or leaves it blank.</p>
+          <small className="proofHead">{plain.pages} recorded synthetic pages &nbsp;·&nbsp; Plain Patram → Pramaan v4</small>
+          <dl className="proof">
+            <div><dt>Wrong amounts accepted</dt><dd>{plain.wrong} <i>→</i> {ours.wrong}</dd><dd>of {plain.accepted} and {ours.accepted} accepted</dd></div>
+            <div><dt>Accepted without a person</dt><dd>{pct(plain.accepted / plain.pages)} <i>→</i> {pct(ours.accepted / ours.pages)}</dd><dd>the cost of the checks</dd></div>
+          </dl>
+          <div className="actions"><a className="primary" href="#challenge">Try the challenge <span>→</span></a><a href="#fresh">Test your own invoice</a></div>
         </div>
         <div className="assembly">
           <Stack image={c.image} active={active} hold={playing}/>
@@ -66,7 +72,7 @@ export function Landing({ b }: { b: Bundle }) {
         <div><button aria-label="Previous stage" onClick={()=>select((active+3)%4)}>←</button>
         <button aria-label="Next stage" onClick={()=>select((active+1)%4)}>→</button></div>
       </section>
-      <section className="findings" ref={findings}><h2>Where the checks helped</h2><p>Each base invoice appears in three variants. The layouts also appeared in earlier tests.</p>
+      <section className="findings" ref={findings}><h2>Where the checks helped</h2><p>Each base invoice appears in three variants. The layouts also appeared in earlier tests. We made 82 pages blank or contradictory on purpose, and they cause 52 of plain Patram’s 66 wrong accepts. On the other 398, wrong accepts fell from 14 to 1.</p>
         <aside className="barKey">{["Correct", "Wrong", "Review", "Abstain"].map(label => <span key={label}>{label}</span>)}</aside>
         <div>{b.runs.filter(r=>r.kind==="headline").map(r=><a href="#results" key={r.name}>
           <strong>{r.N} {r.name.startsWith("intl")?"international":"Indian stress"} pages ↗</strong>
@@ -82,13 +88,13 @@ export function Landing({ b }: { b: Bundle }) {
                 {[v.accepted - v.wrong_accepted, v.wrong_accepted, v.review, v.abstain].map((n,i) =>
                   <i key={i} style={{width:share(n)+"%"}}/>)}
               </span>
-              {v.accepted ? (100 * (1 - v.wrong_accepted / v.accepted)).toFixed(2)+"%" : "—"} accepted accuracy · {share(v.accepted).toFixed(1)}% coverage
-              <br/>{(1000 * v.wrong_accepted / r.N).toFixed(1)} silent errors per 1,000 pages
+              {v.accepted - v.wrong_accepted} of {v.accepted} accepted amounts correct · {share(v.accepted).toFixed(1)}% coverage
+              <br/>{pct(v.silent_error_rate)} of pages wrong and accepted (95% interval {pct(v.silent_error_ci95[0])}–{pct(v.silent_error_ci95[1])})
               <br/>{v.review} reviews · {v.abstain} abstentions
             </section>
           })}
-          <hr/>v4 · {r.variants.V3.accepted} accepted · {r.variants.V3.review} for review · {r.variants.V3.abstain} abstained
         </a>)}</div>
+        <p><a className="next" href="#impact">Estimate the effect on your team →</a></p>
       </section>
       <Pressure b={b}/>
       <Candidate/>

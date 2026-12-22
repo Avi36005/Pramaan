@@ -15,11 +15,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
+from pramaan import evaluate
 from pramaan.evaluate import predict
 from pramaan.intake import EXT, pages
 from pramaan.money import format_inr
 from pramaan.policy import Policy
 from pramaan.readers import ReaderUnavailable, get_reader
+from pramaan.render import RenderError
 
 REVISION = "02bef1fe7f87ee19288aacca852a7314567e3d96"
 
@@ -63,6 +65,16 @@ def build_manifest(src: Path, out: Path, task: str) -> Path:
     return out / "inputs.jsonl"
 
 
+def one_bad_page_is_a_review(run_page):
+    """An unexpected read shape becomes a review for that page. GPU and reader faults still stop the run."""
+    def safe(reader, id, *args, **kw):
+        try:
+            return run_page(reader, id, *args, **kw)
+        except (TypeError, ValueError, KeyError, IndexError, AttributeError, ArithmeticError) as e:
+            raise RenderError(f"UNEXPECTED_READ_{type(e).__name__}") from e
+    return safe
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("folder")
@@ -82,6 +94,7 @@ def main(argv=None) -> int:
     base = Path(a.out) / f"folder-{time.strftime('%Y%m%dT%H%M%S')}"
     man = build_manifest(Path(a.folder), base / "input", a.task)
     policy = Policy.load(ROOT / "policies" / "policy-v4.json")
+    evaluate.run_page = one_bad_page_is_a_review(evaluate.run_page)
     predict(man, reader, base / "decisions", policy=policy, config={"dataset": "user_folder"})
     names = json.loads((base / "input" / "names.json").read_text())
     print(f"\n{'file':40} {'status':16} value")

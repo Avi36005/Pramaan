@@ -36,13 +36,13 @@ export function Curve({b}:{b:Bundle}) {
     <button className="link" onClick={()=>setThreshold(b.provenance.threshold)}>Reset to frozen {b.provenance.threshold}</button>
   </section><section>
     <h3>Headline sets · exploratory sweep</h3>
-    <p className="small muted">Only V2 accepts qualify. Moving the threshold changes this simulation. The frozen results below stay fixed.</p>
+    <p className="small muted">Only answers that pass the audit and summary reads qualify. Moving the threshold changes this simulation. The frozen results below stay fixed.</p>
     <div aria-live="polite">{sets.map(({name,points,median,calls},i)=>{
       const p=points[Math.round(threshold*20)];
       return <div className="reading" key={name}><strong style={{color:i?"#007267":"#2548c7"}}>{name}</strong>
         <b>{pct(p.coverage)} coverage · {pct(p.risk,2)} risk</b>
         <span>{p.w} wrong / {p.n} accepted · {calls} timed calls · {median.toFixed(2)} s median</span></div>
     })}</div>
-    <p className="small muted">Risk is wrong accepts divided by accepts. Recorded L4 time is per call. Total reported spend across v1–v4 was ${b.provenance.spend_usd_total.toFixed(2)}.</p>
+    <p className="small muted">Risk is wrong accepts divided by accepts. Recorded L4 time is per call.</p>
   </section></div>
 }

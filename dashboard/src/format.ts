@@ -46,7 +46,7 @@ export const REASON: Record<string, string> = {
   DIRECT_ANSWER: "Taken as the model answered it, with no checks.",
   MATH_MATCH: "At least one checkable equation passed.",
   MATH_MISMATCH: "The invoice total or payable equation failed.",
-  MATH_UNCHECKED: "The arithmetic could not be checked: the read listed too few rows.",
+  MATH_UNCHECKED: "The first structured read listed too few rows to check the arithmetic.",
   AUDIT_CONFIRMED: "A whole-page audit read found the same payable.",
   AUDIT_CONFLICT: "The audit read found a different payable.",
   AUDIT_UNRESOLVED: "The audit read gave no usable value.",

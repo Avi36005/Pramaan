@@ -4,23 +4,27 @@
 
 ### Short description
 
-Pramaan checks the amount payable on a single invoice after advances, credits, payments and previous balances. It shows exactly when a recorded Patram 1.5 answer was accepted, withheld for human review or left unanswered.
+Pramaan checks one field on an invoice: the amount payable now, after advances, credits, payments and old balances. Patram 1.5 reads the page. Pramaan checks the printed arithmetic, then accepts the amount, sends it for review or abstains.
 
 ### Technical description
 
-Patram reads pixels using a direct question and a structured summary prompt. Deterministic checks compare amounts in integer minor units. A targeted reread or a whole-page audit can resolve uncertainty. When the arithmetic is still unchecked after the audit, v4 asks for the complete summary and recomputes it. A conflict blocks acceptance. Only eligible answers reach the threshold selected on separate calibration data.
+Patram reads pixels with a direct question and a structured summary prompt. Fixed rules compare the amounts in integer paise or cents. An uncertain answer gets a cropped reread or a whole-page audit. If the arithmetic is still unchecked, v4 asks for the complete summary and recomputes it. A conflict blocks acceptance.
 
-On 300 synthetic Indian stress pages, direct Patram made 37 wrong accepts. Pramaan v4 accepted 236 with zero wrong, sent 43 for review and abstained on 21. All six errors from the previous version went to review, together with 13 correct answers. On 180 international pages, v4 accepted 112 with one wrong, reviewed 48 and abstained on 20. The remaining failure was a negative payable on a paid-in-full invoice. The 480 pages represent 160 source invoices and reuse earlier test layout families. We report exact numeric accuracy separately from currency fidelity.
+On 480 synthetic pages from 160 source invoices, plain Patram accepted 424 amounts and 66 were wrong. Pramaan v4 accepted 348 and 1 was wrong. It sent 91 for review and abstained on 41, so coverage fell from 88.3% to 72.5%. The content was new, but the layout families had appeared in earlier tests.
+
+- **Known failure.** v4 accepted −€42,102 on a paid-in-full invoice whose answer is €0.
+- **Planted notes.** On 40 simple ones, Pramaan accepted 35 correct amounts and no incorrect amounts. On 24 harder ones whose sums also agree, v4 accepted 4 wrong amounts. Plain Patram accepted 10.
+- **Real receipts.** On 95 labelled Indonesian receipts, separate receipt rules accepted 69 with none wrong. Plain Patram accepted 92 with 4 wrong. The difference is not statistically significant (p = 0.125).
 
 ### Technology and evidence
 
-BharatGen Patram1.5-7B, PyTorch, Transformers, Python, React, TypeScript, FastAPI and SQLite. Recorded inference ran on a single NVIDIA L4 via Modal. Claude Code and Codex assisted development. No other model reads documents during inference. The hosted demo is optional. Replay needs no deployment.
+BharatGen Patram1.5-7B, PyTorch, Transformers, Python, React, TypeScript, FastAPI and SQLite. Recorded inference ran on one NVIDIA L4 through Modal. No other model reads documents. Claude Code and Codex assisted development.
 
-Run `python scripts/reproduce.py` after installing the CPU requirements. For a separate local GPU run use `python evaluate.py --config configs/v4_fresh.yaml --backend cuda --fresh` with authorised weights. The folder command, `scripts/run_on_folder.py`, was checked on a clean L4 container on 22 December 2026 ([record](../results/gpu_folder_check/)). The full 480-page `evaluate.py` run has not been repeated on local CUDA. Earlier Hyperbots Inc. synthetic benchmarks are reported separately by task and version.
+Run `python scripts/reproduce.py` after installing the CPU requirements; it needs no GPU or account. With a GPU and access to the weights, run `python scripts/run_on_folder.py path/to/pages --backend cuda` on your own files. That command was checked on an L4 on 22 December 2026 ([record](../results/gpu_folder_check/)). The full 480-page `evaluate.py` run has not been repeated on local CUDA.
 
 ### Links
 
 - Repository · [Avi36005/Pramaan](https://github.com/Avi36005/Pramaan)
 - Demo · [pramaan-track3-avi36005.web.app](https://pramaan-track3-avi36005.web.app), recorded results only. [Mirror](https://avi36005.github.io/Pramaan/).
-- Video · [storyboard and narration](VIDEO_SCRIPT.md), recording pending.
-- Technical note · [two-page PDF](WRITEUP.pdf).
+- Report · [two-page PDF](WRITEUP.pdf).
+- Video · coming. [Storyboard and narration](VIDEO_SCRIPT.md).
