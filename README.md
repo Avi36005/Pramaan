@@ -4,7 +4,7 @@
 
 An invoice total can be right and still be the wrong amount to pay. An advance lowers it. An old balance raises it. Pramaan reads the page with **Patram 1.5**, checks the printed arithmetic, and then does one of three things: **accept** the amount, **send it for review**, or **abstain**. It never approves an invoice or moves money.
 
-**[Open the live demo](https://pramaan-track3-avi36005.web.app)** ([mirror](https://avi36005.github.io/Pramaan/)) · [Two-page report](docs/WRITEUP.pdf) · [All results](docs/RESULTS.md) · [How to reproduce](#reproduce-every-number)
+**[Open the live demo](https://pramaan-track3-avi36005.web.app)** ([mirror](https://avi36005.github.io/Pramaan/)) · [Two-page report](docs/WRITEUP.pdf) · [All results](docs/RESULTS.md) · [Try your own invoice](#try-your-own-invoice) · [Reproduce](#reproduce-every-number)
 
 ![Pramaan landing page and four-layer architecture walkthrough](docs/screenshots/workspace/home_1440.png)
 
@@ -39,7 +39,7 @@ Plain Patram means one direct question per page, accepting any amount that parse
 | **Results** (25) | [Every version, including the ones that got worse](docs/RESULTS.md) · one command below re-derives them |
 | **Use of Patram 1.5** (20) | Patram is the only model that sees a page. Up to four differently shaped reads: [prompts](prompts/), [reader](src/pramaan/readers/patram.py), [pipeline](src/pramaan/pipeline.py) |
 | **Problem and impact** (15) | [Two-page report](docs/WRITEUP.pdf) · [plan for a real phone-photo test](docs/FIELD_TEST.md), not yet run |
-| **Demo and docs** (15) | [Live demo](https://pramaan-track3-avi36005.web.app) · [installation](docs/INSTALL.md) · [release audit](docs/RELEASE_AUDIT.md) |
+| **Demo and docs** (15) | [Live demo](https://pramaan-track3-avi36005.web.app) · [try your own invoice](#try-your-own-invoice) · [installation](docs/INSTALL.md) · [release audit](docs/RELEASE_AUDIT.md) |
 
 ## Reproduce every number
 
@@ -126,16 +126,19 @@ Open **Pramaan.html** directly. Choose **Try an invoice** and enter a number, re
 
 ![Comparison with the recorded decision on a disputed photocopy](docs/screenshots/workspace/reveal_1440.png)
 
-## Fresh Patram inference
+## Try your own invoice
 
-Use the [separate GPU setup](docs/INSTALL.md) on a compatible NVIDIA machine with authorised [BharatGen weights](https://huggingface.co/bharatgenai/Patram1.5-7B), revision `02bef1fe7f87ee19288aacca852a7314567e3d96`. Then run either command.
+**In a browser:** [open the notebook in Colab](https://colab.research.google.com/github/Avi36005/Pramaan/blob/main/notebooks/try_your_invoice.ipynb), choose an L4 or A100 GPU, upload pages and read the decision with its reasons. It needs a Hugging Face token with access to [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B).
+
+**On a machine with a 24 GB NVIDIA GPU:** after the [GPU setup](docs/INSTALL.md#fresh-inference), put one-page invoices (PNG, JPEG or PDF) in a folder and run
 
 ```sh
-python evaluate.py --config configs/v4_fresh.yaml --backend cuda --fresh
-python scripts/run_on_folder.py path/to/synthetic-pages --backend cuda
+python scripts/run_on_folder.py path/to/pages --backend cuda
 ```
 
-For a new case, put exactly one independently created, single-page fictional invoice in an empty directory. Use no private or sensitive records. The folder runner requires no labels. For browser uploads use `python scripts/serve_dashboard.py` after building. These paths use local CUDA without Modal credentials. Recorded runs used an NVIDIA L4 inside Modal. Local CUDA execution remains unverified. Missing CUDA stops the CLI with exit 3.
+No labels, Modal account or internet reader is involved. We ran this command on 22 December in a clean Linux container with an NVIDIA L4. The three test pages got the same decisions and amounts as our recorded results: one accepted, two sent for review. All 11 raw Patram answers matched character for character. [Console output, raw reads and package versions](results/gpu_folder_check/). The Colab page wraps the same command, but we have not run it inside Colab.
+
+Please use invented or public documents. Without a GPU the command stops with exit code 3 and never falls back to another reader. To repeat the full 480-page inference, run `python evaluate.py --config configs/v4_fresh.yaml --backend cuda --fresh`.
 
 ## Evidence and reuse
 

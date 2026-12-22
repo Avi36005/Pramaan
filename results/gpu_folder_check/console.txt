@@ -1,0 +1,8 @@
+$ python scripts/run_on_folder.py PAGES --backend cuda --model-path WEIGHTS
+
+file                                     status           value
+06bdce1e1afc.png                         send for review    EXPLICIT_BALANCE MATH_UNCHECKED AUDIT_CONFLICT
+074150db24f4.png                         accepted         ₹1,82,749.94  EXPLICIT_BALANCE MATH_UNCHECKED AUDIT_CONFIRMED SUMMARY_MATH_CONFIRMED
+3e940d4e338e.png                         send for review    EXPLICIT_BALANCE MATH_UNCHECKED AUDIT_CONFIRMED SUMMARY_MATH_CONFLICT
+
+Full outputs: /tmp/out/folder-20261222T094541/decisions

@@ -16,7 +16,7 @@ The report lives under `runs/reproduce-*/`. The command checks the frozen manife
 
 ## Fresh inference
 
-Use a separate Python environment on Linux with a compatible NVIDIA driver, one 24 GB CUDA GPU and space for model weights. The CPU lock pins Hub 2.8.0. [Transformers 4.57.6](https://github.com/huggingface/transformers/blob/v4.57.6/setup.py#L106) requires Hub below 1.0. The GPU requirements therefore stand alone. Only the torch and Transformers versions have been observed on the recorded GPU. Local CUDA installation and inference remain unverified.
+Use a separate Python environment on Linux with a compatible NVIDIA driver, one 24 GB CUDA GPU and space for model weights. The CPU lock pins Hub 2.8.0. [Transformers 4.57.6](https://github.com/huggingface/transformers/blob/v4.57.6/setup.py#L106) requires Hub below 1.0. The GPU requirements therefore stand alone. Only the torch and Transformers versions have been observed on the recorded GPU. The folder command was checked on 22 December 2026 in a clean Linux container with an L4 ([record](../results/gpu_folder_check/)). Other GPUs and the upload server remain unverified.
 
 ```sh
 python3.12 -m venv .venv-gpu
