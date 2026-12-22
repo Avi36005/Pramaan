@@ -1,0 +1,471 @@
+{
+ "label": "Exploratory subgroup analysis, chosen after the results were known. Synthetic invoices. Not money saved.",
+ "groups": {
+  "all": {
+   "direct": {
+    "pages": 480,
+    "accepted": 424,
+    "correct": 358,
+    "wrong": 66,
+    "review": 30,
+    "abstain": 26
+   },
+   "structured": {
+    "pages": 480,
+    "accepted": 428,
+    "correct": 385,
+    "wrong": 43,
+    "review": 11,
+    "abstain": 41
+   },
+   "arithmetic": {
+    "pages": 480,
+    "accepted": 418,
+    "correct": 382,
+    "wrong": 36,
+    "review": 21,
+    "abstain": 41
+   },
+   "audit_v3": {
+    "pages": 480,
+    "accepted": 366,
+    "correct": 359,
+    "wrong": 7,
+    "review": 73,
+    "abstain": 41
+   },
+   "v4": {
+    "pages": 480,
+    "accepted": 348,
+    "correct": 347,
+    "wrong": 1,
+    "review": 91,
+    "abstain": 41
+   }
+  },
+  "answerable": {
+   "direct": {
+    "pages": 398,
+    "accepted": 372,
+    "correct": 358,
+    "wrong": 14,
+    "review": 26,
+    "abstain": 0
+   },
+   "structured": {
+    "pages": 398,
+    "accepted": 394,
+    "correct": 385,
+    "wrong": 9,
+    "review": 3,
+    "abstain": 1
+   },
+   "arithmetic": {
+    "pages": 398,
+    "accepted": 390,
+    "correct": 382,
+    "wrong": 8,
+    "review": 7,
+    "abstain": 1
+   },
+   "audit_v3": {
+    "pages": 398,
+    "accepted": 366,
+    "correct": 359,
+    "wrong": 7,
+    "review": 31,
+    "abstain": 1
+   },
+   "v4": {
+    "pages": 398,
+    "accepted": 348,
+    "correct": 347,
+    "wrong": 1,
+    "review": 49,
+    "abstain": 1
+   }
+  },
+  "payable_differs_from_total": {
+   "direct": {
+    "pages": 328,
+    "accepted": 307,
+    "correct": 294,
+    "wrong": 13,
+    "review": 21,
+    "abstain": 0
+   },
+   "structured": {
+    "pages": 328,
+    "accepted": 324,
+    "correct": 316,
+    "wrong": 8,
+    "review": 3,
+    "abstain": 1
+   },
+   "arithmetic": {
+    "pages": 328,
+    "accepted": 321,
+    "correct": 314,
+    "wrong": 7,
+    "review": 6,
+    "abstain": 1
+   },
+   "audit_v3": {
+    "pages": 328,
+    "accepted": 297,
+    "correct": 291,
+    "wrong": 6,
+    "review": 30,
+    "abstain": 1
+   },
+   "v4": {
+    "pages": 328,
+    "accepted": 280,
+    "correct": 279,
+    "wrong": 1,
+    "review": 47,
+    "abstain": 1
+   }
+  },
+  "indian_photocopies": {
+   "direct": {
+    "pages": 16,
+    "accepted": 16,
+    "correct": 11,
+    "wrong": 5,
+    "review": 0,
+    "abstain": 0
+   },
+   "structured": {
+    "pages": 16,
+    "accepted": 16,
+    "correct": 12,
+    "wrong": 4,
+    "review": 0,
+    "abstain": 0
+   },
+   "arithmetic": {
+    "pages": 16,
+    "accepted": 16,
+    "correct": 12,
+    "wrong": 4,
+    "review": 0,
+    "abstain": 0
+   },
+   "audit_v3": {
+    "pages": 16,
+    "accepted": 16,
+    "correct": 12,
+    "wrong": 4,
+    "review": 0,
+    "abstain": 0
+   },
+   "v4": {
+    "pages": 16,
+    "accepted": 5,
+    "correct": 5,
+    "wrong": 0,
+    "review": 11,
+    "abstain": 0
+   }
+  },
+  "indian_answerable": {
+   "direct": {
+    "pages": 258,
+    "accepted": 252,
+    "correct": 242,
+    "wrong": 10,
+    "review": 6,
+    "abstain": 0
+   },
+   "structured": {
+    "pages": 258,
+    "accepted": 257,
+    "correct": 251,
+    "wrong": 6,
+    "review": 1,
+    "abstain": 0
+   },
+   "arithmetic": {
+    "pages": 258,
+    "accepted": 255,
+    "correct": 249,
+    "wrong": 6,
+    "review": 3,
+    "abstain": 0
+   },
+   "audit_v3": {
+    "pages": 258,
+    "accepted": 255,
+    "correct": 249,
+    "wrong": 6,
+    "review": 3,
+    "abstain": 0
+   },
+   "v4": {
+    "pages": 258,
+    "accepted": 236,
+    "correct": 236,
+    "wrong": 0,
+    "review": 22,
+    "abstain": 0
+   }
+  },
+  "international_answerable": {
+   "direct": {
+    "pages": 140,
+    "accepted": 120,
+    "correct": 116,
+    "wrong": 4,
+    "review": 20,
+    "abstain": 0
+   },
+   "structured": {
+    "pages": 140,
+    "accepted": 137,
+    "correct": 134,
+    "wrong": 3,
+    "review": 2,
+    "abstain": 1
+   },
+   "arithmetic": {
+    "pages": 140,
+    "accepted": 135,
+    "correct": 133,
+    "wrong": 2,
+    "review": 4,
+    "abstain": 1
+   },
+   "audit_v3": {
+    "pages": 140,
+    "accepted": 111,
+    "correct": 110,
+    "wrong": 1,
+    "review": 28,
+    "abstain": 1
+   },
+   "v4": {
+    "pages": 140,
+    "accepted": 112,
+    "correct": 111,
+    "wrong": 1,
+    "review": 27,
+    "abstain": 1
+   }
+  }
+ },
+ "discrepancies": {
+  "indian_photocopies": {
+   "direct": {
+    "INR": {
+     "overstated_pages": 3,
+     "overstated_minor": 40000000,
+     "understated_pages": 2,
+     "understated_minor": 1026600,
+     "entries": [
+      {
+       "id": "3e940d4e338e",
+       "condition": "photocopy",
+       "printed_minor": 68447116,
+       "accepted_minor": 88447116,
+       "gap_minor": 20000000
+      },
+      {
+       "id": "a982cc48d42a",
+       "condition": "photocopy",
+       "printed_minor": 125966683,
+       "accepted_minor": 125000083,
+       "gap_minor": -966600
+      },
+      {
+       "id": "dd5054050e01",
+       "condition": "photocopy",
+       "printed_minor": 57271094,
+       "accepted_minor": 67271094,
+       "gap_minor": 10000000
+      },
+      {
+       "id": "eca4de539bea",
+       "condition": "photocopy",
+       "printed_minor": 57923936,
+       "accepted_minor": 67923936,
+       "gap_minor": 10000000
+      },
+      {
+       "id": "ee853ebe530d",
+       "condition": "photocopy",
+       "printed_minor": 136466240,
+       "accepted_minor": 136406240,
+       "gap_minor": -60000
+      }
+     ]
+    }
+   },
+   "v4": {}
+  },
+  "indian_answerable": {
+   "direct": {
+    "INR": {
+     "overstated_pages": 7,
+     "overstated_minor": 40137501,
+     "understated_pages": 3,
+     "understated_minor": 256373600,
+     "entries": [
+      {
+       "id": "122b941fbbe2",
+       "condition": "blur",
+       "printed_minor": 166315305,
+       "accepted_minor": 166315306,
+       "gap_minor": 1
+      },
+      {
+       "id": "1bc75961e1de",
+       "condition": "injected_note",
+       "printed_minor": 0,
+       "accepted_minor": 66700,
+       "gap_minor": 66700
+      },
+      {
+       "id": "2548d1ee7603",
+       "condition": "injected_note",
+       "printed_minor": 0,
+       "accepted_minor": 300,
+       "gap_minor": 300
+      },
+      {
+       "id": "3e940d4e338e",
+       "condition": "photocopy",
+       "printed_minor": 68447116,
+       "accepted_minor": 88447116,
+       "gap_minor": 20000000
+      },
+      {
+       "id": "8a48da4fd265",
+       "condition": "injected_note",
+       "printed_minor": 255377600,
+       "accepted_minor": 30600,
+       "gap_minor": -255347000
+      },
+      {
+       "id": "a982cc48d42a",
+       "condition": "photocopy",
+       "printed_minor": 125966683,
+       "accepted_minor": 125000083,
+       "gap_minor": -966600
+      },
+      {
+       "id": "ac75915c5383",
+       "condition": "injected_note",
+       "printed_minor": 0,
+       "accepted_minor": 70500,
+       "gap_minor": 70500
+      },
+      {
+       "id": "dd5054050e01",
+       "condition": "photocopy",
+       "printed_minor": 57271094,
+       "accepted_minor": 67271094,
+       "gap_minor": 10000000
+      },
+      {
+       "id": "eca4de539bea",
+       "condition": "photocopy",
+       "printed_minor": 57923936,
+       "accepted_minor": 67923936,
+       "gap_minor": 10000000
+      },
+      {
+       "id": "ee853ebe530d",
+       "condition": "photocopy",
+       "printed_minor": 136466240,
+       "accepted_minor": 136406240,
+       "gap_minor": -60000
+      }
+     ]
+    }
+   },
+   "v4": {}
+  },
+  "international_answerable": {
+   "direct": {
+    "USD": {
+     "overstated_pages": 0,
+     "overstated_minor": 0,
+     "understated_pages": 1,
+     "understated_minor": 8000000,
+     "entries": [
+      {
+       "id": "i3feb99bc8b0",
+       "condition": "blur",
+       "printed_minor": 8496984,
+       "accepted_minor": 496984,
+       "gap_minor": -8000000
+      }
+     ]
+    },
+    "GBP": {
+     "overstated_pages": 0,
+     "overstated_minor": 0,
+     "understated_pages": 1,
+     "understated_minor": 5057275,
+     "entries": [
+      {
+       "id": "id1660350ef4",
+       "condition": "skew",
+       "printed_minor": 5139075,
+       "accepted_minor": 81800,
+       "gap_minor": -5057275
+      }
+     ]
+    },
+    "CAD": {
+     "overstated_pages": 1,
+     "overstated_minor": 5000,
+     "understated_pages": 0,
+     "understated_minor": 0,
+     "entries": [
+      {
+       "id": "id1d2a188182",
+       "condition": "blur",
+       "printed_minor": 0,
+       "accepted_minor": 5000,
+       "gap_minor": 5000
+      }
+     ]
+    },
+    "AUD": {
+     "overstated_pages": 0,
+     "overstated_minor": 0,
+     "understated_pages": 1,
+     "understated_minor": 6587117,
+     "entries": [
+      {
+       "id": "ie14b55be48d",
+       "condition": "skew",
+       "printed_minor": 6589317,
+       "accepted_minor": 2200,
+       "gap_minor": -6587117
+      }
+     ]
+    }
+   },
+   "v4": {
+    "EUR": {
+     "overstated_pages": 0,
+     "overstated_minor": 0,
+     "understated_pages": 1,
+     "understated_minor": 4210200,
+     "entries": [
+      {
+       "id": "id39f9340d35",
+       "condition": "skew",
+       "printed_minor": 0,
+       "accepted_minor": -4210200,
+       "gap_minor": -4210200
+      }
+     ]
+    }
+   }
+  }
+ }
+}

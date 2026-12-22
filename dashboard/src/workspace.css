@@ -134,3 +134,15 @@ summary {cursor:pointer;font-weight:700;padding:12px 0}
 
 .s-wrong {color:#a3233a;border-color:#e2a3ad;background:#fdf1f3}
 .my-choice {scroll-margin-top:16px}
+
+.compareStages .chips {display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.compareStages .chips button {min-height:44px;padding:8px 14px;border:1px solid #cbd6ec;border-radius:10px;background:#fff;font-weight:600}
+.compareStages .chips button[aria-pressed=true] {background:#264fe0;border-color:#264fe0;color:#fff}
+.compareStages .sides {display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.compareStages article {border:1px solid #dde4f1;border-radius:14px;padding:16px 18px;min-width:0}
+.compareStages label {display:grid;gap:6px;font-weight:600}
+.compareStages select {min-height:44px;width:100%}
+.compareStages dl {display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:14px 0 0}
+.compareStages dt {font-size:13px;color:#52617a}.compareStages dd {margin:0;font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
+.compareStages .bad dd {color:#a3233a}
+@media(max-width:760px){.compareStages .sides{grid-template-columns:1fr}.compareStages dl{grid-template-columns:repeat(3,1fr)}}

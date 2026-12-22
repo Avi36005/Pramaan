@@ -1,3 +1,4 @@
+import { StageCompare } from "./Evidence";
 import { StrictMode, useEffect, useMemo, useState } from "react";
 import { createRoot } from "react-dom/client";
 import "@fontsource/hanken-grotesk/400.css";
@@ -99,6 +100,7 @@ function Results({ b }: { b: Bundle }) {
           <div className="small muted">Plain Patram had {r.variants.B0.wrong_accepted} wrong accepts · v4 coverage {pct(r.variants.V3.coverage)}</div>
         </div>)}
       </div>
+      <StageCompare b={b}/>
       <Curve b={b}/>
       <details className="points"><summary>Accepted accuracy vs. human review</summary>
         <p>Measured operating points. V1 uses structured Patram output plus arithmetic. Each point uses the original settings.</p>

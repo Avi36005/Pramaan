@@ -1,5 +1,6 @@
 import { Candidate } from "./Candidate";
 import { Pressure } from "./Pressure";
+import { PhotocopySlider } from "./Evidence";
 import { useEffect, useState } from "react";
 import type { Bundle } from "./types";
 import { money, pct } from "./format";
@@ -96,6 +97,7 @@ export function Landing({ b }: { b: Bundle }) {
         </a>)}</div>
         <p><a className="next" href="#impact">Estimate the effect on your team →</a></p>
       </section>
+      <PhotocopySlider b={b}/>
       <Pressure b={b}/>
       <Candidate/>
       <section className="evidenceLab" ref={lab}>

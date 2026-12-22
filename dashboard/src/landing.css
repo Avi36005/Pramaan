@@ -150,3 +150,14 @@
 .planned table {max-width:720px;margin:14px 0}
 .planned table td:last-child {color:inherit;font-weight:inherit}
 .planned tr>:nth-child(3) {color:#a3233a;font-weight:700}
+
+.copies .slide {position:relative;max-width:900px;aspect-ratio:640/190;margin:22px 0 0;border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:#fff}
+.copies .slide img {position:absolute;width:193.75%;max-width:none;left:-90.6%;top:-321%;display:block}
+.copies .over {position:absolute;inset:0;overflow:hidden;background:#fff}
+.copies .line {position:absolute;top:0;bottom:0;width:3px;margin-left:-1.5px;background:var(--blue)}
+.copies .line::after {content:"↔";position:absolute;top:50%;left:50%;width:40px;height:40px;margin:-20px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:19px;box-shadow:0 4px 14px #17276e33}
+.copies .slide input {position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.copies .slide:focus-within {outline:3px solid #8fa8ff;outline-offset:3px}
+.copies .slideKey {display:flex;justify-content:space-between;max-width:900px;margin:8px 0 18px;font-size:14px;color:#52617a}
+.copies table {max-width:900px}
+.copies table td.bad {color:#a3233a;font-weight:700}

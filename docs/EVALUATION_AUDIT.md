@@ -113,6 +113,10 @@ Combined, 480 pages. Each step uses the same stored reads.
 The project README shows 111 accepts for v3 on the international set because it includes v3's risk routing, which withheld one correct answer (`ie14b55be48d`). The audit step alone gives 112.
 </details>
 
+## Exploratory subgroups
+
+Photocopies, pages with one valid answer, and the size of each wrong amount are recounted in [exploratory subgroup analyses](SUBGROUPS.md). They were chosen after the results were known.
+
 ## Threshold sensitivity
 
 Only the final stage stores a risk score, so no curve is drawn for plain Patram. The table lowers the threshold on pages v4 could accept. It was made after scoring and must not be used to choose a new threshold.

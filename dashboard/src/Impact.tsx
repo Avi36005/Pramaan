@@ -1,5 +1,6 @@
 import { useState } from "react";
 import type { Bundle } from "./types";
+import { Discrepancies } from "./Evidence";
 import { headline, LIMIT, parseInput, project, type Inputs, type Month } from "./projection";
 
 const FIELDS: [keyof Inputs, string, string][] = [
@@ -55,7 +56,8 @@ export function Impact({ b }: { b: Bundle }) {
             {[hand, direct, checked].map((m, i) => <td className="n" key={i}>{show(m)}</td>)}</tr>)}</tbody></table></div>
       </> : <p className="muted">Fill in every field to see the projection.</p>}</div>
     </div>
-    <h3>How it is worked out</h3>
+    <Discrepancies b={b}/>
+    <h3>How the projection is worked out</h3>
     <ul>
       <li>Rates per {plain.pages} pages: plain Patram entered {plain.wrong} wrong amounts and withheld {plain.review + plain.abstain}. Pramaan v4 entered {ours.wrong} and withheld {ours.review + ours.abstain}. A person checks every withheld page.</li>
       <li>Our test is harsher than a normal month: 82 of the 480 pages were made blank or contradictory on purpose, and 52 of plain Patram’s 66 wrong amounts are on them.</li>
