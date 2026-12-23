@@ -17,7 +17,7 @@ The all-page coverage ceilings at zero wrong accepts are 258/300 and 140/180. Co
 
 ## Reproduce
 
-Use the [CPU setup](../INSTALL.md) and a new destination for each run. From the repository root run
+Use the [CPU setup](../guides/INSTALL.md) and a new destination for each run. From the repository root run
 
 ```sh
 python scripts/v5/evaluate_candidate.py calibration runs/v5-cal
@@ -59,9 +59,9 @@ python scripts/v5/preflight.py
 python scripts/v5/evaluate_candidate.py cuda runs/v5-prospective
 ```
 
-Use the separate [GPU setup](../INSTALL.md#fresh-inference) for the second command. The command has no hosted backend or live fallback, and it needs a complete run. The completed run read its pages through Modal instead. A local attempt returned exit 3 before inference because PyTorch was unavailable.
+Use the separate [GPU setup](../guides/INSTALL.md#fresh-inference) for the second command. The command has no hosted backend or live fallback, and it needs a complete run. The completed run read its pages through Modal instead. A local attempt returned exit 3 before inference because PyTorch was unavailable.
 
-The blank [physical capture register](captures.csv) expands the [field protocol](../FIELD_TEST.md) to 54 independently authored fictional invoices, each with a digital original and a phone photo. No captures have been collected. Synthetic corruption does not count as physical capture.
+The blank [physical capture register](captures.csv) expands the [field protocol](../guides/FIELD_TEST.md) to 54 independently authored fictional invoices, each with a digital original and a phone photo. No captures have been collected. Synthetic corruption does not count as physical capture.
 
 ## Quick check for reviewers
 

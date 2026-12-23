@@ -3,7 +3,7 @@ import s from "./compute.json";
 const usd = (cents: number) => "$" + (cents / 100).toFixed(2);
 const hours = (sec: number) => (sec / 3600).toFixed(1) + " h";
 const repo = "https://github.com/Avi36005/Pramaan/blob/main/";
-// Counts are the frozen results in docs/RESULTS.md and docs/v5/README.md. Each row uses a different test set.
+// Counts are the frozen results in docs/results/RESULTS.md and docs/v5/README.md. Each row uses a different test set.
 const versions = [
   ["v1", "Direct and structured reads, arithmetic, an audit read and a risk threshold", "100 public invoice totals", "0 of 91", "0 of 15", "Safe but far too strict. The parser rejected several currencies."],
   ["v2", "Parser fixes for currencies and decimal commas", "300 Indian stress pages", "30 of 282", "1 of 252", "First held-out result. Its one error led to v4."],
@@ -36,6 +36,6 @@ export function Build() {
         <tr className="main"><th scope="row">Total</th><td>{s.jobs}</td><td>{hours(s.wall_seconds)}</td><td>{usd(s.guard_cents)}</td></tr></tbody>
     </table></div>
     <p className="muted small">Job time includes starting the container and loading the model. Counted cost is our spending guard, which rounds up on purpose. Modal had billed {usd(s.billed_cents)} for v1 to v4. The 22 December jobs, {usd(s.estimated_cents)} by our estimate, were not on the bill when we checked.</p>
-    <p><a href={repo+"docs/COMPUTE.md"}>Full compute record ↗</a> · <a href={repo+"results/compute/runs.json"}>Every job ↗</a> · <a href={repo+"docs/RESULTS.md"}>Every result ↗</a></p>
+    <p><a href={repo+"docs/results/COMPUTE.md"}>Full compute record ↗</a> · <a href={repo+"results/compute/runs.json"}>Every job ↗</a> · <a href={repo+"docs/results/RESULTS.md"}>Every result ↗</a></p>
   </section>;
 }

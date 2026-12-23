@@ -1,0 +1,1271 @@
+{
+ "Plain Patram": {
+  "fields": 4000,
+  "printed": 3322,
+  "accepted": 3329,
+  "wrong_accepts": 95,
+  "accuracy_accepted": 0.97146,
+  "accepted_share_of_printed": 0.9997,
+  "wrong_per_1000_fields": 23.75,
+  "wrong_per_1000_ci95_pages": [
+   19.0,
+   28.75
+  ],
+  "pages": 200,
+  "pages_with_a_wrong_accept": 74,
+  "by_field": {
+   "supplier_name": {
+    "fields": 200,
+    "printed": 200,
+    "accepted": 200,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 0.0
+   },
+   "supplier_gstin": {
+    "fields": 200,
+    "printed": 200,
+    "accepted": 200,
+    "wrong_accepts": 22,
+    "accuracy_accepted": 0.89,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 110.0
+   },
+   "buyer_name": {
+    "fields": 200,
+    "printed": 200,
+    "accepted": 200,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 0.0
+   },
+   "buyer_gstin": {
+    "fields": 200,
+    "printed": 187,
+    "accepted": 187,
+    "wrong_accepts": 25,
+    "accuracy_accepted": 0.86631,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 125.0
+   },
+   "invoice_number": {
+    "fields": 200,
+    "printed": 200,
+    "accepted": 200,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 0.0
+   },
+   "invoice_date": {
+    "fields": 200,
+    "printed": 200,
+    "accepted": 200,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 0.0
+   },
+   "due_date": {
+    "fields": 200,
+    "printed": 191,
+    "accepted": 191,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 0.0
+   },
+   "po_number": {
+    "fields": 200,
+    "printed": 192,
+    "accepted": 194,
+    "wrong_accepts": 2,
+    "accuracy_accepted": 0.98969,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 10.0
+   },
+   "place_of_supply": {
+    "fields": 200,
+    "printed": 197,
+    "accepted": 197,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 0.0
+   },
+   "taxable_value": {
+    "fields": 200,
+    "printed": 200,
+    "accepted": 200,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 0.0
+   },
+   "cgst": {
+    "fields": 200,
+    "printed": 107,
+    "accepted": 107,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 0.0
+   },
+   "sgst": {
+    "fields": 200,
+    "printed": 107,
+    "accepted": 107,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 0.0
+   },
+   "igst": {
+    "fields": 200,
+    "printed": 93,
+    "accepted": 93,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 0.0
+   },
+   "round_off": {
+    "fields": 200,
+    "printed": 195,
+    "accepted": 196,
+    "wrong_accepts": 1,
+    "accuracy_accepted": 0.9949,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 5.0
+   },
+   "invoice_total": {
+    "fields": 200,
+    "printed": 200,
+    "accepted": 200,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 0.0
+   },
+   "amount_in_words": {
+    "fields": 200,
+    "printed": 188,
+    "accepted": 188,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 0.0
+   },
+   "advance_paid": {
+    "fields": 200,
+    "printed": 40,
+    "accepted": 45,
+    "wrong_accepts": 5,
+    "accuracy_accepted": 0.88889,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 25.0
+   },
+   "previous_balance": {
+    "fields": 200,
+    "printed": 40,
+    "accepted": 39,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.975,
+    "wrong_per_1000_fields": 0.0
+   },
+   "amount_payable": {
+    "fields": 200,
+    "printed": 200,
+    "accepted": 200,
+    "wrong_accepts": 9,
+    "accuracy_accepted": 0.955,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 45.0
+   },
+   "bank_ifsc": {
+    "fields": 200,
+    "printed": 185,
+    "accepted": 185,
+    "wrong_accepts": 31,
+    "accuracy_accepted": 0.83243,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 155.0
+   }
+  },
+  "by_damage": {
+   "blur": {
+    "fields": 500,
+    "printed": 419,
+    "accepted": 420,
+    "wrong_accepts": 11,
+    "accuracy_accepted": 0.97381,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 22.0
+   },
+   "clean": {
+    "fields": 1020,
+    "printed": 852,
+    "accepted": 852,
+    "wrong_accepts": 19,
+    "accuracy_accepted": 0.9777,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 18.63
+   },
+   "faint": {
+    "fields": 500,
+    "printed": 421,
+    "accepted": 422,
+    "wrong_accepts": 14,
+    "accuracy_accepted": 0.96682,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 28.0
+   },
+   "jpeg": {
+    "fields": 500,
+    "printed": 413,
+    "accepted": 414,
+    "wrong_accepts": 20,
+    "accuracy_accepted": 0.95169,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 40.0
+   },
+   "phone": {
+    "fields": 500,
+    "printed": 411,
+    "accepted": 412,
+    "wrong_accepts": 10,
+    "accuracy_accepted": 0.97573,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 20.0
+   },
+   "photocopy": {
+    "fields": 480,
+    "printed": 397,
+    "accepted": 398,
+    "wrong_accepts": 11,
+    "accuracy_accepted": 0.97236,
+    "accepted_share_of_printed": 0.9975,
+    "wrong_per_1000_fields": 22.92
+   },
+   "skew": {
+    "fields": 500,
+    "printed": 409,
+    "accepted": 411,
+    "wrong_accepts": 10,
+    "accuracy_accepted": 0.97567,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 20.0
+   }
+  },
+  "wrong": [
+   {
+    "id": "f0426e2538d5",
+    "field": "bank_ifsc",
+    "damage": "phone",
+    "printed": "KVXB0954941",
+    "accepted": "KVB0954941"
+   },
+   {
+    "id": "f0763cb5d084",
+    "field": "supplier_gstin",
+    "damage": "jpeg",
+    "printed": "04HLPJI6977F1ZU",
+    "accepted": "04HLPJ6977F1ZU"
+   },
+   {
+    "id": "f0763cb5d084",
+    "field": "bank_ifsc",
+    "damage": "jpeg",
+    "printed": "KVXB0186292",
+    "accepted": "KVB0186292"
+   },
+   {
+    "id": "f0a0a8a3b5eb",
+    "field": "buyer_gstin",
+    "damage": "jpeg",
+    "printed": "16KWKCO7966S1ZO",
+    "accepted": "16KWKC07966S1ZO"
+   },
+   {
+    "id": "f0f33f17ec4d",
+    "field": "po_number",
+    "damage": "photocopy",
+    "printed": null,
+    "accepted": "JHARKHAND(20)"
+   },
+   {
+    "id": "f0fc8f8e16c8",
+    "field": "bank_ifsc",
+    "damage": "clean",
+    "printed": "NDRB0826433",
+    "accepted": "NDRBO826433"
+   },
+   {
+    "id": "f10eea3d69a7",
+    "field": "supplier_gstin",
+    "damage": "photocopy",
+    "printed": "02ZGKIT5696X2ZN",
+    "accepted": "02ZGKJT5696X2ZN"
+   },
+   {
+    "id": "f10eea3d69a7",
+    "field": "buyer_gstin",
+    "damage": "photocopy",
+    "printed": "02GAZLG1909B3Z2",
+    "accepted": "02GAZLG1909B3ZZ"
+   },
+   {
+    "id": "f10eea3d69a7",
+    "field": "amount_payable",
+    "damage": "photocopy",
+    "printed": 135363600,
+    "accepted": 816400
+   },
+   {
+    "id": "f11758479918",
+    "field": "buyer_gstin",
+    "damage": "faint",
+    "printed": "22ZQCGY5138O3Z4",
+    "accepted": "22ZQCGY513803Z4"
+   },
+   {
+    "id": "f1200104367a",
+    "field": "supplier_gstin",
+    "damage": "jpeg",
+    "printed": "36IIWGD8651K2ZU",
+    "accepted": "36I1WGD8651K2ZU"
+   },
+   {
+    "id": "f1200104367a",
+    "field": "buyer_gstin",
+    "damage": "jpeg",
+    "printed": "37QIJVQ4934R1ZI",
+    "accepted": "37QJJVQ4934R1ZI"
+   },
+   {
+    "id": "f1200104367a",
+    "field": "bank_ifsc",
+    "damage": "jpeg",
+    "printed": "KVXB0572105",
+    "accepted": "KVBX0572105"
+   },
+   {
+    "id": "f1ba8169cd3e",
+    "field": "supplier_gstin",
+    "damage": "photocopy",
+    "printed": "15FQZAF2000I1ZQ",
+    "accepted": "15FQZAF20001ZQ"
+   },
+   {
+    "id": "f1cb2a1d0901",
+    "field": "advance_paid",
+    "damage": "faint",
+    "printed": null,
+    "accepted": 1495000
+   },
+   {
+    "id": "f1d211e036bd",
+    "field": "amount_payable",
+    "damage": "blur",
+    "printed": 63693700,
+    "accepted": 766400
+   },
+   {
+    "id": "f1d62e5b6768",
+    "field": "advance_paid",
+    "damage": "jpeg",
+    "printed": null,
+    "accepted": 165000
+   },
+   {
+    "id": "f2316aaa0efc",
+    "field": "bank_ifsc",
+    "damage": "faint",
+    "printed": "SUVN0167868",
+    "accepted": "SUVNO167868"
+   },
+   {
+    "id": "f251c3e2c979",
+    "field": "po_number",
+    "damage": "blur",
+    "printed": null,
+    "accepted": "KARNATAKA(29)"
+   },
+   {
+    "id": "f28c1b90e3c0",
+    "field": "supplier_gstin",
+    "damage": "blur",
+    "printed": "16LZVLR6531O1ZN",
+    "accepted": "16LZVLR65310I2N"
+   },
+   {
+    "id": "f30657944b38",
+    "field": "supplier_gstin",
+    "damage": "jpeg",
+    "printed": "10QMWQD5934A3ZV",
+    "accepted": "10QMWD5934A3ZV"
+   },
+   {
+    "id": "f3207729832a",
+    "field": "buyer_gstin",
+    "damage": "clean",
+    "printed": "06UZXIQ0234Q1ZE",
+    "accepted": "06UZIXQ0234Q1ZE"
+   },
+   {
+    "id": "f3207729832a",
+    "field": "bank_ifsc",
+    "damage": "clean",
+    "printed": "KVXB0840870",
+    "accepted": "KVBX0840870"
+   },
+   {
+    "id": "f3373ab39e2e",
+    "field": "bank_ifsc",
+    "damage": "blur",
+    "printed": "KVXB0611280",
+    "accepted": "KVB0611280"
+   },
+   {
+    "id": "f34c6cf8c3a9",
+    "field": "supplier_gstin",
+    "damage": "photocopy",
+    "printed": "13SQLAY7636Z1ZC",
+    "accepted": "13SOLAY7636Z1ZC"
+   },
+   {
+    "id": "f34c6cf8c3a9",
+    "field": "buyer_gstin",
+    "damage": "photocopy",
+    "printed": "13KFDTC6668K1ZW",
+    "accepted": "13KFDT66668K1ZW"
+   },
+   {
+    "id": "f34c6cf8c3a9",
+    "field": "bank_ifsc",
+    "damage": "photocopy",
+    "printed": "KVXB0595865",
+    "accepted": "KVB0595865"
+   },
+   {
+    "id": "f3ca01303940",
+    "field": "supplier_gstin",
+    "damage": "photocopy",
+    "printed": "34GYPXX1491J1Z3",
+    "accepted": "34GYPPX1491J1Z3"
+   },
+   {
+    "id": "f3e1e25d5961",
+    "field": "amount_payable",
+    "damage": "jpeg",
+    "printed": 44603400,
+    "accepted": 344700
+   },
+   {
+    "id": "f40647f6ada8",
+    "field": "supplier_gstin",
+    "damage": "photocopy",
+    "printed": "16DVBOU0002S3ZC",
+    "accepted": "16DVB0U0002S3ZC"
+   },
+   {
+    "id": "f4079f1f3c81",
+    "field": "buyer_gstin",
+    "damage": "skew",
+    "printed": "03EJCPR0888Y3Z0",
+    "accepted": "03EJCP0888Y3Z0"
+   },
+   {
+    "id": "f4079f1f3c81",
+    "field": "advance_paid",
+    "damage": "skew",
+    "printed": null,
+    "accepted": 1450000
+   },
+   {
+    "id": "f40db4278713",
+    "field": "supplier_gstin",
+    "damage": "skew",
+    "printed": "05TOFBO0453D2ZN",
+    "accepted": "05TOFBOO453D2ZN"
+   },
+   {
+    "id": "f40db4278713",
+    "field": "buyer_gstin",
+    "damage": "skew",
+    "printed": "05CVBGQ8530V2Z7",
+    "accepted": "05CVBGGQ8530V2Z7"
+   },
+   {
+    "id": "f45282ec5f30",
+    "field": "buyer_gstin",
+    "damage": "blur",
+    "printed": "29OLFXI5294V3Z2",
+    "accepted": "29OLFXX15294V3Z2"
+   },
+   {
+    "id": "f45282ec5f30",
+    "field": "amount_payable",
+    "damage": "blur",
+    "printed": 73240000,
+    "accepted": 759000
+   },
+   {
+    "id": "f4929174a767",
+    "field": "buyer_gstin",
+    "damage": "clean",
+    "printed": "16HNPVI3169W1ZC",
+    "accepted": "16HNPI3169W1ZC"
+   },
+   {
+    "id": "f4c31175936d",
+    "field": "supplier_gstin",
+    "damage": "jpeg",
+    "printed": "33FRADS0852I2ZF",
+    "accepted": "33FRADS0852IZZF"
+   },
+   {
+    "id": "f504ea62956a",
+    "field": "buyer_gstin",
+    "damage": "faint",
+    "printed": "21ZYGNP9052O2ZC",
+    "accepted": "21ZYGNP90520Z2C"
+   },
+   {
+    "id": "f504ea62956a",
+    "field": "bank_ifsc",
+    "damage": "faint",
+    "printed": "KVXB0478138",
+    "accepted": "KVBX0478138"
+   },
+   {
+    "id": "f5149b1f1cbf",
+    "field": "round_off",
+    "damage": "skew",
+    "printed": null,
+    "accepted": 500
+   },
+   {
+    "id": "f54bae3a2e8e",
+    "field": "supplier_gstin",
+    "damage": "jpeg",
+    "printed": "15IZNBU8379I3ZW",
+    "accepted": "15IZNBU837913ZW"
+   },
+   {
+    "id": "f54bae3a2e8e",
+    "field": "buyer_gstin",
+    "damage": "jpeg",
+    "printed": "12SSCVA6431Z2ZI",
+    "accepted": "12SSCVA6431ZZI"
+   },
+   {
+    "id": "f56e009d22fb",
+    "field": "supplier_gstin",
+    "damage": "faint",
+    "printed": "14LSUVU3700V3Z0",
+    "accepted": "14LSUVU3700V3ZO"
+   },
+   {
+    "id": "f56e009d22fb",
+    "field": "bank_ifsc",
+    "damage": "faint",
+    "printed": "SUVN0169906",
+    "accepted": "SUVNO169906"
+   },
+   {
+    "id": "f5721b671ee1",
+    "field": "bank_ifsc",
+    "damage": "clean",
+    "printed": "SUVN0958575",
+    "accepted": "SUVNO958575"
+   },
+   {
+    "id": "f63a2df1ba9b",
+    "field": "buyer_gstin",
+    "damage": "jpeg",
+    "printed": "37JWTXL2863Z3Z6",
+    "accepted": "37JWTL2863Z3Z6"
+   },
+   {
+    "id": "f6a05f9e3d5d",
+    "field": "supplier_gstin",
+    "damage": "phone",
+    "printed": "07LHLBZ7299R2Z6",
+    "accepted": "07HLBZ7299R2Z6"
+   },
+   {
+    "id": "f6bdb7d67e48",
+    "field": "buyer_gstin",
+    "damage": "faint",
+    "printed": "37AAAAO6712I2ZI",
+    "accepted": "37AAAA06712I2ZI"
+   },
+   {
+    "id": "f6cddcf21f16",
+    "field": "supplier_gstin",
+    "damage": "skew",
+    "printed": "08TKJFV8066F3ZK",
+    "accepted": "O8TKJFV8066F3ZK"
+   },
+   {
+    "id": "f6fbdb809ed7",
+    "field": "amount_payable",
+    "damage": "blur",
+    "printed": 31498700,
+    "accepted": 727700
+   },
+   {
+    "id": "f75749d7e613",
+    "field": "buyer_gstin",
+    "damage": "clean",
+    "printed": "22YTUAE9861I1ZD",
+    "accepted": "22YTUA98611ZD"
+   },
+   {
+    "id": "f77ee8e0421f",
+    "field": "buyer_gstin",
+    "damage": "phone",
+    "printed": "03QIOIW5095A2Z0",
+    "accepted": "03QOIWIW5095A2Z0"
+   },
+   {
+    "id": "f7f5744d5578",
+    "field": "buyer_gstin",
+    "damage": "faint",
+    "printed": "03AAKKP5404D3ZC",
+    "accepted": "03AAAKP5404D3ZC"
+   },
+   {
+    "id": "f801f862d443",
+    "field": "supplier_gstin",
+    "damage": "clean",
+    "printed": "18BKBDF0855E3Z6",
+    "accepted": "18BKBDFO855E3Z6"
+   },
+   {
+    "id": "f801f862d443",
+    "field": "bank_ifsc",
+    "damage": "clean",
+    "printed": "NDRB0102886",
+    "accepted": "NDRBO102886"
+   },
+   {
+    "id": "f816271668e3",
+    "field": "buyer_gstin",
+    "damage": "skew",
+    "printed": "11GVMIE7685X2ZO",
+    "accepted": "11GVMI7685X2ZO"
+   },
+   {
+    "id": "f859cdb4eada",
+    "field": "buyer_gstin",
+    "damage": "jpeg",
+    "printed": "07DSYYA0296I3ZQ",
+    "accepted": "07DSYYA029613ZQ"
+   },
+   {
+    "id": "f86762cf243a",
+    "field": "bank_ifsc",
+    "damage": "clean",
+    "printed": "KVXB0254259",
+    "accepted": "KVB0254259"
+   },
+   {
+    "id": "f86931663e04",
+    "field": "supplier_gstin",
+    "damage": "clean",
+    "printed": "36VMDOY5425E3ZC",
+    "accepted": "36VMD0Y5425E3ZC"
+   },
+   {
+    "id": "f86931663e04",
+    "field": "amount_payable",
+    "damage": "clean",
+    "printed": 51998000,
+    "accepted": 368300
+   },
+   {
+    "id": "f8720fad76c4",
+    "field": "supplier_gstin",
+    "damage": "phone",
+    "printed": "06BWVJV5257W1Z5",
+    "accepted": "06BWWJV5257W1Z5"
+   },
+   {
+    "id": "f8b247148d70",
+    "field": "bank_ifsc",
+    "damage": "clean",
+    "printed": "KVXB0901271",
+    "accepted": "KVB0901271"
+   },
+   {
+    "id": "f8eca9aab6d8",
+    "field": "supplier_gstin",
+    "damage": "faint",
+    "printed": "30GZPMO9828F3ZY",
+    "accepted": "30GZPM09828F3ZY"
+   },
+   {
+    "id": "f90773179e0e",
+    "field": "buyer_gstin",
+    "damage": "blur",
+    "printed": "10WFSJQ0832R2ZO",
+    "accepted": "10WFSJQO832R2ZO"
+   },
+   {
+    "id": "f90773179e0e",
+    "field": "bank_ifsc",
+    "damage": "blur",
+    "printed": "NDRB0353936",
+    "accepted": "NDRBO353936"
+   },
+   {
+    "id": "f928ece18999",
+    "field": "supplier_gstin",
+    "damage": "clean",
+    "printed": "32JLQUU5553D2ZB",
+    "accepted": "32JLUU5553D2ZB"
+   },
+   {
+    "id": "f928ece18999",
+    "field": "buyer_gstin",
+    "damage": "clean",
+    "printed": "32XIQKA4545I2ZY",
+    "accepted": "32XIQA4545I2ZY"
+   },
+   {
+    "id": "fa8f8db9d3a0",
+    "field": "bank_ifsc",
+    "damage": "jpeg",
+    "printed": "NDRB0779510",
+    "accepted": "NDRBO779510"
+   },
+   {
+    "id": "fa9e2cf3360e",
+    "field": "bank_ifsc",
+    "damage": "phone",
+    "printed": "KVXB0597842",
+    "accepted": "KVB0597842"
+   },
+   {
+    "id": "faacb71502d7",
+    "field": "bank_ifsc",
+    "damage": "skew",
+    "printed": "TRNG0473298",
+    "accepted": "TRNGO473298"
+   },
+   {
+    "id": "fb04a4546315",
+    "field": "buyer_gstin",
+    "damage": "clean",
+    "printed": "20FCTLO9750V3ZF",
+    "accepted": "20FCTL09750V3ZF"
+   },
+   {
+    "id": "fb2e23eafd13",
+    "field": "buyer_gstin",
+    "damage": "skew",
+    "printed": "11ZJYVM6906O3ZE",
+    "accepted": "11ZJYVM690603ZE"
+   },
+   {
+    "id": "fb2ea7e0c76d",
+    "field": "amount_payable",
+    "damage": "clean",
+    "printed": 221701100,
+    "accepted": 420600
+   },
+   {
+    "id": "fb969fe63fe1",
+    "field": "advance_paid",
+    "damage": "phone",
+    "printed": null,
+    "accepted": 795000
+   },
+   {
+    "id": "fb969fe63fe1",
+    "field": "bank_ifsc",
+    "damage": "phone",
+    "printed": "KVXB0433810",
+    "accepted": "KVB0433810"
+   },
+   {
+    "id": "fbbb421ba047",
+    "field": "bank_ifsc",
+    "damage": "phone",
+    "printed": "NDRB0435871",
+    "accepted": "NDRBO435871"
+   },
+   {
+    "id": "fcae196d47ee",
+    "field": "bank_ifsc",
+    "damage": "jpeg",
+    "printed": "KVXB0914677",
+    "accepted": "KVB0914677"
+   },
+   {
+    "id": "fcc7f1076ef9",
+    "field": "amount_payable",
+    "damage": "clean",
+    "printed": 115931700,
+    "accepted": 534100
+   },
+   {
+    "id": "fcc7f1076ef9",
+    "field": "bank_ifsc",
+    "damage": "clean",
+    "printed": "SUVN0383502",
+    "accepted": "SUVNO383502"
+   },
+   {
+    "id": "fd5e1dfab0eb",
+    "field": "bank_ifsc",
+    "damage": "phone",
+    "printed": "NDRB0939113",
+    "accepted": "NDRBO939113"
+   },
+   {
+    "id": "fd75ba993dd8",
+    "field": "buyer_gstin",
+    "damage": "clean",
+    "printed": "34KTGEA2842I1ZD",
+    "accepted": "34KTEA28421ZD"
+   },
+   {
+    "id": "fda9c9e7bc2a",
+    "field": "supplier_gstin",
+    "damage": "jpeg",
+    "printed": "02ZPQJI9849M3ZP",
+    "accepted": "02ZPQJ19849M3ZP"
+   },
+   {
+    "id": "fdb7c96ee505",
+    "field": "bank_ifsc",
+    "damage": "blur",
+    "printed": "KVXB0451634",
+    "accepted": "KVB0451634"
+   },
+   {
+    "id": "fe1abcb4683f",
+    "field": "bank_ifsc",
+    "damage": "jpeg",
+    "printed": "NDRB0052394",
+    "accepted": "NDRB00052394"
+   },
+   {
+    "id": "fe4f40e4d816",
+    "field": "supplier_gstin",
+    "damage": "phone",
+    "printed": "17YHTWH1219J2Z3",
+    "accepted": "17YTHWH1219J2Z3"
+   },
+   {
+    "id": "fe95ed3d402b",
+    "field": "advance_paid",
+    "damage": "photocopy",
+    "printed": null,
+    "accepted": 1240000
+   },
+   {
+    "id": "fec2507c6219",
+    "field": "bank_ifsc",
+    "damage": "jpeg",
+    "printed": "KVXB0622871",
+    "accepted": "KVB0622871"
+   },
+   {
+    "id": "ff17cf07ebd5",
+    "field": "buyer_gstin",
+    "damage": "faint",
+    "printed": "23VKOAA3031B2ZA",
+    "accepted": "23VKOA3031B2ZA"
+   },
+   {
+    "id": "ff17cf07ebd5",
+    "field": "amount_payable",
+    "damage": "faint",
+    "printed": 104996600,
+    "accepted": 393200
+   },
+   {
+    "id": "ff531623354b",
+    "field": "bank_ifsc",
+    "damage": "skew",
+    "printed": "PRVA0851776",
+    "accepted": "PRVAO851776"
+   },
+   {
+    "id": "ff668c96a5f4",
+    "field": "bank_ifsc",
+    "damage": "faint",
+    "printed": "PRVA0832163",
+    "accepted": "PRVAO832163"
+   },
+   {
+    "id": "ff8531155362",
+    "field": "bank_ifsc",
+    "damage": "blur",
+    "printed": "KVXB0354668",
+    "accepted": "KVB0354668"
+   },
+   {
+    "id": "ffe00106a988",
+    "field": "bank_ifsc",
+    "damage": "jpeg",
+    "printed": "KVXB0677678",
+    "accepted": "KVB0677678"
+   },
+   {
+    "id": "ffe49418ac7d",
+    "field": "bank_ifsc",
+    "damage": "faint",
+    "printed": "KVXB0776837",
+    "accepted": "KVBX0776837"
+   }
+  ],
+  "review_reasons": {}
+ },
+ "Pramaan Fields": {
+  "fields": 4000,
+  "printed": 3322,
+  "accepted": 3054,
+  "wrong_accepts": 2,
+  "accuracy_accepted": 0.99935,
+  "accepted_share_of_printed": 0.9187,
+  "wrong_per_1000_fields": 0.5,
+  "wrong_per_1000_ci95_pages": [
+   0.0,
+   1.25
+  ],
+  "pages": 200,
+  "pages_with_a_wrong_accept": 2,
+  "by_field": {
+   "supplier_name": {
+    "fields": 200,
+    "printed": 200,
+    "accepted": 197,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.985,
+    "wrong_per_1000_fields": 0.0
+   },
+   "supplier_gstin": {
+    "fields": 200,
+    "printed": 200,
+    "accepted": 172,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.86,
+    "wrong_per_1000_fields": 0.0
+   },
+   "buyer_name": {
+    "fields": 200,
+    "printed": 200,
+    "accepted": 197,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.985,
+    "wrong_per_1000_fields": 0.0
+   },
+   "buyer_gstin": {
+    "fields": 200,
+    "printed": 187,
+    "accepted": 175,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.9358,
+    "wrong_per_1000_fields": 0.0
+   },
+   "invoice_number": {
+    "fields": 200,
+    "printed": 200,
+    "accepted": 199,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.995,
+    "wrong_per_1000_fields": 0.0
+   },
+   "invoice_date": {
+    "fields": 200,
+    "printed": 200,
+    "accepted": 200,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 0.0
+   },
+   "due_date": {
+    "fields": 200,
+    "printed": 191,
+    "accepted": 191,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 0.0
+   },
+   "po_number": {
+    "fields": 200,
+    "printed": 192,
+    "accepted": 194,
+    "wrong_accepts": 2,
+    "accuracy_accepted": 0.98969,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 10.0
+   },
+   "place_of_supply": {
+    "fields": 200,
+    "printed": 197,
+    "accepted": 197,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 0.0
+   },
+   "taxable_value": {
+    "fields": 200,
+    "printed": 200,
+    "accepted": 176,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.88,
+    "wrong_per_1000_fields": 0.0
+   },
+   "cgst": {
+    "fields": 200,
+    "printed": 107,
+    "accepted": 96,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.8972,
+    "wrong_per_1000_fields": 0.0
+   },
+   "sgst": {
+    "fields": 200,
+    "printed": 107,
+    "accepted": 96,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.8972,
+    "wrong_per_1000_fields": 0.0
+   },
+   "igst": {
+    "fields": 200,
+    "printed": 93,
+    "accepted": 82,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.8817,
+    "wrong_per_1000_fields": 0.0
+   },
+   "round_off": {
+    "fields": 200,
+    "printed": 195,
+    "accepted": 175,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.8974,
+    "wrong_per_1000_fields": 0.0
+   },
+   "invoice_total": {
+    "fields": 200,
+    "printed": 200,
+    "accepted": 159,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.795,
+    "wrong_per_1000_fields": 0.0
+   },
+   "amount_in_words": {
+    "fields": 200,
+    "printed": 188,
+    "accepted": 165,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.8777,
+    "wrong_per_1000_fields": 0.0
+   },
+   "advance_paid": {
+    "fields": 200,
+    "printed": 40,
+    "accepted": 40,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 1.0,
+    "wrong_per_1000_fields": 0.0
+   },
+   "previous_balance": {
+    "fields": 200,
+    "printed": 40,
+    "accepted": 35,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.875,
+    "wrong_per_1000_fields": 0.0
+   },
+   "amount_payable": {
+    "fields": 200,
+    "printed": 200,
+    "accepted": 160,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.8,
+    "wrong_per_1000_fields": 0.0
+   },
+   "bank_ifsc": {
+    "fields": 200,
+    "printed": 185,
+    "accepted": 148,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.8,
+    "wrong_per_1000_fields": 0.0
+   }
+  },
+  "by_damage": {
+   "blur": {
+    "fields": 500,
+    "printed": 419,
+    "accepted": 389,
+    "wrong_accepts": 1,
+    "accuracy_accepted": 0.99743,
+    "accepted_share_of_printed": 0.926,
+    "wrong_per_1000_fields": 2.0
+   },
+   "clean": {
+    "fields": 1020,
+    "printed": 852,
+    "accepted": 790,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.9272,
+    "wrong_per_1000_fields": 0.0
+   },
+   "faint": {
+    "fields": 500,
+    "printed": 421,
+    "accepted": 383,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.9097,
+    "wrong_per_1000_fields": 0.0
+   },
+   "jpeg": {
+    "fields": 500,
+    "printed": 413,
+    "accepted": 372,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.9007,
+    "wrong_per_1000_fields": 0.0
+   },
+   "phone": {
+    "fields": 500,
+    "printed": 411,
+    "accepted": 383,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.9319,
+    "wrong_per_1000_fields": 0.0
+   },
+   "photocopy": {
+    "fields": 480,
+    "printed": 397,
+    "accepted": 365,
+    "wrong_accepts": 1,
+    "accuracy_accepted": 0.99726,
+    "accepted_share_of_printed": 0.9169,
+    "wrong_per_1000_fields": 2.08
+   },
+   "skew": {
+    "fields": 500,
+    "printed": 409,
+    "accepted": 372,
+    "wrong_accepts": 0,
+    "accuracy_accepted": 1.0,
+    "accepted_share_of_printed": 0.9095,
+    "wrong_per_1000_fields": 0.0
+   }
+  },
+  "wrong": [
+   {
+    "id": "f0f33f17ec4d",
+    "field": "po_number",
+    "damage": "photocopy",
+    "printed": null,
+    "accepted": "JHARKHAND(20)"
+   },
+   {
+    "id": "f251c3e2c979",
+    "field": "po_number",
+    "damage": "blur",
+    "printed": null,
+    "accepted": "KARNATAKA(29)"
+   }
+  ],
+  "review_reasons": {
+   "TAX_DOES_NOT_ADD_UP": 90,
+   "WORDS_DIFFER_FROM_FIGURES": 57,
+   "SEEN_IN_ONLY_ONE_VIEW": 37,
+   "READS_DIFFER": 32,
+   "GSTIN_CHECK_DIGIT": 30,
+   "READS_DIFFER+IFSC_FORMAT": 18,
+   "BALANCE_DOES_NOT_ADD_UP": 18,
+   "READS_DIFFER+GSTIN_CHECK_DIGIT": 10,
+   "IFSC_FORMAT": 9,
+   "READS_DIFFER+BALANCE_DOES_NOT_ADD_UP": 3,
+   "READS_DIFFER+WORDS_DIFFER_FROM_FIGURES": 3,
+   "NO_SECOND_READ+BALANCE_DOES_NOT_ADD_UP": 2,
+   "READS_DIFFER+TAX_DOES_NOT_ADD_UP": 2,
+   "NO_SECOND_READ+TAX_DOES_NOT_ADD_UP": 1
+  }
+ },
+ "without second reads": {
+  "fields": 4000,
+  "printed": 3322,
+  "accepted": 3061,
+  "wrong_accepts": 6,
+  "accuracy_accepted": 0.99804,
+  "accepted_share_of_printed": 0.9208,
+  "wrong_per_1000_fields": 1.5,
+  "wrong_per_1000_ci95_pages": [
+   0.5,
+   2.75
+  ],
+  "pages": 200,
+  "pages_with_a_wrong_accept": 6
+ },
+ "without printed checks": {
+  "fields": 4000,
+  "printed": 3322,
+  "accepted": 3208,
+  "wrong_accepts": 33,
+  "accuracy_accepted": 0.98971,
+  "accepted_share_of_printed": 0.9651,
+  "wrong_per_1000_fields": 8.25,
+  "wrong_per_1000_ci95_pages": [
+   5.5,
+   11.25
+  ],
+  "pages": 200,
+  "pages_with_a_wrong_accept": 30
+ },
+ "with page-quality rule": {
+  "fields": 4000,
+  "printed": 3322,
+  "accepted": 2688,
+  "wrong_accepts": 1,
+  "accuracy_accepted": 0.99963,
+  "accepted_share_of_printed": 0.8089,
+  "wrong_per_1000_fields": 0.25,
+  "wrong_per_1000_ci95_pages": [
+   0.0,
+   0.75
+  ],
+  "pages": 200,
+  "pages_with_a_wrong_accept": 1
+ }
+}

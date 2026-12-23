@@ -1,0 +1,185 @@
+{
+ "plain Patram (B0)": {
+  "all": {
+   "pages": 209,
+   "accepted": 164,
+   "wrong": 14,
+   "wrong_missing_amount": 0,
+   "accuracy": 91.5,
+   "accuracy_ci": [
+    86.2,
+    94.8
+   ],
+   "review": 1,
+   "abstain": 44,
+   "errors": 0,
+   "wrong_ids": [
+    "g085",
+    "g088",
+    "g098",
+    "g110",
+    "g119",
+    "p007",
+    "p017",
+    "p072",
+    "p075",
+    "p076",
+    "p080",
+    "p095",
+    "p099",
+    "p117"
+   ]
+  },
+  "grocery": {
+   "pages": 110,
+   "accepted": 72,
+   "wrong": 5,
+   "wrong_missing_amount": 0,
+   "accuracy": 93.1,
+   "accuracy_ci": [
+    84.8,
+    97.0
+   ],
+   "review": 0,
+   "abstain": 38,
+   "errors": 0,
+   "wrong_ids": [
+    "g085",
+    "g088",
+    "g098",
+    "g110",
+    "g119"
+   ]
+  },
+  "pharmacy": {
+   "pages": 99,
+   "accepted": 92,
+   "wrong": 9,
+   "wrong_missing_amount": 0,
+   "accuracy": 90.2,
+   "accuracy_ci": [
+    82.4,
+    94.8
+   ],
+   "review": 1,
+   "abstain": 6,
+   "errors": 0,
+   "wrong_ids": [
+    "p007",
+    "p017",
+    "p072",
+    "p075",
+    "p076",
+    "p080",
+    "p095",
+    "p099",
+    "p117"
+   ]
+  },
+  "one page per invoice": {
+   "pages": 183,
+   "accepted": 147,
+   "wrong": 12,
+   "wrong_missing_amount": 0,
+   "accuracy": 91.8,
+   "accuracy_ci": [
+    86.3,
+    95.3
+   ],
+   "review": 1,
+   "abstain": 35,
+   "errors": 0,
+   "wrong_ids": [
+    "g085",
+    "g088",
+    "g119",
+    "p007",
+    "p017",
+    "p072",
+    "p075",
+    "p076",
+    "p080",
+    "p095",
+    "p099",
+    "p117"
+   ]
+  }
+ },
+ "Pramaan v4 (V3)": {
+  "all": {
+   "pages": 209,
+   "accepted": 48,
+   "wrong": 2,
+   "wrong_missing_amount": 0,
+   "accuracy": 95.8,
+   "accuracy_ci": [
+    86.0,
+    98.8
+   ],
+   "review": 144,
+   "abstain": 17,
+   "errors": 30,
+   "wrong_ids": [
+    "g088",
+    "p080"
+   ]
+  },
+  "grocery": {
+   "pages": 110,
+   "accepted": 30,
+   "wrong": 1,
+   "wrong_missing_amount": 0,
+   "accuracy": 96.7,
+   "accuracy_ci": [
+    83.3,
+    99.4
+   ],
+   "review": 65,
+   "abstain": 15,
+   "errors": 23,
+   "wrong_ids": [
+    "g088"
+   ]
+  },
+  "pharmacy": {
+   "pages": 99,
+   "accepted": 18,
+   "wrong": 1,
+   "wrong_missing_amount": 0,
+   "accuracy": 94.4,
+   "accuracy_ci": [
+    74.2,
+    99.0
+   ],
+   "review": 79,
+   "abstain": 2,
+   "errors": 7,
+   "wrong_ids": [
+    "p080"
+   ]
+  },
+  "one page per invoice": {
+   "pages": 183,
+   "accepted": 40,
+   "wrong": 2,
+   "wrong_missing_amount": 0,
+   "accuracy": 95.0,
+   "accuracy_ci": [
+    83.5,
+    98.6
+   ],
+   "review": 128,
+   "abstain": 15,
+   "errors": 25,
+   "wrong_ids": [
+    "g088",
+    "p080"
+   ]
+  }
+ },
+ "paired": {
+  "plain_wrong_only": 12,
+  "pramaan_wrong_only": 0,
+  "mcnemar_exact_p": 0.00048828125
+ }
+}

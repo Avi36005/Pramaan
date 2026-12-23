@@ -33,12 +33,12 @@ export function Pressure({ b }: { b: Bundle }) {
         {table(planted.length, tally("B0"), tally("V3"), "synthetic pages")}
         <p>Each wrong answer was the amount in the note. Pramaan withheld or corrected all four.</p>
         {table(HARD.n, HARD.plain, HARD.ours, "harder pages")}
-        <p>Here the planted amount also fits the sums. Pramaan still accepted it on four pages. In each, the note dictated a complete answer and Patram copied it. <a href="https://github.com/Avi36005/Pramaan/blob/main/docs/PLANTED_NOTES.md">See how it failed ↗</a></p>
+        <p>Here the planted amount also fits the sums. Pramaan still accepted it on four pages. In each, the note dictated a complete answer and Patram copied it. <a href="https://github.com/Avi36005/Pramaan/blob/main/docs/results/PLANTED_NOTES.md">See how it failed ↗</a></p>
         <a href="#challenge">Try this invoice →</a></article>
       <article><h3>Real receipts</h3>
         {table(RECEIPTS.n, RECEIPTS.plain, RECEIPTS.ours, "labelled receipts")}
         <p>Photos and scans from the public CORD-v2 test set, read with separate receipt rules that we published before opening the answers. 26 went to review. The sample is too small to prove a difference.</p>
-        <a href="https://github.com/Avi36005/Pramaan/blob/main/docs/RECEIPTS.md">Read the receipt test ↗</a></article>
+        <a href="https://github.com/Avi36005/Pramaan/blob/main/docs/results/RECEIPTS.md">Read the receipt test ↗</a></article>
     </div>
   </section>;
 }

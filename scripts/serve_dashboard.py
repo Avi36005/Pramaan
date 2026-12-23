@@ -56,7 +56,7 @@ api.Store = SharedStore  # store.py is locked as well
 def dashboard(db=ROOT / "var/dashboard-v4.sqlite", backend="patram-cuda", fixtures=None):
     dist = ROOT / "dashboard/dist"
     if not (dist / "data/bundle.json").exists():
-        raise SystemExit("Build the dashboard first. See docs/INSTALL.md.")
+        raise SystemExit("Build the dashboard first. See docs/guides/INSTALL.md.")
     service = api.create_app(
         db_path=str(db),
         backend=backend,

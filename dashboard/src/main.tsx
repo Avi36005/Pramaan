@@ -14,6 +14,7 @@ import { money, pct, STAGES } from "./format";
 import { Brand, Landing } from "./Landing";
 import { Challenge } from "./Challenge";
 import { Curve } from "./Curve";
+import { Fields } from "./Fields";
 import { Fresh } from "./Fresh";
 import { Impact } from "./Impact";
 import { headline } from "./projection";
@@ -22,6 +23,7 @@ import "./workspace.css";
 const views = [
   ["challenge","Your turn","M4 20h4L21 7l-4-4L4 16zM14 6l4 4"],
   ["results","Evaluation","M4 19V9m8 10V4m8 15v-6"],
+  ["fields","20 GST fields","M4 5h4v4H4zM12 7h8M4 14h4v4H4zM12 16h8"],
   ["pages","Invoices","M5 3h14v18H5zM9 8h6m-6 4h6m-6 4h4"],
   ["queue","Review queue","M4 5h16v14H4zM8 12l3 3 5-6"],
   ["stories","Failure analysis","M12 3 2 21h20ZM12 10v4m0 3v.3"],
@@ -251,7 +253,7 @@ python scripts/run_on_folder.py path/to/your/pages --backend cuda      # your ow
       </dl>
       <h3>Limits</h3>
       <ul>
-        <li>Every page in this workspace is synthetic, including both public Hyperbots benchmarks. A separate test used real receipts. No claim is made about real business invoices.</li>
+        <li>Every page shown in this workspace is synthetic, including both public Hyperbots benchmarks. Real receipts and real Indian invoice photos were tested separately; their images are not shown here.</li>
         <li>This page replays stored outputs. It does not call the model.</li>
         <li>Earlier test sets (v1–v3) were not rerun under v4; their results are shown as they were frozen.</li>
         <li>Acceptance covers one extracted field. Pramaan never approves an invoice or moves money.</li>
@@ -282,9 +284,10 @@ function App() {
       </a>)}
     </nav><div className="rail-end">Patram 1.5<br/>Frozen policy · v4</div></aside>
     <main className="desk">
-      <header className="crumb"><h1>{heading}</h1><strong>{v==="fresh"?"Needs a 24 GB GPU":v==="impact"?"Hypothetical projection":"Recorded inference · Synthetic"}</strong></header>
+      <header className="crumb"><h1>{heading}</h1><strong>{v==="fresh"?"Needs a 24 GB GPU":v==="impact"?"Hypothetical projection":v==="fields"?"Recorded inference":"Recorded inference · Synthetic"}</strong></header>
       {v==="challenge" && <Challenge b={b}/>}
       {v==="results" && <Results b={b}/>}
+      {v==="fields" && <Fields/>}
       {v==="stories" && <Stories b={b} open={x=>go("pages/"+x)}/>}
       {(v==="pages" || v==="queue") && <Pages key={v} queue={v==="queue"} b={b} id={id??null} open={x=>go(v+"/"+x)}/>}
       {v==="impact" && <Impact b={b}/>}

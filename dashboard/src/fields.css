@@ -1,0 +1,21 @@
+.fields20 table {width:100%;border-collapse:collapse;font-size:15px}
+.fields20 th,.fields20 td {text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}
+.fields20 tbody th {font-weight:500;overflow-wrap:normal}
+.fields20 .block+.block {margin-top:44px}
+.fields20 .block>h2 {margin-bottom:8px}
+.fields20 .table-area+p {margin-top:12px}
+.fields20 a {color:#264fe0}
+.fields20 thead th {font-size:13px;color:var(--ink-2);overflow-wrap:normal}
+.fields20 .main :is(th,td) {font-weight:700}
+.fields20 td small {display:block;color:var(--ink-2);font-weight:400}
+.fields20 td.bad,.fields20 td.bad small {color:#b3261e}
+.fields20 td.review {color:#8a5a10}
+.fieldCase {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:start;margin-top:16px}
+.fieldCase .sheet img {display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:8px}
+.fieldCase .toggle {display:flex;align-items:center;gap:9px;min-height:44px}
+.fieldCase .toggle input {width:20px;height:20px;accent-color:#284ee0}
+@media(max-width:1250px){.fieldCase{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.fields20 table{font-size:14px}.fields20 :is(th,td){padding-right:8px}.fieldCase table{font-size:13px;table-layout:fixed}.fieldCase table :is(th,td):first-child{width:21%}}
+.fields20 .chips {display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.fields20 .chips button {min-height:44px;padding:8px 14px;border:1px solid #cbd6ec;border-radius:10px;background:#fff;font-weight:600;cursor:pointer}
+.fields20 .chips button[aria-pressed=true] {background:#264fe0;border-color:#264fe0;color:#fff}

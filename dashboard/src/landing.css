@@ -167,3 +167,4 @@
 @media(max-width:860px){.pitch h1{font-size:clamp(42px,9vw,64px)}}
 @media(max-width:560px){.pitch h1{font-size:11vw}}
 @media(max-width:560px){.pitch .actions{flex-wrap:wrap;gap:12px 14px}.pitch .actions .primary{padding-inline:14px}.pitch .actions a{font-size:14px}}
+.pitch p.tagline {font-weight:700;font-size:clamp(20px,1.7vw,25px);line-height:1.3;color:var(--ink);margin-bottom:14px}

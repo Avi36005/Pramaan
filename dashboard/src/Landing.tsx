@@ -7,6 +7,7 @@ import { money, pct } from "./format";
 import { headline } from "./projection";
 import "./landing.css";
 import { Stack } from "./Stack";
+import fields from "./fields20.json";
 import { Count, useReveal } from "./motion";
 
 export function Brand() {
@@ -43,13 +44,14 @@ export function Landing({ b }: { b: Bundle }) {
     ["Decision", "Send for review", "The conflict blocks acceptance before the risk threshold. A reviewer gets both candidates. No amount is published."],
   ];
   return <div className="home">
-    <header className="mast"><Brand/><nav><a href="#challenge">Challenge</a><a href="#results">Evaluation</a><a href="#stories">Failures</a><a href="#impact">Impact</a><a href="#reproduce">Reproduce</a></nav>
+    <header className="mast"><Brand/><nav><a href="#challenge">Challenge</a><a href="#results">Evaluation</a><a href="#fields">20 fields</a><a href="#stories">Failures</a><a href="#impact">Impact</a><a href="#reproduce">Reproduce</a></nav>
       <a className="enter" href="#pages">Open workspace <span>↗</span></a></header>
     <main>
       <section className="intro">
         <div className="pitch">
           <div className="eyebrow"><i/>Patram Innovision &nbsp; / &nbsp; Track 03</div>
           <h1>Three reads agreed. All three were <em>wrong.<svg className="swash" viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 8C70 2 190 1 297 6"/></svg></em></h1>
+          <p className="tagline">Don’t trust the amount. Make the invoice prove it.</p>
           <p>On one photocopied test invoice, Patram 1.5 read ₹6,84,471 as ₹8,84,471 three times. That is <b>₹2,00,000 too high</b>. Pramaan ran one more check, found the conflict and sent it to a person.</p>
           <small className="proofHead">{plain.pages} recorded synthetic pages &nbsp;·&nbsp; Plain Patram → Pramaan v4</small>
           <dl className="proof">
@@ -98,6 +100,11 @@ export function Landing({ b }: { b: Bundle }) {
         <p><a className="next" href="#impact">Estimate the effect on your team →</a></p>
       </section>
       <PhotocopySlider b={b}/>
+      <section className="candidate more">
+        <h2>Now 20 GST fields. {fields.score["Plain Patram"].wrong_accepts} wrong values became {fields.score["Pramaan Fields"].wrong_accepts}.</h2>
+        <p>On 200 unseen synthetic invoices, Pramaan checks GSTINs, tax, totals, dates, words and bank codes. It still accepted {pct(fields.score["Pramaan Fields"].accepted_share_of_printed)} of the printed values without a person.</p>
+        <p><a className="next" href="#fields">See the decisions, mistakes included →</a></p>
+      </section>
       <Pressure b={b}/>
       <Candidate/>
       <section className="evidenceLab" ref={lab}>

@@ -534,7 +534,7 @@ def compare(rep, root):
 
     read = lambda p: json.loads((root / p).read_text())
     archive = {e["name"]: e for e in read("results/v4_fresh/analysis.json")}
-    recorded, history = read("docs/v5/recorded-report.json"), read("docs/research-audit.json")["clustered"]
+    recorded, history = read("docs/v5/recorded-report.json"), read("docs/audits/research-audit.json")["clustered"]
     for pop, ds in SETS.items():
         p = rep["populations"][pop]
         s = p["stages"]
