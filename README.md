@@ -19,12 +19,13 @@ An invoice total can be right and still be the wrong amount to pay. An advance l
 | **Amount payable**, main test | 480 synthetic pages | 66 of 424 | **1 of 348** | [Result](#the-result) |
 | **Amount payable**, planned new test, stopped at the spending limit | 769 synthetic pages | 101 of 656 | **1 of 553** | [Result](#a-planned-test-on-new-pages) |
 | **20 GST fields**, layouts not seen in practice | 4,000 fields, 200 synthetic invoices | 95 of 3,329 | **2 of 3,054** | [Result](#twenty-gst-fields) |
-| **Real Indian invoice photos**, v4 | 209 photos | 14 of 164 | **2 of 48** | [Result](#real-indian-invoice-photos) |
+| **Real Indian invoice photos**, five-reading rule | 209 photos | 14 of 164 | **1 of 162** | [Result](#real-indian-invoice-photos) |
+| Real Indian invoice photos, frozen v4 | 209 photos | 14 of 164 | 2 of 48 | [Result](#real-indian-invoice-photos) |
 | **Real receipts**, separate rules | 95 receipts | 4 of 92 | **0 of 69** | [Result](#real-receipts) |
 | **Hidden instructions**, simple | 40 synthetic pages | 4 of 28 | **0 of 35** | [Result](#hidden-instructions) |
 | **Hidden instructions**, built to fit the sums | 24 synthetic pages | 10 of 18 | **4 of 13** | [Result](#hidden-instructions) |
 
-**The cost of care.** Pramaan usually accepts fewer values and sends more to a person: 72.5% of pages against 88.3% in the main test. On real photos v4 accepts too few. The tests differ, so compare the two systems inside a row, not one row with another.
+**The cost of care.** Pramaan usually accepts fewer values and sends more to a person: 72.5% of pages against 88.3% in the main test. On real photos v4 accepts too few, which is why we built the five-reading rule. The tests differ, so compare the two systems inside a row, not one row with another.
 
 ![Pramaan landing page and four-layer architecture walkthrough](docs/screenshots/workspace/home_1440.png)
 
@@ -183,9 +184,9 @@ We also tested on real photographed grocery invoices and pharmacy bills from two
 |---|---:|---:|---:|
 | Plain Patram | 164 | 14 | 91.5% |
 | Pramaan v4 | 48 | 2 | 95.8% |
-<!-- five-reading-row -->
+| **Pramaan, five readings** | **162** | **1** | **99.4%** |
 
-**v4 is too cautious here.** It made fewer mistakes but accepted only 23% of the photos. <!-- five-reading-text -->A new rule that compares five readings accepted 67 of 94 practice photos with 1 wrong, against 69 with 7 wrong for plain Patram. Its test on these 209 photos is still running, and we will report it either way.<!-- /five-reading-text --> The answers were made by Claude, and the project owner checked 20 of all 303. [Method, limits and sources](docs/results/INDIAN_INVOICES.md).
+**v4 is too cautious here.** It made fewer mistakes but accepted only 23% of the photos. So we chose a second rule on 94 other photos and locked it. It accepts an amount when at least three of five readings agree and the amount in words does not disagree. Scored once on these 209 photos, it accepted almost as many as plain Patram, 162 against 164, with 1 wrong instead of 14 (exact p = 0.0002). The answers were made by Claude, and the project owner checked 20 of all 303. [Method, limits and sources](docs/results/INDIAN_INVOICES.md).
 
 ## Hidden instructions
 
@@ -228,7 +229,7 @@ Two of Patram's four errors were the cash handed over instead of the total. All 
 - **The final risk threshold added nothing measurable.** Arithmetic and the extra reads did the work.
 - **International formats and missing currency.** Coverage is 62.2% on international pages against 78.7% on Indian ones. Six international accepts had the right number but no currency code.
 - **It is slower.** Mean model time on an L4 rose from 3.3 to 25.0 seconds per Indian page, and from 2.0 to 12.8 per international page.
-- **Untested documents.** The main result is synthetic and its labels come from the generator, not from an independent human check. Those invoices have no TDS or round-off rows. On real Indian photos v4 accepts too few pages. We have no separate result for handwriting or regional scripts.
+- **Untested documents.** The main result is synthetic and its labels come from the generator, not from an independent human check. Those invoices have no TDS or round-off rows. On real Indian photos v4 accepts too few pages. The five-reading rule fixes that in our test, but it covers only grocery and pharmacy bills and needs three more reads, 49.7 seconds per photo on an L4. We have no separate result for handwriting or regional scripts.
 
 <!-- prospective -->
 ## A planned test on new pages

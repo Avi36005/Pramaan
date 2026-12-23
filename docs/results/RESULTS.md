@@ -107,11 +107,9 @@ These numbers count fields, not pages. [Method, ablations and limits](FIELDS20.m
 |---|---:|---:|---:|---:|---|
 | Plain Patram | 164 | 14 | 1 | 44 | 91.5% (86.2–94.8) |
 | Pramaan v4 | 48 | 2 | 144 | 17 | 95.8% (86.0–98.8) |
+| Pramaan, five readings | 162 | 1 | 28 | 19 | 99.4% (96.6–99.9) |
 
-v4 made fewer mistakes mainly because it accepted far fewer pages: 23% against 78%. That is too few to be useful on real photos. We then chose a newer rule, which compares five readings, on 94 other photos.
-
-<!-- five-reading-result -->
-The test of the five-reading rule is still running.
+v4 made fewer mistakes mainly because it accepted far fewer pages: 23% against 78%. That is too few to be useful on real photos. We then chose a newer rule, which compares five readings, on 94 other photos and locked it. On this test it accepted almost as many photos as plain Patram, with 13 fewer wrong amounts (exact p = 0.0002).
 
 [Method, labels and limits](INDIAN_INVOICES.md).
 

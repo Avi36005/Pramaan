@@ -22,3 +22,9 @@ Scorer fixed before any answer was looked at: score.py sha256 d62e1b770c172a571b
 
 ## Owner check (23 Dec 2026, about 09:55 IST), before Result B
 The owner looked at the 20 invoices in CHECK_20.html (13 test, 7 practice) and confirmed all 20 answers. No answer changed. The other 283 answers have been checked by Claude only.
+
+## Result B: the five-reading rule (23 Dec 2026, about 11:54 IST)
+209 of 209 test photos read on one Colab L4; 2 of 627 replies failed and count as unreadable. Rule, scorer, answers and split matched their locked hashes. Scored once (score5_test.json sha256 e3fb4fd4f0c1cdbabc9137e0df3137d6202e06d157f71e6cecd5a9dda043302c).
+- Plain Patram 164 accepted, 14 wrong. Pramaan v4 48 accepted, 2 wrong. Five readings 162 accepted, 1 wrong (99.4%, 95% interval 96.6 to 99.9), 28 for review, 19 no answer.
+- Only plain Patram wrong: 13. Only five readings wrong: 0. Exact p = 0.0002.
+- Before scoring, a second privacy check found details missed on 12 of the 303 covered photos. The photos used in the test were not changed.

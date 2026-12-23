@@ -8,7 +8,7 @@ Run everything from the repository root.
 | Recount receipts and planted notes | `python scripts/audit/recompute.py` | No |
 | Recount the planned new test | `python scripts/v5/check_prospective.py` | No |
 | Score the 20 fields | `python scripts/fields/score.py READS GOLD` | No |
-| Score the real Indian photos | `python scripts/indian/score.py results/indian/practice.jsonl` | No |
+| Score the real Indian photos | `python scripts/indian/score.py results/indian/test.jsonl` | No |
 | **Try my own invoices, 20 fields and a report** | `python scripts/try_it.py path/to/invoices` | Yes |
 | Run frozen v4 only on a folder | `python scripts/run_on_folder.py path/to/pages --backend cuda` | Yes |
 | Serve the app with a local reader | `python scripts/serve_dashboard.py` | For uploads |

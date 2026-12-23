@@ -8,6 +8,7 @@ import { headline } from "./projection";
 import "./landing.css";
 import { Stack } from "./Stack";
 import fields from "./fields20.json";
+const real = fields.indian as unknown as Record<string, { pages: number; accepted: number; wrong: number }>;
 import { Count, useReveal } from "./motion";
 
 export function Brand() {
@@ -100,6 +101,11 @@ export function Landing({ b }: { b: Bundle }) {
         <p><a className="next" href="#impact">Estimate the effect on your team →</a></p>
       </section>
       <PhotocopySlider b={b}/>
+      {real["five readings|all"] && <section className="candidate more">
+        <h2>{real["five readings|all"].pages} real Indian photos. {real["plain Patram|all"].wrong} wrong amounts became {real["five readings|all"].wrong}.</h2>
+        <p>On photographed grocery and pharmacy bills, our five-reading rule accepted {real["five readings|all"].accepted} amounts. Plain Patram accepted {real["plain Patram|all"].accepted}. The rule was locked first and scored once. Our older v4 accepted only {real["Pramaan v4|all"].accepted}, with {real["Pramaan v4|all"].wrong} wrong.</p>
+        <p><a className="next" href="#fields">See the full real-photo result →</a></p>
+      </section>}
       <section className="candidate more">
         <h2>Now 20 GST fields. {fields.score["Plain Patram"].wrong_accepts} wrong values became {fields.score["Pramaan Fields"].wrong_accepts}.</h2>
         <p>On 200 unseen synthetic invoices, Pramaan checks GSTINs, tax, totals, dates, words and bank codes. It still accepted {pct(fields.score["Pramaan Fields"].accepted_share_of_printed)} of the printed values without a person.</p>

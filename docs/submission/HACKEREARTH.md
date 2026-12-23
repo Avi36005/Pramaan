@@ -18,7 +18,7 @@ On 480 synthetic pages from 160 source invoices, plain Patram accepted 424 amoun
 - **Planted notes.** On 40 simple ones, Pramaan accepted 35 correct amounts and no incorrect amounts. On 24 harder ones whose sums also agree, v4 accepted 4 wrong amounts. Plain Patram accepted 10.
 - **Real receipts.** On 95 labelled Indonesian receipts, separate receipt rules accepted 69 with none wrong. Plain Patram accepted 92 with 4 wrong. The difference is not statistically significant (p = 0.125).
 - **Twenty fields.** A second system checks 20 GST invoice fields. On 200 unseen synthetic invoices, plain Patram accepted 95 wrong values of 3,329. Pramaan accepted 2 of 3,054.
-- **Real Indian photos.** On 209 photographed invoices, plain Patram accepted 164 amounts and 14 were wrong. v4 accepted 48 and 2 were wrong, so it sends too many real photos to a person.
+- **Real Indian photos.** On 209 photographed invoices, plain Patram accepted 164 amounts and 14 were wrong. Our five-reading rule, locked before scoring, accepted 162 and 1 was wrong. The older v4 accepted only 48, with 2 wrong.
 
 ### Technology and evidence
 

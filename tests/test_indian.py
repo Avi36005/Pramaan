@@ -31,3 +31,9 @@ def test_published_v4_numbers():
     t = json.loads((D / "v4_test_score.json").read_text())
     p, v = t["plain Patram (B0)"]["all"], t["Pramaan v4 (V3)"]["all"]
     assert (p["pages"], p["accepted"], p["wrong"], v["accepted"], v["wrong"]) == (209, 164, 14, 48, 2)
+
+
+def test_published_five_reading_numbers():
+    s = json.loads((D / "test.score.json").read_text())
+    got = {k: (s[k + "|all"]["accepted"], s[k + "|all"]["wrong"]) for k in ("plain Patram", "Pramaan v4", "five readings")}
+    assert got == {"plain Patram": (164, 14), "Pramaan v4": (48, 2), "five readings": (162, 1)}

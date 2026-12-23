@@ -1,0 +1,156 @@
+{
+ "plain Patram|all": {
+  "pages": 209,
+  "accepted": 164,
+  "wrong": 14,
+  "review": 1,
+  "abstain": 44,
+  "accuracy": 91.5,
+  "interval": [
+   86.2,
+   94.8
+  ]
+ },
+ "plain Patram|grocery": {
+  "pages": 110,
+  "accepted": 72,
+  "wrong": 5,
+  "review": 0,
+  "abstain": 38,
+  "accuracy": 93.1,
+  "interval": [
+   84.8,
+   97.0
+  ]
+ },
+ "plain Patram|pharmacy": {
+  "pages": 99,
+  "accepted": 92,
+  "wrong": 9,
+  "review": 1,
+  "abstain": 6,
+  "accuracy": 90.2,
+  "interval": [
+   82.4,
+   94.8
+  ]
+ },
+ "plain Patram|one per invoice": {
+  "pages": 183,
+  "accepted": 147,
+  "wrong": 12,
+  "review": 1,
+  "abstain": 35,
+  "accuracy": 91.8,
+  "interval": [
+   86.3,
+   95.3
+  ]
+ },
+ "Pramaan v4|all": {
+  "pages": 209,
+  "accepted": 48,
+  "wrong": 2,
+  "review": 144,
+  "abstain": 17,
+  "accuracy": 95.8,
+  "interval": [
+   86.0,
+   98.8
+  ]
+ },
+ "Pramaan v4|grocery": {
+  "pages": 110,
+  "accepted": 30,
+  "wrong": 1,
+  "review": 65,
+  "abstain": 15,
+  "accuracy": 96.7,
+  "interval": [
+   83.3,
+   99.4
+  ]
+ },
+ "Pramaan v4|pharmacy": {
+  "pages": 99,
+  "accepted": 18,
+  "wrong": 1,
+  "review": 79,
+  "abstain": 2,
+  "accuracy": 94.4,
+  "interval": [
+   74.2,
+   99.0
+  ]
+ },
+ "Pramaan v4|one per invoice": {
+  "pages": 183,
+  "accepted": 40,
+  "wrong": 2,
+  "review": 128,
+  "abstain": 15,
+  "accuracy": 95.0,
+  "interval": [
+   83.5,
+   98.6
+  ]
+ },
+ "five readings|all": {
+  "pages": 209,
+  "accepted": 162,
+  "wrong": 1,
+  "review": 28,
+  "abstain": 19,
+  "accuracy": 99.4,
+  "interval": [
+   96.6,
+   99.9
+  ]
+ },
+ "five readings|grocery": {
+  "pages": 110,
+  "accepted": 73,
+  "wrong": 0,
+  "review": 19,
+  "abstain": 18,
+  "accuracy": 100.0,
+  "interval": [
+   95.0,
+   100.0
+  ]
+ },
+ "five readings|pharmacy": {
+  "pages": 99,
+  "accepted": 89,
+  "wrong": 1,
+  "review": 9,
+  "abstain": 1,
+  "accuracy": 98.9,
+  "interval": [
+   93.9,
+   99.8
+  ]
+ },
+ "five readings|one per invoice": {
+  "pages": 183,
+  "accepted": 144,
+  "wrong": 1,
+  "review": 24,
+  "abstain": 15,
+  "accuracy": 99.3,
+  "interval": [
+   96.2,
+   99.9
+  ]
+ },
+ "paired|plain Patram": {
+  "only_other_wrong": 13,
+  "only_five_wrong": 0,
+  "exact_p": 0.000244140625
+ },
+ "paired|Pramaan v4": {
+  "only_other_wrong": 2,
+  "only_five_wrong": 1,
+  "exact_p": 1.0
+ }
+}
