@@ -272,7 +272,7 @@ function App() {
   useEffect(()=>{window.scrollTo(0,0)},[hash]);
   // On a phone the menu scrolls sideways, so keep the open page in view.
   useEffect(()=>{document.querySelector(".rail [aria-current]")?.scrollIntoView({block:"nearest",inline:"center"})},[v,b]);
-  useEffect(()=>{document.title=(heading?heading+" · ":"")+"Pramaan · amount payable, with evidence"},[heading]);
+  useEffect(()=>{document.title=(heading?heading+" · ":"")+"Pramaan by Team Kryptonite"},[heading]);
   if(err) return <div role="alert" className="notice"><p>The recorded results did not load. Check your connection and try again.</p><button onClick={()=>location.reload()}>Try again</button><p className="muted small">{err}</p></div>;
   if(!b) return <p role="status" className="notice muted">Loading recorded evidence…</p>;
   if(!heading) return <Landing b={b}/>;

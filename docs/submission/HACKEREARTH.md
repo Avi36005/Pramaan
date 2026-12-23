@@ -1,6 +1,6 @@
-# Pramaan · Don’t trust the amount. Make the invoice prove it.
+# Pramaan by Team Kryptonite · Don’t trust the amount. Make the invoice prove it.
 
-**Team Kryptonite · Track 3 · Zero silent errors**
+**Track 3 · Zero silent errors**
 
 ### Short description
 

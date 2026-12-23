@@ -24,6 +24,16 @@ from run_on_folder import build_manifest, money_plain, one_bad_page_is_a_review
 WORD = {"accept": "accepted", "review": "send for review", "abstain": "no answer"}
 
 
+CLASH = {"TAX_DOES_NOT_ADD_UP": "the taxes and total do not add up", "BALANCE_DOES_NOT_ADD_UP": "the total, advance, old balance and amount payable do not add up",
+         "BOTH_TAX_TYPES": "it shows both IGST and CGST/SGST", "WORDS_DIFFER_FROM_FIGURES": "the amount in words does not match the figures"}
+
+
+def warnings(fields):
+    """Plain sentences for a conflict in the 20 fields. The amount payable comes from a separate check, so it can still be accepted."""
+    seen = {r for x in fields.values() for r in x["reasons"]}
+    return [text for code, text in CLASH.items() if code in seen]
+
+
 def shown(kind, x):
     return x["raw"] if x["raw"] not in (None, "") else ""
 
@@ -34,11 +44,12 @@ def report(rows, reader):
     for r in rows:
         trs = "".join(f"<tr class={x['status']}><td>{e(k.replace('_', ' '))}<td>{e(str(shown(FIELDS[k], x)))}<td>{WORD[x['status']]}<td>{e(', '.join(x['reasons']).replace('_', ' ').lower())}" for k, x in r["fields"].items())
         out.append(f"<section><h2>{e(r['name'])}</h2><p class=big>Amount payable: <b class={r['status']}>{e(r['value'] or WORD[r['status']])}</b> <small>{e(', '.join(r['why']).replace('_', ' ').lower())}</small></p>"
+                   + (f"<p class=warn><b>Check this invoice by hand:</b> {e('; '.join(warnings(r['fields'])))}. Either the invoice is wrong or a number was misread.</p>" if warnings(r["fields"]) else "")
                    + (f"<p>Five-reading check: <b class={r['five']['status']}>{e(money_plain(r['five']['minor'], None).replace(' (unit unclear)', '') if r['five']['minor'] is not None else WORD[r['five']['status']])}</b> <small>{e(', '.join(r['five']['reasons']).replace('_', ' ').lower())}</small></p>" if r["five"] else "") +
                    f"<div class=g><img src='data:image/jpeg;base64,{r['img']}' alt='page'><table><tr><th>Field<th>Patram read<th>Decision<th>Why</tr>{trs}</table></div></section>")
     return ("<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content='width=device-width'><title>Pramaan report</title><style>body{font:15px system-ui;margin:24px;color:#111}section{border-top:1px solid #ccc;padding:16px 0}"
             ".g{display:flex;flex-wrap:wrap;gap:20px}img{width:420px;max-width:100%;align-self:flex-start;border:1px solid #ccc}table{border-collapse:collapse;flex:1 1 320px;min-width:0;max-width:100%}td{overflow-wrap:anywhere}@media(max-width:600px){body{margin:12px}td,th{padding:4px;font-size:13px}}td,th{text-align:left;padding:5px 9px;border-bottom:1px solid #ddd}"
-            ".accept td:nth-child(3),b.accept{color:#17663a}.review td:nth-child(3),b.review{color:#9a4a00}.abstain td:nth-child(3),b.abstain{color:#555}.big{font-size:20px}</style>"
+            ".accept td:nth-child(3),b.accept{color:#17663a}.review td:nth-child(3),b.review{color:#9a4a00}.abstain td:nth-child(3),b.abstain{color:#555}.big{font-size:20px}.warn{background:#fff4e0;border-left:4px solid #9a4a00;padding:8px 12px}</style>"
             f"<h1>Pramaan report</h1><p>Read by Patram 1.5 ({e(reader.kind)}). Values marked <b>send for review</b> need a person. The 20 fields are newer than the frozen payable-amount check.</p>" + "".join(out) + "</html>")
 
 
@@ -72,7 +83,7 @@ def main(argv=None, reader=None):
             val = "" if d["minor"] is None else format_inr(d["minor"]) if d.get("unit") == "INR" else money_plain(d["minor"], d.get("unit"))
             rows.append({"name": names[r["id"]], "status": d["status"], "value": val, "why": d["reason_codes"], "fields": x, "five": five, "img": img})
             n = [sum(q["status"] == s for q in x.values()) for s in WORD]
-            print(f"{names[r['id']][:36]:36} payable: {val or WORD[d['status']]:18}" + (f" 20 fields: {n[0]} accepted, {n[1]} for review, {n[2]} not found" if x else ""), flush=True)
+            print(f"{names[r['id']][:36]:36} payable: {val or WORD[d['status']]:18}" + (f" 20 fields: {n[0]} accepted, {n[1]} for review, {n[2]} not found" if x else "") + "".join(f"\n{'':36} CHECK BY HAND: {w}" for w in warnings(x)), flush=True)
     (base / "report.html").write_text(report(rows, reader), encoding="utf-8"); print("Report:", base / "report.html"); return 0
 
 

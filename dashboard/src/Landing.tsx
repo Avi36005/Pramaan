@@ -50,7 +50,7 @@ export function Landing({ b }: { b: Bundle }) {
     <main>
       <section className="intro">
         <div className="pitch">
-          <div className="eyebrow"><i/>Patram Innovision &nbsp; / &nbsp; Track 03</div>
+          <div className="eyebrow"><i/>Team Kryptonite &nbsp; / &nbsp; Track 3</div>
           <h1>Three reads agreed. All three were <em>wrong.<svg className="swash" viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 8C70 2 190 1 297 6"/></svg></em></h1>
           <p className="tagline">Don’t trust the amount. Make the invoice prove it.</p>
           <p>On one photocopied test invoice, Patram 1.5 read ₹6,84,471 as ₹8,84,471 three times. That is <b>₹2,00,000 too high</b>. Pramaan ran one more check, found the conflict and sent it to a person.</p>
@@ -132,6 +132,6 @@ export function Landing({ b }: { b: Bundle }) {
         </article>
       </section>
     </main>
-    <footer>Pramaan &nbsp; / &nbsp; BharatGen Patram Innovision Hackathon &nbsp; · &nbsp; Track 3, Zero silent errors</footer>
+    <footer>Pramaan by Team Kryptonite &nbsp; / &nbsp; BharatGen Patram Innovision Hackathon &nbsp; · &nbsp; Track 3, Zero silent errors</footer>
   </div>
 }

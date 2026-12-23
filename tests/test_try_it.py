@@ -34,6 +34,13 @@ def test_folder_to_report(tmp_path):
     page, rows = run(tmp_path, json.dumps(GOOD)); assert len(rows) == 3 and page.count("<section>") == 3 and all(len(r["fields"]) == 20 for r in rows) and "send for review" in page
 
 
+def test_totals_that_do_not_add_up_get_a_plain_warning(tmp_path, capsys):
+    page, _ = run(tmp_path / "ok", json.dumps(GOOD)); assert "by hand" not in page.lower()
+    page, _ = run(tmp_path / "bad", json.dumps({**GOOD, "taxable_value": "1.00"}))
+    assert page.count("taxes and total do not add up") == 3 and "CHECK BY HAND" in capsys.readouterr().out
+    assert set(try_it.CLASH) <= set(__import__("re").findall('"([A-Z_]{8,})"', (ROOT / "src/pramaan/fields.py").read_text()))
+
+
 def test_text_from_an_invoice_cannot_run_in_the_report(tmp_path):
     page, _ = run(tmp_path, json.dumps({**GOOD, "supplier_name": "<script>alert(1)</script><img src=x onerror=alert(1)>"}))
     assert "<script" not in page and "<img src=x" not in page and "&lt;script&gt;" in page

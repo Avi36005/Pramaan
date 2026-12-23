@@ -1,8 +1,8 @@
-# Pramaan
+# Pramaan by Team Kryptonite
 
 ## Don’t trust the amount. Make the invoice prove it.
 
-**Team Kryptonite · BharatGen Patram Innovision Hackathon · Track 3: Zero silent errors**
+**BharatGen Patram Innovision Hackathon · Track 3: Zero silent errors**
 
 **Three reads agreed. All three were wrong.** On one photocopied test invoice, Patram 1.5 read ₹6,84,471 as ₹8,84,471 three times. That is ₹2,00,000 too high. Pramaan ran one more check, found the conflict and sent it to a person.
 
