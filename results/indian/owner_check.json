@@ -1,0 +1,237 @@
+{
+ "what": "The project owner read these photos on 23 December 2026 without seeing the answer key, and typed the final amount in paise. null means no final amount on the page.",
+ "answers": {
+  "g000": {
+   "owner": 6371500,
+   "group": "random"
+  },
+  "g015": {
+   "owner": 446674,
+   "group": "difficult"
+  },
+  "g018": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g023": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g028": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g031": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g033": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g034": {
+   "owner": 1151800,
+   "group": "difficult"
+  },
+  "g039": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g041": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g047": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g048": {
+   "owner": 1416200,
+   "group": "random"
+  },
+  "g049": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g051": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g053": {
+   "owner": 48600,
+   "group": "random"
+  },
+  "g054": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g059": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g061": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g062": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g080": {
+   "owner": 4525200,
+   "group": "difficult"
+  },
+  "g085": {
+   "owner": 239600,
+   "group": "difficult"
+  },
+  "g088": {
+   "owner": 270901,
+   "group": "difficult"
+  },
+  "g090": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g091": {
+   "owner": 2231200,
+   "group": "difficult"
+  },
+  "g092": {
+   "owner": 1550700,
+   "group": "difficult"
+  },
+  "g093": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g098": {
+   "owner": 1550709,
+   "group": "difficult"
+  },
+  "g102": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g108": {
+   "owner": 265100,
+   "group": "random"
+  },
+  "g110": {
+   "owner": 106000,
+   "group": "difficult"
+  },
+  "g117": {
+   "owner": 211800,
+   "group": "difficult"
+  },
+  "g119": {
+   "owner": 258900,
+   "group": "difficult"
+  },
+  "g130": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g139": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g144": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g145": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g147": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g153": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g154": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g157": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "g158": {
+   "owner": 4453600,
+   "group": "random"
+  },
+  "g159": {
+   "owner": 808100,
+   "group": "random"
+  },
+  "g160": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "p015": {
+   "owner": 35300,
+   "group": "random"
+  },
+  "p017": {
+   "owner": 155200,
+   "group": "difficult"
+  },
+  "p029": {
+   "owner": 35500,
+   "group": "random"
+  },
+  "p047": {
+   "owner": 35000,
+   "group": "random"
+  },
+  "p055": {
+   "owner": 25800,
+   "group": "random"
+  },
+  "p072": {
+   "owner": 505500,
+   "group": "difficult"
+  },
+  "p075": {
+   "owner": 156000,
+   "group": "difficult"
+  },
+  "p080": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "p095": {
+   "owner": 37500,
+   "group": "difficult"
+  },
+  "p096": {
+   "owner": 93600,
+   "group": "difficult"
+  },
+  "p097": {
+   "owner": 159800,
+   "group": "difficult"
+  },
+  "p099": {
+   "owner": 100400,
+   "group": "difficult"
+  },
+  "p109": {
+   "owner": null,
+   "group": "difficult"
+  },
+  "p117": {
+   "owner": 64600,
+   "group": "difficult"
+  },
+  "p123": {
+   "owner": 272400,
+   "group": "difficult"
+  }
+ }
+}

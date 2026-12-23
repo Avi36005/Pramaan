@@ -51,12 +51,32 @@ The rule was locked, then scored once on the 209 test photos.
 
 ## Limits
 
-- **Answers.** Claude labelled the photos by a [written rule](../../results/indian/LABEL_RULE.md), before any reading. The project owner then checked 20 of the 303 and confirmed all 20. The rest have had no second check.
+- **Answers.** Claude labelled the photos by a [written rule](../../results/indian/LABEL_RULE.md), before any reading. The project owner has checked 78 of the 303, as described below. The other 225 have had no second check that we count.
 - **Range.** Two sources, grocery and pharmacy only. They do not represent all Indian invoices.
 - **More time.** The rule needs three more Patram reads. They took 49.7 seconds per photo on average on an L4, on top of the first two.
 - **A second try on the same photos.** The five-reading rule was made after we knew v4’s totals here. A new set of real photos would be a stronger test.
 - **One field.** Only the amount payable is scored here. The [20-field test](FIELDS20.md) uses synthetic invoices.
 - **Public data.** We cannot rule out that Patram saw these images in training.
+
+## A person's check of the answers
+
+On 23 December, after scoring, the project owner read 58 test photos with the answer key hidden and typed the final amount. They were 48 difficult photos (every one not already checked where the five-reading rule withheld an amount, or where any of the three systems was wrong) and 10 random others. This adds to 20 checked earlier, 13 of them test photos.
+
+**55 of 58 matched the key**, including all 10 random ones. We kept the key as it was and list the three differences:
+
+| Photo | Our key | Owner | What the page shows |
+|---|---:|---:|---|
+| `g088` | ₹2,709.00 | ₹2,709.01 | Net amount 2,709.01, then a rounded, overprinted 2,709.00. The words say 2,709 |
+| `g098` | ₹15,507.00 | ₹15,507.09 | A pen mark crosses the last digit. The words say 15,507 only |
+| `p080` | ₹603.00 | No amount | The total is outside the picture. The words say 603 |
+
+| Wrong amounts accepted | With our key | With the owner's answers |
+|---|---:|---:|
+| Plain Patram 1.5 | 14 of 164 | 13 of 164 |
+| Pramaan v4 | 2 of 48 | 1 of 48 |
+| **Pramaan, five readings** | **1 of 162** | **1 of 162** |
+
+One limit: a few minutes earlier the owner had clicked quickly through these photos with the key visible, marking all of them right. That pass was too fast to count as a check, so we do not use it, but it means the second reading was not fully blind. [Answers](../../results/indian/owner_check.json) · [Script](../../scripts/indian/check_blind.py)
 
 ## Data and privacy
 
@@ -72,4 +92,5 @@ We turned the photos upright and covered tax numbers, bank details, phone number
 ```sh
 python scripts/indian/score.py results/indian/test.jsonl          # no GPU
 python scripts/indian/score.py results/indian/practice.jsonl
+python scripts/indian/check_blind.py                             # the owner's check
 ```

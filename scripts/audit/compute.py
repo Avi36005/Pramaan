@@ -21,6 +21,8 @@ def summary():
         p["cents"] += round(r["counted_usd"] * 100)
     calls = {}
     for f in sorted(RES.rglob("raw.jsonl")):
+        if "colab_notebook_check" in f.parts:  # ran on Colab, not Modal
+            continue
         for line in f.read_text().splitlines():
             d = json.loads(line)
             # Later versions reuse stored reads, so the same read can sit in two files. Count it once.

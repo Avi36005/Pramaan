@@ -61,7 +61,7 @@ export function Fields() {
         <thead><tr><th>System</th><th>Accepted</th><th>Wrong</th><th>Right when accepted</th><th>95% interval</th><th>Review</th><th>No answer</th></tr></thead>
         <tbody>{([["plain Patram", "Plain Patram"], ["Pramaan v4", "Pramaan v4"], ["five readings", "Pramaan, five readings"]] as const).filter(([k]) => real[k + "|all"]).map(([k, n]) => { const s = real[k + "|all"]; return <tr key={k} className={k === "five readings" ? "main" : undefined}>
           <th scope="row">{n}</th><td>{s.accepted}</td><td>{s.wrong}</td><td>{s.accuracy?.toFixed(1)}%</td><td>{s.interval?.map(x => x.toFixed(1) + "%").join(" to ")}</td><td>{s.review}</td><td>{s.abstain}</td></tr>; })}</tbody></table></div>
-      <p className="muted small">The answers were made by Claude before any reading. The project owner checked 20 of all 303.{real["five readings|all"] && " We chose the five-reading rule on 94 other photos, after seeing v4’s totals here but no single page."}</p>
+      <p className="muted small">The answers were made by Claude before any reading. The project owner checked 78 of all 303, including 58 with the answers hidden: 55 matched. Scored with those answers instead, five readings still has 1 wrong of 162.{real["five readings|all"] && " We chose the five-reading rule on 94 other photos, after seeing v4’s totals here but no single page."}</p>
       <p><a href={repo + "docs/results/INDIAN_INVOICES.md"}>Method, limits and data sources ↗</a></p>
     </section>}
     <section className="block">

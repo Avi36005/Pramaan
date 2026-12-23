@@ -263,7 +263,7 @@ We also tested on real photographed grocery invoices and pharmacy bills from two
 | Grocery invoices, 110 photos | 5 of 72 | 0 of 73 |
 | Pharmacy bills, 99 photos | 9 of 92 | 1 of 89 |
 
-**v4 is too cautious here.** It made fewer mistakes but accepted only 23% of the photos. So we chose a second rule on 94 other photos and locked it. It accepts an amount when at least three of five readings agree and the amount in words does not disagree. Scored once on these 209 photos, it accepted almost as many as plain Patram, 162 against 164, with 1 wrong instead of 14 (exact p = 0.0002). The answers were made by Claude, and the project owner checked 20 of all 303. [Method, limits and sources](docs/results/INDIAN_INVOICES.md).
+**v4 is too cautious here.** It made fewer mistakes but accepted only 23% of the photos. So we chose a second rule on 94 other photos and locked it. It accepts an amount when at least three of five readings agree and the amount in words does not disagree. Scored once on these 209 photos, it accepted almost as many as plain Patram, 162 against 164, with 1 wrong instead of 14 (exact p = 0.0002). The answers were made by Claude, and the project owner checked 78 of all 303. In 58 of those the key was hidden: 55 matched, and [with the owner’s answers](docs/results/INDIAN_INVOICES.md#a-persons-check-of-the-answers) the result is still 1 wrong of 162. [Method, limits and sources](docs/results/INDIAN_INVOICES.md).
 
 ## Hidden instructions
 

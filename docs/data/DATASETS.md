@@ -245,7 +245,7 @@ All sets below were read with Patram 1.5, revision `02bef1fe7f87` unless noted. 
 | Document and task | **Real** photographed invoices and bills, amount payable |
 | Role | Test on real photos. Practice pages were used to choose the newer five-reading rule |
 | Status | Split, labels and scorer fixed before Patram read a page. [Result](../results/INDIAN_INVOICES.md) |
-| Limits | We made the labels, and the project owner checked 20 of the 303. Some suppliers appear in both parts. Tax, bank and contact details were covered first. The images are not stored here. The data is public, so Patram may have seen it |
+| Limits | We made the labels, and the project owner checked 78 of the 303. Some suppliers appear in both parts. Tax, bank and contact details were covered first. The images are not stored here. The data is public, so Patram may have seen it |
 
 ### 20-field invoices
 
