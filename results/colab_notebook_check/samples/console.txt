@@ -1,0 +1,22 @@
+[colab] Parsing notebook 'run3.ipynb'...
+[colab] Executing cell 1/5 - 1. Check the GPU...
+NVIDIA L4  23034 MiB
+[colab] Executing cell 2/5 - 2. Install Pramaan in its own environment (a few minutes)...
+/content/Pramaan
+installed
+[colab] Executing cell 3/5 - 3. Download the pinned Patram 1.5 weights (about 16 GB)...
+ready
+[colab] Executing cell 4/5 - 4. Upload invoices and read them (cancel the upload to use our samples)...
+No upload, so reading our three sample pages
+Reader: patram-cuda | CUDA available: NVIDIA L4
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+1-clean-advance.png                  payable: 273,408.00 (unit unclear) 20 fields: 18 accepted, 0 for review, 2 not found
+2-wrong-total.png                    payable: 1,417,270.00 (unit unclear) 20 fields: 12 accepted, 5 for review, 3 not found
+                                     CHECK BY HAND: the taxes and total do not add up
+3-phone-photo.png                    payable: 513,350.00 (unit unclear) 20 fields: 17 accepted, 0 for review, 3 not found
+Report: /content/Pramaan/runs/try-20261223T113935/report.html
+[colab] Executing cell 5/5 - 5. See each page beside every decision and its reason...
+runs/try-20261223T113935/report.html

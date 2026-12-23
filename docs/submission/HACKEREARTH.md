@@ -24,7 +24,7 @@ On 480 synthetic pages from 160 source invoices, plain Patram accepted 424 amoun
 
 BharatGen Patram1.5-7B, PyTorch, Transformers, Python, React, TypeScript, FastAPI and SQLite. Recorded inference ran on NVIDIA L4 GPUs, through Modal and Colab. No other model reads documents. Claude Code and Codex assisted development.
 
-Run `python scripts/reproduce.py` after installing the CPU requirements; it needs no GPU or account. With a GPU and access to the weights, run `python scripts/run_on_folder.py path/to/pages --backend cuda` on your own files. That command was checked on an L4 on 22 December 2026 ([record](../../results/gpu_folder_check/)). The full 480-page `evaluate.py` run has not been repeated on local CUDA.
+Run `python scripts/reproduce.py` after installing the CPU requirements; it needs no GPU or account. With a GPU and access to the weights, run `python scripts/run_on_folder.py path/to/pages --backend cuda` on your own files. That command was checked on an L4 on 22 December 2026 ([record](../../results/gpu_folder_check/)). The Colab notebook ran from start to finish on a Colab L4 on 23 December, with made-up invoices ([record](../../results/colab_notebook_check/README.md)). The full 480-page `evaluate.py` run has not been repeated on local CUDA.
 
 ### Links
 

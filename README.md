@@ -379,7 +379,7 @@ Open **Pramaan.html** directly. Choose **Try the challenge** and enter a number,
 
 ## Try your own invoice
 
-**In a browser:** [open the notebook in Colab](https://colab.research.google.com/github/Avi36005/Pramaan/blob/main/notebooks/try_your_invoice.ipynb), choose an L4 or A100 GPU, upload pages and read the decision with its reasons. First [accept the Patram 1.5 terms](docs/guides/INSTALL.md#access-to-patram-15) and save a Hugging Face read token as the Colab secret `HF_TOKEN`. We have not run this notebook inside Colab; its commands were checked on a separate L4 machine.
+**In a browser:** [open the notebook in Colab](https://colab.research.google.com/github/Avi36005/Pramaan/blob/main/notebooks/try_your_invoice.ipynb), choose an L4 or A100 GPU, and choose **Run all**. You get the amount payable and 20 more fields, each with its reason, beside a picture of the page. No invoice at hand? Cancel the upload and it reads three sample pages. First [accept the Patram 1.5 terms](docs/guides/INSTALL.md#access-to-patram-15) and save a Hugging Face read token as the Colab secret `HF_TOKEN`. We ran every step on a Colab L4 on 23 December, with made-up invoices only ([what we ran and what we did not](results/colab_notebook_check/README.md)).
 
 **On a machine with a 24 GB NVIDIA GPU:** after the [GPU setup](docs/guides/INSTALL.md#fresh-inference), put invoices (PDF, PNG, JPEG, WebP, TIFF or HEIC) in a folder and run
 
@@ -437,7 +437,7 @@ The tests cover money parsing, arithmetic, routing, file intake, the upload serv
 | [`src/pramaan/`](src/pramaan/) | The product: reader, checks, decisions, scoring |
 | [`scripts/`](scripts/README.md) | Commands to try, reproduce, score and build |
 | [`dashboard/`](dashboard/) | The live web app |
-| [`notebooks/`](notebooks/) | Colab and Kaggle notebooks for your own invoices |
+| [`notebooks/`](notebooks/) | Colab notebook, run on a Colab L4, and a Kaggle notebook, not run yet |
 | [`data/built/`](data/built/) | Synthetic test pages and answers |
 | [`prompts/`](prompts/), [`policies/`](policies/), [`configs/`](configs/) | The exact questions, thresholds and settings, locked by hash |
 | [`tests/`](tests/) | The automated tests |
