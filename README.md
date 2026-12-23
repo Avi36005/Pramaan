@@ -8,7 +8,26 @@
 
 An invoice total can be right and still be the wrong amount to pay. An advance lowers it. An old balance raises it. Pramaan reads one invoice page with **Patram 1.5**, checks the printed arithmetic, and then **accepts** the amount payable now, **sends it for review**, or **abstains**. It never approves an invoice or moves money.
 
-**[Live demo](https://pramaan-track3-avi36005.web.app)** · [Two-page report](docs/WRITEUP.pdf) · Video: coming · [All results](docs/results/RESULTS.md) · [Try your own invoice](#try-your-own-invoice) · [Reproduce](#check-the-main-results)
+**[Live demo](https://pramaan-track3-avi36005.web.app)** · [Two-page report](docs/WRITEUP.pdf) · Video: coming · [All results](docs/results/RESULTS.md) · [Guardrails](#guardrails) · [Try your own invoice](#try-your-own-invoice) · [Reproduce](#check-the-main-results)
+
+## Contents
+
+| Understand it | Check the evidence | Use it |
+|---|---|---|
+| [The problem](#the-problem) | [Every result at a glance](#every-result-at-a-glance) | [Check the main results](#check-the-main-results) |
+| [One invoice, step by step](#one-invoice-step-by-step) | [Main result](#the-result) and [by population](#results-by-population) | [Try the demo](#try-the-demo) |
+| [How it works](#how-it-works) | [Planned test on new pages](#a-planned-test-on-new-pages) | [Try your own invoice](#try-your-own-invoice) |
+| [Guardrails](#guardrails) | [20 GST fields](#twenty-gst-fields) | [Code map](#code-map) |
+| [How Patram 1.5 is used](#how-patram-15-is-used) | [Real Indian photos](#real-indian-invoice-photos) and [receipts](#real-receipts) | [Tests](#tests) |
+| [Who it helps](#who-it-helps) | [Hidden instructions](#hidden-instructions) | [Repository folders](#what-is-in-this-repository) |
+| [Words we use](#words-we-use) | [What still fails](#what-still-fails) | [Data and licences](#evidence-and-reuse) |
+| [Version history](#version-history) | [GPU, time and cost](#gpu-time-and-cost) | [What comes next](#what-comes-next) |
+
+## The problem
+
+A **silent error** is a wrong value that the system gives with full confidence. Nobody is warned, so nobody checks. In accounts work it can become a wrong payment.
+
+Track 3 asks for zero silent errors. Asking the model to be careful was not enough: our baseline question already allows UNKNOWN and CONFLICT, and plain Patram still accepted 66 wrong amounts on 480 pages. So Pramaan does not ask the model whether it is sure. It asks the **invoice** to prove the amount.
 
 ## Every result at a glance
 
@@ -54,6 +73,20 @@ These are two different populations added together, so the [separate tables](#re
 
 Plain Patram means one direct question per page, accepting any amount that parses. The [question](prompts/B0_payable_now.v1.txt) already tells it to answer UNKNOWN or CONFLICT when that applies, and to treat page instructions as text. Asking was not enough. One caveat: our parser rejects amounts written like `84 616,88 €`, which held back 19 international baseline answers, 15 right and 4 wrong. Accepting them would give plain Patram 443 accepts, 70 of them wrong ([audit](docs/audits/EVALUATION_AUDIT.md)). [Chart data](docs/v5/recorded-report.json).
 
+## One invoice, step by step
+
+This is test page `3e940d4e338e`, the photocopy on our landing page. The amount printed on the page is ₹6,84,471.16.
+
+| Step | What happened |
+|---|---|
+| Direct question | Patram read ₹8,84,471.16. The first 6 became an 8 |
+| Structured rows | The same wrong amount |
+| Second look at the whole page | The same wrong amount |
+| Summary read | ₹6,84,471.16, which does not match |
+| **Decision** | **Sent for review.** The clerk sees the candidates and the reason |
+
+Three matching reads would have been enough for a simple vote. They were all wrong. The last read was right, but Pramaan cannot know which read to trust. So it accepts neither, shows both amounts and asks a person. [Full case study](docs/results/SUBGROUPS.md).
+
 ## Who it helps
 
 Indian small businesses and accounts teams who pay supplier invoices. The amount payable now belongs to the payment step. The purchase entry still uses the invoice’s own total and GST, and an old balance still has to be matched to the ledger. These are the cases Pramaan is built around:
@@ -94,6 +127,29 @@ flowchart LR
     D --> H[Send for review]
     D --> N[Abstain]
 ```
+
+### Guardrails
+
+| Guardrail | What Pramaan does | Where |
+|---|---|---|
+| **Conflict goes to a person** | If the sums, the reads or two printed amounts disagree, the page is sent for review | [`verify.py`](src/pramaan/verify.py), [`policy.py`](src/pramaan/policy.py) |
+| **No guessing** | If no amount is printed, it abstains. A review or abstain carries no value | [`schemas.py`](src/pramaan/schemas.py) |
+| **Page text is data** | Patram is told not to follow instructions printed on the page, and the arithmetic must still agree. This lowers the risk but does not remove it: [4 of 24 hard notes got through](#hidden-instructions) | [`prompts/`](prompts/) |
+| **No payments** | It accepts one extracted value. It never approves an invoice or moves money | Whole system |
+| **Exact money** | Amounts are stored as whole paise or cents, and code does the sums, not the model | [`money.py`](src/pramaan/money.py) |
+| **Errors are not hidden** | A damaged page or failed read goes to review with the reason | [`pipeline.py`](src/pramaan/pipeline.py) |
+| **No quiet replacement** | Without a GPU the command stops. It never uses another model | [`readers/`](src/pramaan/readers/) |
+| **Rules locked before scoring** | Prompts, thresholds and test files are fixed by hash | [`FROZEN.sha256`](docs/FROZEN.sha256) |
+
+### Three systems, one idea
+
+| System | Checks | Accepts a value when | Status |
+|---|---|---|---|
+| **Pramaan v4** | Amount payable | The printed arithmetic and the extra reads support it, and the risk score is not above 0.55 | Frozen main system |
+| **20 GST fields** | Names, GSTINs, dates, tax, totals, bank code | A second read matches, or something printed on the page proves it | Separate system, locked before its test |
+| **Five readings** | Amount payable on real photos | At least 3 of 5 readings agree and the amount in words does not disagree | Separate rule, locked before its scoring |
+
+They are reported separately. No result from one is used to improve the number of another.
 
 ### How Patram 1.5 is used
 
@@ -172,6 +228,22 @@ The amount payable is not the only field that can be wrong. A second system chec
 | Accuracy among accepted values | 97.15% | **99.94%** |
 | Printed values accepted without a person | 100% | 91.9% |
 
+| Group | The 20 fields |
+|---|---|
+| Parties | Supplier name, supplier GSTIN, buyer name, buyer GSTIN |
+| Invoice | Invoice number, invoice date, due date, PO number, place of supply |
+| Tax | Taxable value, CGST, SGST, IGST, round-off |
+| Amounts | Invoice total, amount in words, advance paid, previous balance, amount payable |
+| Bank | IFSC |
+
+**Where plain Patram went wrong:** bank IFSC 31, buyer GSTIN 25, supplier GSTIN 22, amount payable 9, advance paid 5, PO number 2, round-off 1. Pramaan’s only 2 errors are both PO numbers.
+
+| Remove one part | Wrong accepted | Values accepted |
+|---|---:|---:|
+| Nothing removed | **2** | 3,054 |
+| No second reads | 6 | 3,061 |
+| No printed checks | 33 | 3,208 |
+
 ![On a test invoice with a planted note, plain Patram accepted 3,683 instead of 5,19,980 and Pramaan sent it for review](docs/screenshots/workspace/fields_1440.png)
 
 The rules were locked before the test was opened, the test used layouts not seen in practice, and it was scored once. Both mistakes are the same kind: a state name accepted as a PO number on a page that prints none. Without the printed checks the 2 becomes 33. [Every field, limits and scoring command](docs/results/FIELDS20.md) · [see four pages in the app](https://pramaan-track3-avi36005.web.app/#fields).
@@ -185,6 +257,11 @@ We also tested on real photographed grocery invoices and pharmacy bills from two
 | Plain Patram | 164 | 14 | 91.5% |
 | Pramaan v4 | 48 | 2 | 95.8% |
 | **Pramaan, five readings** | **162** | **1** | **99.4%** |
+
+| By source | Plain Patram, wrong of accepted | Five readings, wrong of accepted |
+|---|---:|---:|
+| Grocery invoices, 110 photos | 5 of 72 | 0 of 73 |
+| Pharmacy bills, 99 photos | 9 of 92 | 1 of 89 |
 
 **v4 is too cautious here.** It made fewer mistakes but accepted only 23% of the photos. So we chose a second rule on 94 other photos and locked it. It accepts an amount when at least three of five readings agree and the amount in words does not disagree. Scored once on these 209 photos, it accepted almost as many as plain Patram, 162 against 164, with 1 wrong instead of 14 (exact p = 0.0002). The answers were made by Claude, and the project owner checked 20 of all 303. [Method, limits and sources](docs/results/INDIAN_INVOICES.md).
 
@@ -245,6 +322,39 @@ The locked [v5 rules](docs/v5/README.md) hold negative and blank amounts for rev
 **v4 held up.** **v5 missed its goal** of raising coverage without adding a wrong accept. It released 49 more correct answers and one wrong one: Patram read a 6 as an 8 in both the total and the amount due, and v5 overrode the tax sum that had caught it. v4 therefore stays the main system. The content is new, but the layout families are known. [Result by population](docs/v5/README.md#prospective-result). Recount it with `python scripts/v5/check_prospective.py`.
 <!-- /prospective -->
 
+## Version history
+
+We kept every version, including the ones that did not work.
+
+| Version | What changed | Tested on | Plain Patram, wrong of accepted | Pramaan, wrong of accepted | Outcome |
+|---|---|---|---:|---:|---|
+| v1 | Direct and structured reads, arithmetic, an audit read, a risk threshold | 100 public invoice totals | 0 of 91 | 0 of 15 | Too strict |
+| v2 | Parser fixes for currencies and decimal commas | 300 Indian pages | 30 of 282 | 1 of 252 | Its one error led to v4 |
+| v3 | Image-quality risk and a targeted reread | The same 300 pages | 30 of 282 | 2 of 254 | Worse than v2 |
+| **v4** | A summary read when the amount is still unchecked | 480 new pages | 66 of 424 | **1 of 348** | **Main system** |
+| v5 | Rules that release more pages | 769 new pages | 101 of 656 | 2 of 603 | Not adopted: v4 made 1 error there |
+
+The rows use different pages. Compare the two systems inside a row, not one version with another. [Every number and caveat](docs/results/RESULTS.md).
+
+## GPU, time and cost
+
+| Item | Value |
+|---|---|
+| Model | [Patram 1.5 7B](https://huggingface.co/bharatgenai/Patram1.5-7B), official weights at revision `02bef1fe7f87`. No training or fine-tuning |
+| GPU | One NVIDIA L4 with 24 GB, on Modal for v1 to v5 and on Google Colab for the 20 fields and Indian photos |
+| Peak GPU memory | 16.8 GB in the Modal runs |
+| Modal work | 51 jobs, 15.6 hours, including failed and partial jobs |
+| Modal cost | $22.37 counted by our spending guard, which rounds up. This is not the bill |
+| Colab work | 280 pages for the 20 fields and 303 Indian photos. We state no cost |
+| Checking, scoring and the website | No GPU |
+
+| Mean model time per page on an L4 | Plain Patram | Pramaan v4 |
+|---|---:|---:|
+| Indian pages | 3.3 s | 25.0 s |
+| International pages | 2.0 s | 12.8 s |
+
+Pramaan needs more time because it reads a page 3 to 4 times on average. This may differ on larger GPUs, which we have not tested. [Every job, its time and its cost](docs/results/COMPUTE.md).
+
 ## What comes next
 
 1. Require a second read even when the sums match, to close the dictated-JSON attack. This is not tested yet.
@@ -285,6 +395,39 @@ We checked this command twice on an NVIDIA L4 on 22 December, in clean Linux con
 
 Please use invented or public documents. Without a GPU the command stops with exit code 3 and never falls back to another reader. To repeat the full 480-page inference, run `python evaluate.py --config configs/v4_fresh.yaml --backend cuda --fresh`.
 
+## Code map
+
+| File | Job |
+|---|---|
+| [`intake.py`](src/pramaan/intake.py), [`render.py`](src/pramaan/render.py) | Check the file, turn a PDF or photo into pixels |
+| [`readers/patram.py`](src/pramaan/readers/patram.py) | Run Patram 1.5 on a local CUDA GPU |
+| [`parse.py`](src/pramaan/parse.py), [`money.py`](src/pramaan/money.py) | Turn the reply into rows and exact amounts |
+| [`verify.py`](src/pramaan/verify.py) | Check totals, tax, advances and old balances |
+| [`policy.py`](src/pramaan/policy.py) | Risk score and the frozen threshold |
+| [`pipeline.py`](src/pramaan/pipeline.py) | Choose the next read and make the final decision |
+| [`fields.py`](src/pramaan/fields.py) | The 20 GST fields |
+| [`five_reads.py`](src/pramaan/five_reads.py) | The five-reading rule for real photos |
+| [`score.py`](src/pramaan/score.py) | Score saved decisions against the answers |
+| [`app/api.py`](src/pramaan/app/api.py) | The local review server |
+
+## Tests
+
+```sh
+python -m pytest -q
+```
+
+The tests cover money parsing, arithmetic, routing, file intake, the upload server, the 20 fields, the five-reading rule and the published results. They also check that the frozen files have not changed. No GPU is needed. Tests that need a private kit, a built dashboard or a machine without PyTorch skip when that is missing.
+
+**App check on 23 December 2026.** Recorded Patram reads stood in for the GPU here, so this tests the app, not new readings.
+
+| Check | Tried | Failed |
+|---|---:|---:|
+| Upload all 480 test pages to the local server as PNG, TIFF and WebP, and compare each decision with the frozen one | 1,440 | 0 |
+| Broken, empty, oversized and wrong-type files, each refused with a reason | 10 | 0 |
+| Open all 480 recorded pages on the live site and compare the decision shown | 480 | 0 |
+| Click buttons, links and menus on the live site, desktop and phone width | 330 | 0 |
+
+
 ## What is in this repository
 
 | Folder | What you will find |
@@ -299,6 +442,20 @@ Please use invented or public documents. Without a GPU the command stops with ex
 | [`prompts/`](prompts/), [`policies/`](policies/), [`configs/`](configs/) | The exact questions, thresholds and settings, locked by hash |
 | [`tests/`](tests/) | The automated tests |
 | [`web/`](web/) | An earlier local review screen, kept because the frozen code refers to it |
+
+## Words we use
+
+| Word | Meaning |
+|---|---|
+| Plain Patram | One direct question per page, accepting any amount that parses |
+| Accept | The value passed the checks. It is not payment approval |
+| Send for review | Something conflicts. A person decides |
+| Abstain | The page does not show a usable value, so no answer is given |
+| Wrong accept, silent error | A wrong value accepted with no warning |
+| Coverage | The share of pages accepted without a person |
+| Synthetic | An invoice we made, with invented companies and known answers |
+| Practice and test | Practice pages help choose the rules. Test pages are only for scoring |
+| Frozen, locked | Fixed by hash before the test, and not changed after |
 
 ## Evidence and reuse
 

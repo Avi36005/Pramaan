@@ -53,7 +53,7 @@ The rule was locked, then scored once on the 209 test photos.
 
 - **Answers.** Claude labelled the photos by a [written rule](../../results/indian/LABEL_RULE.md), before any reading. The project owner then checked 20 of the 303 and confirmed all 20. The rest have had no second check.
 - **Range.** Two sources, grocery and pharmacy only. They do not represent all Indian invoices.
-- **Slower.** The rule needs three more Patram reads. They took 49.7 seconds per photo on average on an L4, on top of the first two.
+- **More time.** The rule needs three more Patram reads. They took 49.7 seconds per photo on average on an L4, on top of the first two.
 - **A second try on the same photos.** The five-reading rule was made after we knew v4’s totals here. A new set of real photos would be a stronger test.
 - **One field.** Only the amount payable is scored here. The [20-field test](FIELDS20.md) uses synthetic invoices.
 - **Public data.** We cannot rule out that Patram saw these images in training.
