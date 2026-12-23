@@ -8,7 +8,7 @@
 
 An invoice total can be right and still be the wrong amount to pay. An advance lowers it. An old balance raises it. Pramaan reads one invoice page with **Patram 1.5**, checks the printed arithmetic, and then **accepts** the amount payable now, **sends it for review**, or **abstains**. It never approves an invoice or moves money.
 
-**[Live demo](https://pramaan-track3-avi36005.web.app)** ([mirror](https://avi36005.github.io/Pramaan/)) · [Two-page report](docs/WRITEUP.pdf) · Video: coming · [All results](docs/results/RESULTS.md) · [Try your own invoice](#try-your-own-invoice) · [Reproduce](#check-the-main-results)
+**[Live demo](https://pramaan-track3-avi36005.web.app)** · [Two-page report](docs/WRITEUP.pdf) · Video: coming · [All results](docs/results/RESULTS.md) · [Try your own invoice](#try-your-own-invoice) · [Reproduce](#check-the-main-results)
 
 ## Every result at a glance
 

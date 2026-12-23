@@ -64,5 +64,5 @@ The rows use different pages, so compare the two systems inside a row, not one v
 | Patram 1.5 reads, v1 to v5 | Modal, NVIDIA L4 | Yes |
 | Patram 1.5 reads, 20 fields and Indian photos | Colab, NVIDIA L4 | Yes |
 | Arithmetic, routing, scoring, replay | A laptop CPU | No |
-| Website | Static files on Firebase Hosting and GitHub Pages | No |
+| Website | Static files on Google Cloud, through Firebase Hosting | No |
 | Reading a new invoice | [Your own GPU or Colab](../../README.md#try-your-own-invoice). The public site only replays recorded reads | Yes |

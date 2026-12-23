@@ -29,6 +29,6 @@ Run `python scripts/reproduce.py` after installing the CPU requirements; it need
 ### Links
 
 - Repository · [Avi36005/Pramaan](https://github.com/Avi36005/Pramaan)
-- Demo · [pramaan-track3-avi36005.web.app](https://pramaan-track3-avi36005.web.app), recorded results only. [Mirror](https://avi36005.github.io/Pramaan/).
+- Demo · [pramaan-track3-avi36005.web.app](https://pramaan-track3-avi36005.web.app), recorded results only.
 - Report · [two-page PDF](../WRITEUP.pdf).
 - Video · coming. [Storyboard and narration](VIDEO_SCRIPT.md).
