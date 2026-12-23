@@ -228,7 +228,7 @@ Two of Patram's four errors were the cash handed over instead of the total. All 
 - **It withholds more than it corrects.** Of plain Patram’s 66 wrong accepts, v4 corrected 4, sent 49 for review and abstained on 13. From v3 to v4, all six Indian errors moved to review, and so did 13 correct answers. On photocopies, 15 of 28 pages were withheld. Of the 132 pages v4 withheld, 82 had no valid amount to accept and 50 did.
 - **The final risk threshold added nothing measurable.** Arithmetic and the extra reads did the work.
 - **International formats and missing currency.** Coverage is 62.2% on international pages against 78.7% on Indian ones. Six international accepts had the right number but no currency code.
-- **It is slower.** Mean model time on an L4 rose from 3.3 to 25.0 seconds per Indian page, and from 2.0 to 12.8 per international page.
+- **It needs more time.** Mean model time on an L4 rose from 3.3 to 25.0 seconds per Indian page, and from 2.0 to 12.8 per international page. This may differ on larger GPUs, which we have not tested.
 - **Untested documents.** The main result is synthetic and its labels come from the generator, not from an independent human check. Those invoices have no TDS or round-off rows. On real Indian photos v4 accepts too few pages. The five-reading rule fixes that in our test, but it covers only grocery and pharmacy bills and needs three more reads, 49.7 seconds per photo on an L4. We have no separate result for handwriting or regional scripts.
 
 <!-- prospective -->
