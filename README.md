@@ -20,7 +20,6 @@ An invoice total can be right and still be the wrong amount to pay. An advance l
 | **Amount payable**, planned new test, stopped at the spending limit | 769 synthetic pages | 101 of 656 | **1 of 553** | [Result](#a-planned-test-on-new-pages) |
 | **20 GST fields**, layouts not seen in practice | 4,000 fields, 200 synthetic invoices | 95 of 3,329 | **2 of 3,054** | [Result](#twenty-gst-fields) |
 | **Real Indian invoice photos**, v4 | 209 photos | 14 of 164 | **2 of 48** | [Result](#real-indian-invoice-photos) |
-<!-- five-reading-glance -->
 | **Real receipts**, separate rules | 95 receipts | 4 of 92 | **0 of 69** | [Result](#real-receipts) |
 | **Hidden instructions**, simple | 40 synthetic pages | 4 of 28 | **0 of 35** | [Result](#hidden-instructions) |
 | **Hidden instructions**, built to fit the sums | 24 synthetic pages | 10 of 18 | **4 of 13** | [Result](#hidden-instructions) |

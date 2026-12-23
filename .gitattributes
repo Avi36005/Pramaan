@@ -1,0 +1,4 @@
+# Generated charts and recorded pages, not source code
+docs/track3/** linguist-generated
+dashboard/public/figures/** linguist-generated
+results/** linguist-generated
