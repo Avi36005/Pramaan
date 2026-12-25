@@ -1,7 +1,7 @@
 """Turn a user's files into single upright pages for the frozen reader. Pixels only; no text is extracted.
 
 Files the frozen renderer already handles correctly pass through byte for byte. Only these are converted:
-rotated phone photos, multi-page PDF or TIFF, HEIC, and images above the pixel cap.
+rotated phone photos, multi-page PDF or TIFF, HEIC, images above the pixel cap, see-through images and 16-bit scans.
 """
 from __future__ import annotations
 
@@ -19,8 +19,26 @@ HEIF = {b"ftyp" + x for x in (b"heic", b"heix", b"mif1", b"msf1", b"hevc")}
 DECODE_CAP = 250_000_000  # refuse to decode anything larger than this
 
 
+def _odd(img: Image.Image) -> bool:
+    """See-through pixels would turn black, and 16-bit greys would turn white, in a plain RGB conversion."""
+    if img.mode.startswith(("I", "F")):
+        return True
+    return ("A" in img.getbands() or "transparency" in img.info) and img.convert("RGBA").getchannel("A").getextrema()[0] < 255
+
+
+def _flat(img: Image.Image) -> Image.Image:
+    if img.mode.startswith(("I", "F")):
+        top = img.getextrema()[1]
+        k = 1 if top <= 255 else 1 / 257
+        return img.convert("F").point(lambda v: v * k + 0).convert("L").convert("RGB")
+    if _odd(img):
+        img = img.convert("RGBA")
+        return Image.alpha_composite(Image.new("RGBA", img.size, "white"), img).convert("RGB")
+    return img.convert("RGB")
+
+
 def _png(img: Image.Image) -> bytes:
-    img = ImageOps.exif_transpose(img).convert("RGB")
+    img = _flat(ImageOps.exif_transpose(img))
     if img.width * img.height > MAX_PIXELS:
         k = (MAX_PIXELS / (img.width * img.height)) ** 0.5
         img = img.resize((int(img.width * k), int(img.height * k)), Image.LANCZOS)
@@ -90,7 +108,7 @@ def split(name: str, data: bytes) -> list[tuple[str, str, bytes]]:
                     out.append((f"{name} · page {i + 1}", ".png", _png(img)))
                 return out
             turned = img.getexif().get(0x0112, 1) not in (0, 1)
-            if turned or img.format == "HEIF" or img.width * img.height > MAX_PIXELS:
+            if turned or _odd(img) or img.format == "HEIF" or img.width * img.height > MAX_PIXELS:
                 return [(name, ".png", _png(img))]
     except ValueError:
         raise

@@ -126,7 +126,7 @@ def main(argv=None, reader=None):
     names = json.loads((base / "input" / "names.json").read_text()); dec = {d["id"]: d for d in map(json.loads, (base / "payable" / "decisions_V3.jsonl").read_text().splitlines())}; rows = []
     with open(base / "field_reads.jsonl", "w") as f:
         for r in map(json.loads, man.read_text().splitlines()):
-            d, x, five, img, seen, got = dec[r["id"]], {}, None, "", {}, {}
+            d, x, five, img, seen, got, failed = dec[r["id"]], {}, None, "", {}, {}, False
             try:
                 pg = render_file(man.parent / r["path"])
                 t = Image.open(io.BytesIO(pg.png)).convert("RGB"); t.thumbnail((900, 1300)); b = io.BytesIO(); t.save(b, "JPEG", quality=70); img = base64.b64encode(b.getvalue()).decode()
@@ -136,9 +136,10 @@ def main(argv=None, reader=None):
                     got = readings(*[both[r["id"]][s]["minor"] if both[r["id"]][s]["status"] == "accept" else None for s in ("B0", "B1")], raw); five = decide_payable(got)
                     seen = {NAMES[k]: m for k, m in got.items()}
                     f.write(json.dumps({"id": r["id"], "reads": [q.model_dump(mode="json") for q in reads], "fields": x, "five_readings": five, "quality": assess(pg.png)}, ensure_ascii=False) + "\n"); f.flush()
-            except RenderError as err:
-                print(names[r["id"]], "could not be opened:", err)
-            v4 = {"status": d["status"], "minor": d["minor"], "reasons": d["reason_codes"]}; v = verdict(v4, five, x, got)
+            except (RenderError, ValueError, OSError) as err:  # one bad page must not lose the others
+                failed, x, five, seen = True, {}, None, {}
+                print(names[r["id"]], "could not be read fully:", err)
+            v4 = {"status": d["status"], "minor": d["minor"], "reasons": d["reason_codes"]}; v = {"status": "review", "minor": None, "why": "This page could not be read fully."} if failed else verdict(v4, five, x, got)
             val, symbol = as_printed(v["minor"], x, d["evidence"]) if v["status"] == "accept" else ("", True)
             rows.append({"name": names[r["id"]], "verdict": v, "value": val, "symbol": symbol, "v4": v4, "readings": seen, "fields": x, "img": img})
             n = [sum(q["status"] == s for q in x.values()) for s in WORD]

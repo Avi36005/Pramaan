@@ -72,6 +72,16 @@ def test_amount_is_shown_as_printed():
     assert try_it.as_printed(500, f, []) == ("5.00", False)
 
 
+def test_one_broken_page_does_not_lose_the_others(tmp_path):
+    from PIL import Image
+    d = tmp_path / "in"; d.mkdir(); Image.new("RGB", (1, 1)).save(d / "tiny.png"); Image.new("RGB", (300, 400), "white").save(d / "page.png")
+    from pramaan import evaluate
+    keep = evaluate.run_page
+    try: assert try_it.main([str(d), "--out", str(tmp_path / "o")], reader=Stub(json.dumps(GOOD))) == 0
+    finally: evaluate.run_page = keep
+    page = next((tmp_path / "o").glob("try-*/report.html")).read_text(); assert page.count("<section>") == 2 and "could not be read fully" in page
+
+
 def test_text_from_an_invoice_cannot_run_in_the_report(tmp_path):
     page, _ = run(tmp_path, json.dumps({**GOOD, "supplier_name": "<script>alert(1)</script><img src=x onerror=alert(1)>"}))
     assert "<script" not in page and "<img src=x" not in page and "&lt;script&gt;" in page

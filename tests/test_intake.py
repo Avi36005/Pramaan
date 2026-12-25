@@ -72,3 +72,16 @@ def test_folder_reports_what_it_skips(tmp_path, capsys):
     assert "SKIPPED notes.docx" in capsys.readouterr().out
     with pytest.raises(SystemExit, match="does not exist"):
         build_manifest(tmp_path / "nope", tmp_path / "out2", "payable_now")
+
+
+def test_see_through_and_16_bit_pages_keep_their_text():
+    import io
+    from PIL import Image, ImageDraw
+    from pramaan.intake import split
+    def data(im, fmt="PNG"): b = io.BytesIO(); im.save(b, fmt); return b.getvalue()
+    def grey(d): im = Image.open(io.BytesIO(split("x.png", d)[0][2])).convert("L"); return im.getpixel((5, 5)), im.getpixel((50, 50))
+    clear = Image.new("RGBA", (100, 100), (0, 0, 0, 0)); ImageDraw.Draw(clear).rectangle((40, 40, 60, 60), fill=(0, 0, 0, 255))
+    assert grey(data(clear)) == (255, 0) and grey(data(clear, "WEBP"))[0] == 255
+    px = [40000 if 40 <= x < 60 and 40 <= y < 60 else 65535 for y in range(100) for x in range(100)]
+    deep = Image.frombytes("I;16", (100, 100), b"".join(v.to_bytes(2, "little") for v in px)); a, b = grey(data(deep)); assert a == 255 and abs(b - 156) <= 1
+    solid = data(Image.new("RGBA", (100, 100), (9, 9, 9, 255))); assert split("x.png", solid)[0][2] == solid
