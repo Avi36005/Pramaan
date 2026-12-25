@@ -82,7 +82,7 @@ No, not on these pages. We kept only Patram's most confident answers, as many as
 | 348 amounts, from 480 pages | 28 wrong | 24 wrong | **1 wrong** |
 | 3,054 GST fields, from 200 invoices | 29 wrong | 23 wrong | **2 wrong** |
 
-Confidence needs only one reading, so it is quicker. Both sets are synthetic, and we tested two simple scores. We published the plan before the run. [Method, a second comparison and limits](results/confidence/README.md).
+Confidence needs only one reading per page. Pramaan uses several, so it needs more time. Both sets are synthetic, and we tested two simple scores. We published the plan before the run. [Method, a second comparison and limits](results/confidence/README.md).
 
 ## One invoice, step by step
 
