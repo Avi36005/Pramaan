@@ -1,6 +1,6 @@
 # Pramaan in two minutes
 
-A page for judges, from Team Kryptonite. No GPU or account is needed for the first three steps.
+A page for judges, from Team Kryptonite. No GPU or account is needed for the first three steps. Prefer to watch? [The video](https://youtu.be/Sf0nhsYxiW8) takes 2 minutes 20 seconds.
 
 ## 1. See the problem (30 seconds)
 

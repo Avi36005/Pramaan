@@ -32,4 +32,4 @@ Run `python scripts/reproduce.py` after installing the CPU requirements; it need
 - Demo · [pramaan-track3-avi36005.web.app](https://pramaan-track3-avi36005.web.app), recorded results only.
 - For judges · [two-minute guide](../guides/JUDGES.md).
 - Report · [two-page PDF](../WRITEUP.pdf).
-- Video · link added on upload. [Script and narration](VIDEO_SCRIPT.md).
+- Video · <https://youtu.be/Sf0nhsYxiW8>. [Script and narration](VIDEO_SCRIPT.md).
