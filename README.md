@@ -8,7 +8,7 @@
 
 An invoice total can be right and still be the wrong amount to pay. An advance lowers it. An old balance raises it. Pramaan reads one invoice page with **Patram 1.5**, checks the printed arithmetic, and then **accepts** the amount payable now, **sends it for review**, or **abstains**. It never approves an invoice or moves money.
 
-**[Live demo](https://pramaan-track3-avi36005.web.app)** · [Two-page report](docs/WRITEUP.pdf) · Video: coming · [All results](docs/results/RESULTS.md) · [Guardrails](#guardrails) · [Try your own invoice](#try-your-own-invoice) · [Reproduce](#check-the-main-results)
+**[Live demo](https://pramaan-track3-avi36005.web.app)** · [Two-page report](docs/WRITEUP.pdf) · [Two-minute guide for judges](docs/guides/JUDGES.md) · Video: coming · [All results](docs/results/RESULTS.md) · [Guardrails](#guardrails) · [Try your own invoice](#try-your-own-invoice) · [Reproduce](#check-the-main-results)
 
 ## Contents
 
@@ -391,7 +391,7 @@ No labels, Modal account or internet reader is involved. Phone photos are turned
 
 We checked this command twice on an NVIDIA L4 on 22 December, in clean Linux containers. Three recorded test pages got the same decisions, amounts and raw Patram answers ([record](results/gpu_folder_check/)). A fresh GitHub clone then handled a sideways JPEG, a HEIC file, a two-page PDF and a Word file, which it skipped ([console output](results/gpu_folder_check/clean_clone/)). Those files were made from our synthetic pages, not taken with a camera.
 
-**Amount and 20 fields in one report:** `python scripts/try_it.py path/to/invoices` writes a page that shows each invoice beside every decision. It uses one 24 GB GPU. A split over two 16 GB GPUs is written for [Kaggle's free machine](docs/guides/FREE_GPU.md) but has not been run there yet.
+**Amount and 20 fields in one report:** `python scripts/try_it.py path/to/invoices` writes a report with one verdict for the amount at the top, shown as printed, and every field below it. The five-reading rule gives the verdict. A negative or zero amount, or a clash with v4, always goes to a person. One exception to that rule is new: when the words state the total before an advance and the sums prove the smaller amount, it is accepted. This changed none of the 303 real photos. The frozen v4 results are unchanged. It uses one 24 GB GPU. A split over two 16 GB GPUs is written for [Kaggle's free machine](docs/guides/FREE_GPU.md) but has not been run there yet.
 
 Please use invented or public documents. Without a GPU the command stops with exit code 3 and never falls back to another reader. To repeat the full 480-page inference, run `python evaluate.py --config configs/v4_fresh.yaml --backend cuda --fresh`.
 

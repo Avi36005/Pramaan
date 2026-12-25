@@ -22,7 +22,7 @@ Start with the [two-page report](WRITEUP.pdf) or the [project page](../README.md
 
 ## Guides
 
-[Install and run](guides/INSTALL.md) · [Free Kaggle GPU](guides/FREE_GPU.md) · [Plan for a paired phone-photo test](guides/FIELD_TEST.md)
+[Two-minute guide for judges](guides/JUDGES.md) · [Install and run](guides/INSTALL.md) · [Free Kaggle GPU](guides/FREE_GPU.md) · [Plan for a paired phone-photo test](guides/FIELD_TEST.md)
 
 ## Audits
 

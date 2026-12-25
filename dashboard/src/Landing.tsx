@@ -132,6 +132,6 @@ export function Landing({ b }: { b: Bundle }) {
         </article>
       </section>
     </main>
-    <footer>Pramaan by Team Kryptonite &nbsp; / &nbsp; BharatGen Patram Innovision Hackathon &nbsp; · &nbsp; Track 3, Zero silent errors</footer>
+    <footer>Pramaan by Team Kryptonite &nbsp; / &nbsp; BharatGen Patram Innovision Hackathon &nbsp; · &nbsp; Track 3, Zero silent errors &nbsp; · &nbsp; <a href="https://github.com/Avi36005/Pramaan/blob/main/docs/guides/JUDGES.md">Two-minute guide for judges ↗</a></footer>
   </div>
 }

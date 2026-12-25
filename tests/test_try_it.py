@@ -34,11 +34,42 @@ def test_folder_to_report(tmp_path):
     page, rows = run(tmp_path, json.dumps(GOOD)); assert len(rows) == 3 and page.count("<section>") == 3 and all(len(r["fields"]) == 20 for r in rows) and "send for review" in page
 
 
-def test_totals_that_do_not_add_up_get_a_plain_warning(tmp_path, capsys):
-    page, _ = run(tmp_path / "ok", json.dumps(GOOD)); assert "by hand" not in page.lower()
-    page, _ = run(tmp_path / "bad", json.dumps({**GOOD, "taxable_value": "1.00"}))
-    assert page.count("taxes and total do not add up") == 3 and "CHECK BY HAND" in capsys.readouterr().out
+def test_a_clash_in_the_tax_rows_is_a_note_and_not_a_verdict(tmp_path):
+    page, _ = run(tmp_path / "ok", json.dumps(GOOD)); assert "Also look at" not in page
+    page, _ = run(tmp_path / "bad", json.dumps({**GOOD, "taxable_value": "1.00"})); assert page.count("tax rows and total do not add up") == 3
     assert set(try_it.CLASH) <= set(__import__("re").findall('"([A-Z_]{8,})"', (ROOT / "src/pramaan/fields.py").read_text()))
+
+
+OK, NO = {"status": "accept", "minor": 500, "agree": 4, "reasons": ["4_READINGS_AGREE"]}, {"status": "abstain", "minor": None, "agree": 0, "reasons": ["NOT_FOUND"]}
+@pytest.mark.parametrize("v4,five,want", [
+    (OK, OK, "accept"), (NO, OK, "accept"), (OK, None, "accept"), (NO, NO, "abstain"), (OK, NO, "review"),
+    ({**OK, "minor": 700}, OK, "review"),                 # the two checks accept different amounts
+    ({**OK, "minor": -4210200}, None, "review"),          # the published v4 mistake, −€42,102
+    (OK, {**OK, "status": "review", "minor": None, "reasons": ["WORDS_DIFFER_FROM_FIGURES"]}, "review")])
+def test_one_verdict(v4, five, want):
+    v = try_it.verdict(v4, five); assert v["status"] == want and v["why"] and (v["minor"] is None) == (want != "accept")
+
+
+def test_words_that_state_the_total_before_an_advance():
+    f = lambda pay_reason="BALANCE_ADDS_UP": {"amount_payable": {"raw": "2,73,408.00", "status": "accept", "reasons": [pay_reason]}, "invoice_total": {"raw": "3,85,081.00", "status": "accept", "reasons": []}}
+    got = {**dict.fromkeys(("plain", "structured", "page", "bottom"), 27340800), "words": 38508100}
+    v4, five = {"status": "accept", "minor": 27340800}, {"status": "review", "minor": None, "agree": 4, "reasons": ["WORDS_DIFFER_FROM_FIGURES"]}
+    assert try_it.verdict(v4, five, f(), got)["minor"] == 27340800
+    for bad in ((v4, five, f("2_READS_AGREE"), got), (v4, five, f(), {**got, "words": 38508200}), (v4, five, f(), {**got, "plain": 38508100}), ({**v4, "status": "review", "minor": None}, five, f(), got)):
+        assert try_it.verdict(*bad)["status"] == "review"
+
+
+def test_one_verdict_on_the_real_photos_matches_the_published_count():
+    from pramaan.five_reads import decide_payable
+    rows = [json.loads(x) for x in (ROOT / "results/indian/test.jsonl").read_text().splitlines()]
+    got = [(try_it.verdict(r["v4"], decide_payable(r["readings"])), r["answer"]) for r in rows]
+    acc = [(v, a) for v, a in got if v["status"] == "accept"]; assert (len(acc), sum(v["minor"] != a for v, a in acc)) == (162, 1)
+
+
+def test_amount_is_shown_as_printed():
+    f = {"amount_payable": {"raw": "14,17,270.00"}}
+    assert try_it.as_printed(141727000, f, []) == ("14,17,270.00", False) and try_it.as_printed(141727000, {}, [{"raw": "Rs. 14,17,270.00"}]) == ("Rs. 14,17,270.00", True)
+    assert try_it.as_printed(500, f, []) == ("5.00", False)
 
 
 def test_text_from_an_invoice_cannot_run_in_the_report(tmp_path):
