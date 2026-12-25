@@ -1,0 +1,66 @@
+{
+ "amount_payable": {
+  "pages_or_fields": 480,
+  "plain": {
+   "accepted": 424,
+   "wrong": 66
+  },
+  "pramaan": {
+   "accepted": 348,
+   "wrong": 1
+  },
+  "confidence": {
+   "lowest": {
+    "same_number_accepted_wrong": 28.0,
+    "practice_cut": {
+     "probability": 0.855008,
+     "log": -0.156645
+    },
+    "accepted": 103,
+    "wrong": 6
+   },
+   "average": {
+    "same_number_accepted_wrong": 24.0,
+    "practice_cut": {
+     "probability": 0.975507,
+     "log": -0.0247984
+    },
+    "accepted": 140,
+    "wrong": 5
+   }
+  },
+  "answers_that_differ_from_the_stored_run": 1
+ },
+ "fields20": {
+  "pages_or_fields": 4000,
+  "plain": {
+   "accepted": 3329,
+   "wrong": 95
+  },
+  "pramaan": {
+   "accepted": 3054,
+   "wrong": 2
+  },
+  "confidence": {
+   "lowest": {
+    "same_number_accepted_wrong": 29.0,
+    "practice_cut": {
+     "probability": 0.753861,
+     "log": -0.282547
+    },
+    "accepted": 3040,
+    "wrong": 28
+   },
+   "average": {
+    "same_number_accepted_wrong": 23.0,
+    "practice_cut": {
+     "probability": 0.951585,
+     "log": -0.04962660000000001
+    },
+    "accepted": 3076,
+    "wrong": 24
+   }
+  },
+  "answers_that_differ_from_the_stored_run": 0
+ }
+}

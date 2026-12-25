@@ -26,6 +26,8 @@ The site replays recorded Patram answers. It does not run the model live.
 | 209 real Indian invoice photos, five-reading rule | 14 of 164 | **1 of 162** |
 | 20 GST fields, 200 synthetic invoices | 95 of 3,329 | **2 of 3,054** |
 
+**Is Patram's own confidence enough?** Not here. Keep its 348 most confident amounts and 24 to 28 are wrong. Pramaan's 348 have 1 wrong. [Details](../../results/confidence/README.md).
+
 **The cost:** on the 480 pages, Pramaan accepted 72.5% without a person. Patram alone accepted 88.3%. Indian pages need more time, from 3.3 to 25 seconds on an L4 GPU. This may differ on larger GPUs.
 
 Every other test, including the ones that went badly, is in [all results](../results/RESULTS.md). To score the recorded answers again without a GPU, [install the CPU packages](INSTALL.md) and run `python scripts/reproduce.py`.

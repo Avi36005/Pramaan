@@ -33,7 +33,7 @@ We did not train or fine-tune a model. The GPU only ran Patram 1.5 inference.
 
 **The counted cost is not the bill.** It comes from our spending guard, which rounds up so that the cap cannot be passed by accident. Modal had billed $7.67 for the pilot and v1 to v4, against $13.92 counted. The 22 December jobs were not on the bill when we checked that evening. We estimate $8.45 for them.
 
-## Colab, 23 December
+## Colab, 23 and 25 December
 
 The newer tests ran on one NVIDIA L4 in the project owner's Colab Pro account, with the same Patram revision. They are **not** in the Modal totals above. We have not stated a cost.
 
@@ -42,8 +42,9 @@ The newer tests ran on one NVIDIA L4 in the project owner's Colab Pro account, w
 | 20 fields, practice | 80 | 240 | 1.3 h |
 | 20 fields, test | 200 | 600 | 3.1 h |
 | [Real Indian invoice photos](INDIAN_INVOICES.md) | 303 | Not totalled here | Not totalled here |
+| [Patram's own confidence](../../results/confidence/README.md), 25 December | 1,060 | 1,060 | 2.1 h |
 
-Model time adds the stored `elapsed_s` of every call in `results/fields20/`. It leaves out setup, model loading and idle time. These calls allowed up to 1,024 new tokens.
+Model time adds the stored `elapsed_s` of every call in `results/fields20/` and `results/confidence/`. It leaves out setup, model loading and idle time. These calls allowed up to 1,024 new tokens.
 
 ## What each version did
 

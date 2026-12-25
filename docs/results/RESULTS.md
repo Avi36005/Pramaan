@@ -113,6 +113,17 @@ v4 made fewer mistakes mainly because it accepted far fewer pages: 23% against 7
 
 [Method, labels and limits](INDIAN_INVOICES.md).
 
+## Test on 25 December 2026: Patram's own confidence
+
+Could a cut-off on Patram's token probabilities replace the checks? Not on these pages.
+
+| Same number accepted | Patram's confidence, lowest token | Patram's confidence, average | **Pramaan** |
+|---|---:|---:|---:|
+| 348 amounts, from 480 pages | 28 wrong | 24 wrong | **1 wrong** |
+| 3,054 GST fields, from 200 invoices | 29 wrong | 23 wrong | **2 wrong** |
+
+[Plan, second comparison and limits](../../results/confidence/README.md).
+
 ## The v5 candidate
 
 The v5 candidate is reported in [its own document](../v5/README.md). Its replay on the pages above is not an independent test.

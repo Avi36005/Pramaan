@@ -73,6 +73,17 @@ These are two different populations added together, so the [separate tables](#re
 
 Plain Patram means one direct question per page, accepting any amount that parses. The [question](prompts/B0_payable_now.v1.txt) already tells it to answer UNKNOWN or CONFLICT when that applies, and to treat page instructions as text. Asking was not enough. One caveat: our parser rejects amounts written like `84 616,88 €`, which held back 19 international baseline answers, 15 right and 4 wrong. Accepting them would give plain Patram 443 accepts, 70 of them wrong ([audit](docs/audits/EVALUATION_AUDIT.md)). [Chart data](docs/v5/recorded-report.json).
 
+### Is Patram's own confidence enough?
+
+No, not on these pages. We kept only Patram's most confident answers, as many as Pramaan accepted, and counted the wrong ones.
+
+| Same number accepted | Patram's confidence, lowest token | Patram's confidence, average | **Pramaan** |
+|---|---:|---:|---:|
+| 348 amounts, from 480 pages | 28 wrong | 24 wrong | **1 wrong** |
+| 3,054 GST fields, from 200 invoices | 29 wrong | 23 wrong | **2 wrong** |
+
+Confidence needs only one reading, so it is quicker. Both sets are synthetic, and we tested two simple scores. We published the plan before the run. [Method, a second comparison and limits](results/confidence/README.md).
+
 ## One invoice, step by step
 
 This is test page `3e940d4e338e`, the photocopy on our landing page. The amount printed on the page is ₹6,84,471.16.
@@ -341,11 +352,11 @@ The rows use different pages. Compare the two systems inside a row, not one vers
 | Item | Value |
 |---|---|
 | Model | [Patram 1.5 7B](https://huggingface.co/bharatgenai/Patram1.5-7B), official weights at revision `02bef1fe7f87`. No training or fine-tuning |
-| GPU | One NVIDIA L4 with 24 GB, on Modal for v1 to v5 and on Google Colab for the 20 fields and Indian photos |
+| GPU | One NVIDIA L4 with 24 GB, on Modal for v1 to v5 and on Google Colab for the 20 fields, Indian photos and confidence test |
 | Peak GPU memory | 16.8 GB in the Modal runs |
 | Modal work | 51 jobs, 15.6 hours, including failed and partial jobs |
 | Modal cost | $22.37 counted by our spending guard, which rounds up. This is not the bill |
-| Colab work | 280 pages for the 20 fields and 303 Indian photos. We state no cost |
+| Colab work | 280 pages for the 20 fields, 303 Indian photos and 1,060 pages for the confidence test. We state no cost |
 | Checking, scoring and the website | No GPU |
 
 | Mean model time per page on an L4 | Plain Patram | Pramaan v4 |
@@ -379,7 +390,7 @@ Open **Pramaan.html** directly. Choose **Try the challenge** and enter a number,
 
 ## Try your own invoice
 
-**In a browser:** [open the notebook in Colab](https://colab.research.google.com/github/Avi36005/Pramaan/blob/main/notebooks/try_your_invoice.ipynb), choose an L4 or A100 GPU, and choose **Run all**. You get the amount payable and 20 more fields, each with its reason, beside a picture of the page. No invoice at hand? Cancel the upload and it reads three sample pages. First [accept the Patram 1.5 terms](docs/guides/INSTALL.md#access-to-patram-15) and save a Hugging Face read token as the Colab secret `HF_TOKEN`. We ran every step on a Colab L4 on 23 December, with made-up invoices only ([what we ran and what we did not](results/colab_notebook_check/README.md)).
+**In a browser:** [open the notebook in Colab](https://colab.research.google.com/github/Avi36005/Pramaan/blob/main/notebooks/try_your_invoice.ipynb), choose an L4 or A100 GPU, and choose **Run all**. You get the amount payable and 20 more fields, each with its reason, beside a picture of the page. No invoice at hand? Cancel the upload and it reads three sample pages. First [accept the Patram 1.5 terms](docs/guides/INSTALL.md#access-to-patram-15) and save a Hugging Face read token as the Colab secret `HF_TOKEN`. We ran every step on a Colab L4 on 23 and 25 December, with made-up invoices only ([what we ran and what we did not](results/colab_notebook_check/README.md)).
 
 **On a machine with a 24 GB NVIDIA GPU:** after the [GPU setup](docs/guides/INSTALL.md#fresh-inference), put invoices (PDF, PNG, JPEG, WebP, TIFF or HEIC) in a folder and run
 

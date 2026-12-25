@@ -1,0 +1,109 @@
+/content/Pramaan
+Reader: patram-cuda | CUDA available: NVIDIA L4
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+broken-tiny.png could not be read fully: cannot write empty image
+broken-tiny.png                      Send to a person              
+                                     This page could not be read fully.
+damaged.pdf could not be read fully: CORRUPT_PDF
+damaged.pdf                          Send to a person              
+                                     This page could not be read fully.
+photo.jpg                            Accepted: 5,13,350.00          20 fields: 17 accepted, 0 for review, 3 not found
+                                     5 of 5 readings agree on this amount.
+scan-16bit.png = see-through.png     Accepted: 2,73,408.00          20 fields: 18 accepted, 0 for review, 2 not found
+                                     All 4 readings in figures agree, and the total, advance and old balance lead to this amount. The words state the total before that.
+Report: /content/Pramaan/runs/try-20261225T114416/report.html
+runs/try-20261225T114416/report.html
+Pramaan report                                                                  
+
+                                 Pramaan report                                 
+
+Read by Patram 1.5 (patram-cuda). Send to a person means nobody should pay from 
+this page before checking it. The 20 fields are a newer, separate check.        
+
+broken-tiny.png                                                                 
+
+Amount payableSend to a person This page could not be read fully.               
+
+How the amount was checked                                                      
+
+ • Main system, v4: send for review (processing error, parse bad shape)         
+
+🌆 page                                                                         
+
+damaged.pdf                                                                     
+
+Amount payableSend to a person This page could not be read fully.               
+
+How the amount was checked                                                      
+
+ • Main system, v4: send for review (processing error, corrupt pdf)             
+
+🌆 page                                                                         
+
+photo.jpg                                                                       
+
+Amount payable5,13,350.00 Accepted. 5 of 5 readings agree on this amount. No    
+currency sign was read.                                                         
+
+How the amount was checked                                                      
+
+ • Plain question: 5,13,350.00                                                  
+ • Structured question: 5,13,350.00                                             
+ • Whole-page read: 5,13,350.00                                                 
+ • Enlarged bottom part: 5,13,350.00                                            
+ • Amount in words: 5,13,350.00                                                 
+ • Main system, v4: accepted 5,13,350.00 (explicit balance, math match)         
+
+🌆 page Field| Patram read| Decision| Why                                       
+---|---|---|---                                                                 
+supplier name| Dhruva Chemicals Pvt Ltd| accepted| 2 reads agree| supplier      
+gstin| 37HJYDP0012H3ZI| accepted| gstin check digit| buyer name| Ojas Paper     
+Mart| accepted| 2 reads agree| buyer gstin| 37YINZB2276P2ZH| accepted| gstin    
+check digit, correct in zoomed read| invoice number| DH/26-27/1394| accepted| 2 
+reads agree| invoice date| 21.01.2026| accepted| 2 reads agree| due date|       
+20.02.2026| accepted| 2 reads agree| po number| PO-41632| accepted| 2 reads     
+agree| place of supply| Andhra Pradesh (37)| accepted| matches buyer gstin, 2   
+reads agree| taxable value| 4,58,348.50| accepted| tax adds up, 2 reads agree|  
+cgst| 27,500.91| accepted| tax adds up, 2 reads agree| sgst| 27,500.91|         
+accepted| tax adds up, 2 reads agree| igst| | no answer| not found| round off|  
+-0.32| accepted| tax adds up, 2 reads agree| invoice total| 5,13,350.00|        
+accepted| tax adds up, words match figures, 2 reads agree| amount in words|     
+Rupees Five Lakh Thirteen Thousand Three Hundred Fifty Only| accepted| words    
+match figures, 2 reads agree| advance paid| | no answer| not found| previous    
+balance| | no answer| not found| amount payable| 5,13,350.00| accepted| words   
+match figures, 2 reads agree| bank ifsc| NDRB0679928| accepted| 2 reads agree   
+
+scan-16bit.png = see-through.png                                                
+
+Amount payable2,73,408.00 Accepted. All 4 readings in figures agree, and the    
+total, advance and old balance lead to this amount. The words state the total   
+before that. No currency sign was read. How the amount was checked              
+
+🌆 page 
+ • Plain question: 2,73,408.00                                                  
+ • Structured question: 2,73,408.00                                             
+ • Whole-page read: 2,73,408.00                                                 
+ • Enlarged bottom part: 2,73,408.00                                            
+ • Amount in words: 3,85,081.00                                                 
+ • Main system, v4: accepted 2,73,408.00 (explicit balance, math unchecked,     
+   audit confirmed, summary math confirmed) | Field| Patram read| Decision| Why 
+   ---|---|---|---                                                              
+   supplier name| Aarohan Traders| accepted| 2 reads agree| supplier gstin|     
+   10BTAQO8611B3Z9| accepted| gstin check digit| buyer name| Tarang Packaging   
+   Co| accepted| 2 reads agree| buyer gstin| 10FUOTT5770W3Z1| accepted| gstin   
+   check digit| invoice number| AA/26-27/1874| accepted| 2 reads agree| invoice 
+   date| 03 Feb 2026| accepted| 2 reads agree| due date| 18 Feb 2026| accepted| 
+   2 reads agree| po number| PO-19942| accepted| 2 reads agree| place of supply|
+   Bihar (10)| accepted| matches buyer gstin, 2 reads agree| taxable value|     
+   3,43,822.50| accepted| tax adds up, 2 reads agree| cgst| 20,629.35| accepted|
+   tax adds up, 2 reads agree| sgst| 20,629.35| accepted| tax adds up, 2 reads  
+   agree| igst| | no answer| not found| round off| -0.20| accepted| tax adds up,
+   2 reads agree| invoice total| 3,85,081.00| accepted| tax adds up, words match
+   figures, 2 reads agree| amount in words| Rupees Three Lakh Eighty Five       
+   Thousand Eighty One Only| accepted| words match figures, 2 reads agree|      
+   advance paid| 1,11,673.00| accepted| balance adds up| previous balance| | no 
+   answer| not found| amount payable| 2,73,408.00| accepted| balance adds up, 2 
+   reads agree| bank ifsc| NDRB0366120| accepted| 3 reads agree                 

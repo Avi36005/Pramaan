@@ -94,6 +94,7 @@ function Results({ b }: { b: Bundle }) {
       <h2>Evaluation overview</h2>
       <p className="muted">480 synthetic pages from 160 base invoices · Recorded Patram 1.5 reads</p>
       <p className="note">Plain Patram accepted {plain.accepted} amounts and <b>{plain.wrong} were wrong</b>. Pramaan v4 accepted {ours.accepted} and <b>{ours.wrong} was wrong</b>. The cost is coverage: {pct(plain.accepted / plain.pages)} of pages accepted without a person falls to {pct(ours.accepted / ours.pages)}.</p>
+      <p className="note"><b>Is Patram’s own confidence enough?</b> Not here. Keep its 348 most confident amounts and 24 to 28 are wrong, depending on the score used. Pramaan’s 348 have 1 wrong. <a href="https://github.com/Avi36005/Pramaan/blob/main/results/confidence/README.md">See the test</a></p>
       <div className="summary">
         {b.runs.filter(r=>r.kind==="headline").map(r=><div key={r.name}>
           <h3>{r.name.startsWith("intl")?"International":"Indian stress"} · {r.N} pages</h3>
